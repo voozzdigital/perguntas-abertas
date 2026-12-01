@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Se usar este software, cite-o conforme abaixo."
+title: "Perguntas Abertas: acervo aberto de lacunas declaradas na pesquisa em psicologia latino-americana"
+type: software
+authors:
+  - given-names: "Oliver"
+    family-names: "Reinis"
+    orcid: "https://orcid.org/0000-0002-7212-3195"
+repository-code: "https://github.com/voozzdigital/perguntas-abertas"
+url: "https://perguntas-abertas.vercel.app/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-01"
+keywords:
+  - metaciência
+  - lacunas de pesquisa
+  - psicologia latino-americana
+  - ciência aberta
+  - modelos de linguagem
+abstract: >-
+  Acervo aberto de lacunas de conhecimento declaradas pelos próprios autores
+  em artigos e preprints de psicologia com vínculo latino-americano, extraídas
+  por modelo de linguagem e validadas por revisão humana.
