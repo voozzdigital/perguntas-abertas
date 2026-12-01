@@ -1,0 +1,29 @@
+{
+  "name": "perguntas-abertas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Perguntas abertas em psicologia, extraídas de artigos e preprints publicados no Brasil e na América Latina.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "fetch": "node pipeline/fetch.mjs",
+    "screen": "node pipeline/screen.mjs",
+    "extract": "node pipeline/extract.mjs",
+    "validate": "node pipeline/validate.mjs",
+    "cycle": "node pipeline/cycle.mjs",
+    "check": "node pipeline/check-data.mjs",
+    "smoke": "node tests/smoke.mjs",
+    "commit": "node pipeline/commit.mjs"
+  },
+  "dependencies": {
+    "astro": "^7.4.13"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.1"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

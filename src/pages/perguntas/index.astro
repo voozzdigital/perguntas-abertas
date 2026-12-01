@@ -1,0 +1,188 @@
+---
+import Base from '../../layouts/Base.astro';
+import { questions } from '../../lib/questions';
+import { KINDS, TOPICS } from '../../lib/taxonomy';
+import { shortCitation } from '../../lib/format';
+import type { Kind, Topic } from '../../lib/types';
+
+const description =
+  'Todas as perguntas em aberto do acervo, filtráveis por tema, tipo de lacuna, idioma e ano.';
+
+const topics = [...new Set(questions.map((question) => question.topic))].sort((a, b) =>
+  TOPICS[a].localeCompare(TOPICS[b], 'pt-BR'),
+);
+const kinds = [...new Set(questions.map((question) => question.kind))].sort((a, b) =>
+  KINDS[a].label.localeCompare(KINDS[b].label, 'pt-BR'),
+);
+const languages = [...new Set(questions.map((question) => question.language))].sort();
+const years = [...new Set(questions.map((question) => question.source.year).filter((year): year is number => Boolean(year)))].sort(
+  (a, b) => b - a,
+);
+
+function searchIndex(question: (typeof questions)[number]): string {
+  return [
+    question.title,
+    question.quote,
+    question.quote_pt ?? '',
+    question.why_it_matters,
+    question.population ?? '',
+    question.constructs.join(' '),
+    question.source.venue ?? '',
+    question.source.authors.join(' '),
+    KINDS[question.kind].label,
+    TOPICS[question.topic],
+  ]
+    .join(' ')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase();
+}
+---
+
+<Base title="Perguntas" description={description} path="/perguntas">
+  <section class="hero" style="padding-bottom: 0.5rem;">
+    <div class="wrap">
+      <p class="eyebrow">Acervo</p>
+      <h1 style="font-size: clamp(2rem, 4vw, 2.6rem);">Todas as perguntas</h1>
+      <p class="lede" style="margin-top: 1rem; font-size: 1.02rem;">
+        {questions.length} perguntas extraídas de {new Set(questions.map((q) => q.source.doi ?? q.id)).size} artigos.
+        Filtre por tema, tipo de lacuna, idioma ou ano.
+      </p>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <form class="filters" id="filters" role="search" aria-label="Filtrar perguntas">
+      <label class="filter search">
+        <span>Buscar</span>
+        <input type="search" id="q" placeholder="construto, população, revista…" autocomplete="off" />
+      </label>
+      <label class="filter">
+        <span>Tema</span>
+        <select id="topic">
+          <option value="">Todos</option>
+          {topics.map((topic: Topic) => <option value={topic}>{TOPICS[topic]}</option>)}
+        </select>
+      </label>
+      <label class="filter">
+        <span>Tipo de lacuna</span>
+        <select id="kind">
+          <option value="">Todos</option>
+          {kinds.map((kind: Kind) => <option value={kind}>{KINDS[kind].label}</option>)}
+        </select>
+      </label>
+      <label class="filter">
+        <span>Idioma da citação</span>
+        <select id="lang">
+          <option value="">Todos</option>
+          {languages.map((language) => <option value={language}>{language.toUpperCase()}</option>)}
+        </select>
+      </label>
+      <label class="filter">
+        <span>Ano</span>
+        <select id="year">
+          <option value="">Todos</option>
+          {years.map((year) => <option value={String(year)}>{year}</option>)}
+        </select>
+      </label>
+    </form>
+
+    <div class="results-line">
+      <span id="count" aria-live="polite">{questions.length} perguntas</span>
+      <button type="button" id="reset" hidden>limpar filtros</button>
+    </div>
+
+    <ol id="question-list">
+      {questions.map((question) => (
+        <li
+          data-search={searchIndex(question)}
+          data-topic={question.topic}
+          data-kind={question.kind}
+          data-lang={question.language}
+          data-year={question.source.year ?? ''}
+        >
+          <a class="list-row" href={`/perguntas/${question.id}`}>
+            <div class="badges">
+              <span class="badge">{KINDS[question.kind].label}</span>
+              <span class="badge topic">{TOPICS[question.topic]}</span>
+              <span class="badge lang">{question.language}</span>
+            </div>
+            <h3>{question.title}</h3>
+            <p>{question.why_it_matters}</p>
+            <p class="row-meta">
+              {shortCitation(question)}{question.source.venue ? ` · ${question.source.venue}` : ''}
+            </p>
+          </a>
+        </li>
+      ))}
+    </ol>
+
+    <div class="empty" id="empty" hidden>
+      Nenhuma pergunta corresponde a esses filtros.
+    </div>
+  </section>
+
+  <script>
+    const form = document.getElementById('filters') as HTMLFormElement;
+    const rows = Array.from(document.querySelectorAll<HTMLElement>('#question-list > li'));
+    const count = document.getElementById('count') as HTMLElement;
+    const empty = document.getElementById('empty') as HTMLElement;
+    const reset = document.getElementById('reset') as HTMLButtonElement;
+
+    const fields = {
+      q: document.getElementById('q') as HTMLInputElement,
+      topic: document.getElementById('topic') as HTMLSelectElement,
+      kind: document.getElementById('kind') as HTMLSelectElement,
+      lang: document.getElementById('lang') as HTMLSelectElement,
+      year: document.getElementById('year') as HTMLSelectElement,
+    };
+
+    function normalize(text: string): string {
+      return text
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .toLowerCase()
+        .trim();
+    }
+
+    function active(): boolean {
+      return Object.values(fields).some((field) => field.value !== '');
+    }
+
+    function apply(): void {
+      const term = normalize(fields.q.value);
+      const topic = fields.topic.value;
+      const kind = fields.kind.value;
+      const lang = fields.lang.value;
+      const year = fields.year.value;
+
+      let visible = 0;
+
+      for (const row of rows) {
+        const matches =
+          (term === '' || (row.dataset.search ?? '').includes(term)) &&
+          (topic === '' || row.dataset.topic === topic) &&
+          (kind === '' || row.dataset.kind === kind) &&
+          (lang === '' || row.dataset.lang === lang) &&
+          (year === '' || row.dataset.year === year);
+
+        row.hidden = !matches;
+        if (matches) visible += 1;
+      }
+
+      count.textContent = `${visible} ${visible === 1 ? 'pergunta' : 'perguntas'}`;
+      empty.hidden = visible !== 0;
+      reset.hidden = !active();
+    }
+
+    form.addEventListener('input', apply);
+    form.addEventListener('submit', (event) => event.preventDefault());
+    reset.addEventListener('click', () => {
+      form.reset();
+      apply();
+      fields.q.focus();
+    });
+
+    apply();
+  </script>
+</Base>

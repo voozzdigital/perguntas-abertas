@@ -1,0 +1,134 @@
+---
+import Base from '../layouts/Base.astro';
+import { KINDS } from '../lib/taxonomy';
+import type { Kind } from '../lib/types';
+
+const description =
+  'Como as perguntas são coletadas, extraídas, verificadas e revisadas antes de serem publicadas.';
+
+const kinds = Object.entries(KINDS) as [Kind, { label: string; description: string }][];
+---
+
+<Base title="Método" description={description} path="/metodo">
+  <article class="wrap">
+    <header class="page-head">
+      <p class="eyebrow">Método</p>
+      <h1>Como uma lacuna vira pergunta</h1>
+      <p class="lede" style="font-size: 1.02rem; max-width: 62ch;">
+        O acervo não inventa perguntas. Ele encontra, nos próprios artigos, as frases em
+        que os autores dizem o que ainda não se sabe — e as apresenta com a fonte ao lado.
+      </p>
+    </header>
+
+    <hr class="rule" />
+
+    <div class="prose" style="margin-top: 0;">
+      <h2>1. De onde vêm os artigos</h2>
+      <p>
+        A coleta roda a cada quinze dias sobre o <a href="https://openalex.org">OpenAlex</a>,
+        que indexa revistas do <a href="https://www.scielo.org">SciELO</a>, preprints e
+        periódicos internacionais. O recorte é:
+      </p>
+      <ul>
+        <li>campo <em>Psychology</em> do OpenAlex;</li>
+        <li>ao menos uma instituição de filiação em país da América Latina;</li>
+        <li>artigo, revisão ou preprint com abstract disponível;</li>
+        <li>publicado no período do lote.</li>
+      </ul>
+      <p>
+        O recorte é amplo de propósito: psicologia clínica, do desenvolvimento,
+        educacional, social, organizacional, neuropsicologia e psicometria entram juntas.
+        A classificação de campo vem do OpenAlex e não é perfeita — artigos de educação,
+        enfermagem e saúde pública aparecem com frequência, e a revisão humana descarta o
+        que não é psicologia.
+      </p>
+
+      <h2>2. Como a frase é encontrada</h2>
+      <p>
+        A triagem automática procura frases que declarem uma lacuna em português,
+        espanhol e inglês. Ela é conservadora por um motivo: em psicologia, expressões
+        como “ausência de” quase sempre descrevem o conteúdo do estudo (“ausência de
+        reconhecimento social”), não o estado do conhecimento. Por isso as pistas são
+        ancoradas em substantivos de pesquisa — “ausência de <em>estudos</em>”,
+        “falta de <em>evidências</em>”, “poucos <em>dados</em>”.
+      </p>
+      <p>
+        Frases que apresentam o objetivo do artigo, o método ou um resultado numérico são
+        descartadas nessa etapa. O que sobra vai para a leitura do modelo.
+      </p>
+
+      <h2>3. As três verificações</h2>
+      <p>
+        Uma pergunta só é publicada se passar pelas três. As duas primeiras são
+        automáticas; a terceira é humana.
+      </p>
+      <ul>
+        <li>
+          <strong>Citação literal.</strong> A frase precisa existir, palavra por palavra,
+          no abstract do artigo. Se o modelo parafraseou ou inventou, o validador rejeita.
+          É a defesa mais barata e mais eficaz contra alucinação.
+        </li>
+        <li>
+          <strong>Especificidade.</strong> A frase precisa nomear um construto, uma
+          população ou um contexto. “Mais pesquisas são necessárias” não passa.
+        </li>
+        <li>
+          <strong>Revisão humana.</strong> O lote vira uma proposta de mudança no
+          repositório. Uma pessoa lê, reescreve o título, descarta o que é genérico ou
+          fora de escopo e só então publica.
+        </li>
+      </ul>
+
+      <h2>4. Os tipos de lacuna</h2>
+      <p>
+        Cada pergunta recebe um tipo, que descreve <em>que espécie</em> de desconhecimento
+        ela aponta. O tipo é uma leitura do trecho, não uma classificação do artigo.
+      </p>
+      <ul>
+        {kinds.map(([, kind]) => (
+          <li><strong>{kind.label}.</strong> {kind.description}</li>
+        ))}
+      </ul>
+
+      <h2>5. O que o acervo não faz</h2>
+      <ul>
+        <li>Não avalia a qualidade metodológica dos artigos nem dos autores.</li>
+        <li>Não afirma que a lacuna continua aberta hoje — ela estava aberta quando o artigo foi publicado.</li>
+        <li>Não substitui a leitura do original: toda pergunta tem o link do DOI.</li>
+        <li>Não recebe dinheiro, não paga recompensas e não intermedeia contratações.</li>
+      </ul>
+
+      <h2>6. Limitações conhecidas</h2>
+      <ul>
+        <li>
+          <strong>Viés de abstract.</strong> Muitas lacunas só aparecem na discussão do
+          artigo, que não é lida nesta versão.
+        </li>
+        <li>
+          <strong>Cobertura desigual.</strong> Revistas fora do OpenAlex e do SciELO —
+          inclusive parte da produção latino-americana — ficam de fora.
+        </li>
+        <li>
+          <strong>Idioma.</strong> O OpenAlex costuma indexar o abstract em inglês, mesmo
+          quando o artigo é em português ou espanhol.
+        </li>
+        <li>
+          <strong>Falsos positivos.</strong> A triagem automática erra para mais; a
+          revisão humana corrige parte, não tudo. Correções são bem-vindas.
+        </li>
+      </ul>
+
+      <h2>7. Correções e cadência</h2>
+      <p>
+        Um lote novo é publicado a cada quinze dias e cada lote é um conjunto de arquivos
+        versionados no repositório, com data e procedência. Se uma pergunta estiver mal
+        extraída, fora de escopo ou atribuída ao artigo errado, ela é corrigida ou
+        removida com registro no histórico.
+      </p>
+      <p class="muted small">
+        Para apontar um erro, abra uma issue no repositório do projeto ou escreva para o
+        contato indicado na página <a href="/sobre">Sobre</a>.
+      </p>
+    </div>
+  </article>
+</Base>

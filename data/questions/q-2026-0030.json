@@ -1,0 +1,47 @@
+{
+  "id": "q-2026-0030",
+  "title": "O aumento do suicídio no Brasil aprofundou desigualdades regionais?",
+  "quote": "Suicide rates have risen in Brazil, but how this increase has reshaped geographic inequalities is unclear.",
+  "quote_pt": "As taxas de suicídio aumentaram no Brasil, mas não está claro como esse aumento reconfigurou as desigualdades geográficas.",
+  "language": "en",
+  "kind": "fenomeno_pouco_estudado",
+  "topic": "saude-publica",
+  "population": "população brasileira, por estado e macrorregião",
+  "constructs": [
+    "suicídio",
+    "desigualdade geográfica",
+    "tendência temporal"
+  ],
+  "why_it_matters": "A taxa nacional subiu de 4,2 para 7,3 por 100 mil entre 2000 e 2024, mas a média esconde trajetórias estaduais distintas. Saber onde o aumento se concentra é o que permite direcionar prevenção.",
+  "what_would_answer": "Análises espaciais e de série temporal por estado, com correção de sub-registro e causas indeterminadas.",
+  "source": {
+    "doi": "10.1186/s12888-026-08911-3",
+    "title": "Shifting geographic patterns of recorded suicide in Brazil from 2000 to 2024 a nationwide ecological time series and spatial study",
+    "authors": [
+      "Yongwen Cao",
+      "Amanda Conrado Silva Barbosa",
+      "Zhen Liu"
+    ],
+    "year": 2026,
+    "venue": "BMC Psychiatry",
+    "publisher": "BioMed Central",
+    "url": "https://doi.org/10.1186/s12888-026-08911-3",
+    "type": "article",
+    "country": "CN",
+    "countries": [
+      "CN",
+      "BR"
+    ],
+    "license": "cc-by-nc-nd",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.84,
+    "extracted_at": "2026-12-01"
+  }
+}

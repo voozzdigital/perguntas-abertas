@@ -1,0 +1,50 @@
+{
+  "id": "q-2026-0029",
+  "title": "Qual é a expectativa de vida de pessoas LGBTQIAPN+ com câncer no Brasil?",
+  "quote": "Nenhum estudo estimou esperança de vida: as medidas disponíveis foram razões de risco de mortalidade em coortes substitutas (1,24 a 1,25 para mortalidade geral em relações do mesmo sexo) e uma expectativa de vida autorreferida.",
+  "quote_pt": null,
+  "language": "pt",
+  "kind": "lacuna_de_dados",
+  "topic": "saude-publica",
+  "population": "pessoas LGBTQIAPN+ em tratamento oncológico",
+  "constructs": [
+    "esperança de vida",
+    "oncologia",
+    "invisibilidade estatística"
+  ],
+  "why_it_matters": "Nenhum estudo estimou a esperança de vida desse grupo. Os dados oncológicos nem registram orientação sexual e identidade de gênero de forma sistemática, o que impede medir a desigualdade.",
+  "what_would_answer": "Registro sistemático de orientação sexual e identidade de gênero nos serviços de oncologia e coortes com seguimento suficiente para estimar mortalidade.",
+  "source": {
+    "doi": "10.33448/rsd-v15i11.52086",
+    "title": "Entre invisibilidade e equidade: Saúde da pessoa LGBTQPN+ em oncologia e desafios na estimativa da esperança de vida",
+    "authors": [
+      "Wabison Júnior Fernandes dos Santos",
+      "Vitor Rodrigo da Silva dos Santos",
+      "Tânia Lasmar Gonçalves Pugliese",
+      "Lara Beatriz Murari Roma",
+      "Beatriz Goncalves",
+      "Flávio Ademilson Corradini",
+      "Carlos Gabriel Barbosa Silva"
+    ],
+    "year": 2026,
+    "venue": "Research Society and Development",
+    "publisher": "Grupo de Pesquisa Metodologias em Ensino e Aprendizagem em Ciências",
+    "url": "https://doi.org/10.33448/rsd-v15i11.52086",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.85,
+    "extracted_at": "2026-12-01"
+  }
+}

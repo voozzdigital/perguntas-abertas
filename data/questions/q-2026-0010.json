@@ -1,0 +1,58 @@
+{
+  "id": "q-2026-0010",
+  "title": "Estilo de vida e sintomas obsessivo-compulsivos: existe relação?",
+  "quote": "Lifestyle behaviors are modifiable factors associated with mental health outcomes, though their relationship with obsessive-compulsive symptoms remains understudied.",
+  "quote_pt": "Os comportamentos de estilo de vida são fatores modificáveis associados a desfechos de saúde mental, mas sua relação com sintomas obsessivo-compulsivos permanece pouco estudada.",
+  "language": "en",
+  "kind": "fenomeno_pouco_estudado",
+  "topic": "psicologia-clinica",
+  "population": "universitários equatorianos",
+  "constructs": [
+    "estilo de vida",
+    "sintomas obsessivo-compulsivos",
+    "saúde mental"
+  ],
+  "why_it_matters": "Comportamentos de estilo de vida são modificáveis e já foram associados a outros desfechos de saúde mental. A relação com sintomas obsessivo-compulsivos, porém, quase não foi testada, e menos ainda na América Latina.",
+  "what_would_answer": "Estudos longitudinais que testem a direção da associação e o efeito de mudanças de estilo de vida sobre sintomas obsessivo-compulsivos.",
+  "source": {
+    "doi": "10.1016/j.jadr.2026.101225",
+    "title": "Lifestyle medicine domains associated with obsessive-compulsive symptoms in Ecuadorian university students: A cross-sectional study",
+    "authors": [
+      "Diana Glicelia Tomalá-Castro",
+      "Camila Miño",
+      "Fiorella Quiroz-Cárdenas",
+      "Emily Cisneros-Vásquez",
+      "José Adrián Montenegro-Espinosa",
+      "Jorge Eduardo Olivares Arancibia",
+      "Héctor Gutiérrez‐Espinoza",
+      "Rodrigo Yáñez-Sepúlveda",
+      "Dong Keon Yon",
+      "José Francisco López-Gil"
+    ],
+    "year": 2026,
+    "venue": "Journal of Affective Disorders Reports",
+    "publisher": "Elsevier BV",
+    "url": "https://doi.org/10.1016/j.jadr.2026.101225",
+    "type": "article",
+    "country": "AD",
+    "countries": [
+      "EC",
+      "PT",
+      "CL",
+      "PY",
+      "KR",
+      "AD"
+    ],
+    "license": "cc-by-nc-nd",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.8,
+    "extracted_at": "2026-12-01"
+  }
+}

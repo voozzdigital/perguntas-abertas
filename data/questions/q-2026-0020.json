@@ -1,0 +1,50 @@
+{
+  "id": "q-2026-0020",
+  "title": "O Questionário de Sono de Oviedo funciona em universitários peruanos?",
+  "quote": "There are various instruments available to assess these disorders, of which the Oviedo Sleep Questionnaire deserves special mention; however, no studies have analyzed its validity and reliability.",
+  "quote_pt": "Há diversos instrumentos para avaliar esses transtornos, entre eles o Questionário de Sono de Oviedo; no entanto, nenhum estudo analisou sua validade e confiabilidade.",
+  "language": "en",
+  "kind": "instrumento_nao_validado",
+  "topic": "psicometria",
+  "population": "universitários peruanos",
+  "constructs": [
+    "qualidade do sono",
+    "validade",
+    "confiabilidade"
+  ],
+  "why_it_matters": "O instrumento é citado como referência em sono, mas sem estudos de validade não se pode usá-lo para comparar populações latino-americanas.",
+  "what_would_answer": "Estudos de validade e confiabilidade em amostras representativas de vários países da região.",
+  "source": {
+    "doi": "10.3389/fpsyg.2026.2018971",
+    "title": "Psychometric properties of the Oviedo Sleep Questionnaire in a sample of Peruvian university students",
+    "authors": [
+      "Andy Rick Sánchez‐Villena",
+      "Karen Chicoma Seclén",
+      "Tito Sánchez Medina",
+      "Daniel Edgardo Yupanqui-Lorenzo",
+      "Isabella Temple-Focón",
+      "Darwin Damian Pintado",
+      "Leydi Ríos Linares"
+    ],
+    "year": 2026,
+    "venue": "Frontiers in Psychology",
+    "publisher": "Frontiers Media",
+    "url": "https://doi.org/10.3389/fpsyg.2026.2018971",
+    "type": "article",
+    "country": "PE",
+    "countries": [
+      "PE"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.8,
+    "extracted_at": "2026-12-01"
+  }
+}

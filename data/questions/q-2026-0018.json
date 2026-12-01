@@ -1,0 +1,46 @@
+{
+  "id": "q-2026-0018",
+  "title": "Quem faz palhaçoterapia também se beneficia dela?",
+  "quote": "Although studies have explored the impact of clown therapy on target populations receiving the intervention, little is known about its effects on those who practice it, particularly healthcare students and professionals and their sociocommunicative skills.",
+  "quote_pt": "Embora estudos tenham explorado o impacto da palhaçoterapia nas populações que recebem a intervenção, pouco se sabe sobre seus efeitos em quem a pratica, em especial estudantes e profissionais de saúde e suas habilidades sociocomunicativas.",
+  "language": "en",
+  "kind": "fenomeno_pouco_estudado",
+  "topic": "saude-mental",
+  "population": "estudantes e profissionais de saúde que atuam como palhaços",
+  "constructs": [
+    "palhaçoterapia",
+    "habilidades sociocomunicativas",
+    "formação em saúde"
+  ],
+  "why_it_matters": "Os estudos olham para os pacientes. Os efeitos sobre quem pratica — em empatia, comunicação e desgaste — quase não foram medidos, embora a prática seja formativa.",
+  "what_would_answer": "Estudos longitudinais com quem inicia a prática, comparando habilidades sociocomunicativas antes e depois, e com grupo de comparação.",
+  "source": {
+    "doi": "10.21203/rs.3.rs-10778431/v1",
+    "title": "The impacts of training and practice in clown therapy on the sociocommunicative skills of healthcare students and professionals: a cross-sectional observational study",
+    "authors": [
+      "Maria Eduarda Melo Cerqueira",
+      "Eugênia Martins Gerolomo",
+      "Antônio Silaide de Araújo Júnior"
+    ],
+    "year": 2026,
+    "venue": "Research Square",
+    "publisher": null,
+    "url": "https://doi.org/10.21203/rs.3.rs-10778431/v1",
+    "type": "preprint",
+    "country": "BR",
+    "countries": [
+      "BR"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "preprint"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.78,
+    "extracted_at": "2026-12-01"
+  }
+}

@@ -1,0 +1,34 @@
+---
+interface Props {
+  path: string;
+}
+
+const { path } = Astro.props;
+
+const links = [
+  { href: '/perguntas', label: 'Perguntas' },
+  { href: '/metodo', label: 'Método' },
+  { href: '/fontes', label: 'Fontes' },
+  { href: '/sobre', label: 'Sobre' },
+];
+
+function isCurrent(href: string): boolean {
+  if (href === '/') return path === '/';
+  return path === href || path.startsWith(`${href}/`);
+}
+---
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="/">
+      Perguntas Abertas<span class="dot" aria-hidden="true">.</span>
+    </a>
+    <nav class="site-nav" aria-label="Navegação principal">
+      {links.map((link) => (
+        <a href={link.href} aria-current={isCurrent(link.href) ? 'page' : undefined}>
+          {link.label}
+        </a>
+      ))}
+    </nav>
+  </div>
+</header>

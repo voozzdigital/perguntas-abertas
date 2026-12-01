@@ -1,0 +1,181 @@
+---
+import Base from '../../layouts/Base.astro';
+import QuestionCard from '../../components/QuestionCard.astro';
+import { questions, related } from '../../lib/questions';
+import { KINDS, TOPICS, countryName } from '../../lib/taxonomy';
+import { authorList, fullCitation, runLabel, shortCitation, truncate } from '../../lib/format';
+import type { Question } from '../../lib/types';
+
+export function getStaticPaths() {
+  return questions.map((question) => ({ params: { id: question.id }, props: { question } }));
+}
+
+interface Props {
+  question: Question;
+}
+
+const { question } = Astro.props;
+const kind = KINDS[question.kind];
+const topic = TOPICS[question.topic];
+const citation = fullCitation(question);
+const others = related(question);
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Question',
+  name: question.title,
+  text: question.quote,
+  dateCreated: question.provenance.extracted_at,
+  inLanguage: question.language,
+  citation: citation,
+  about: question.constructs.map((name) => ({ '@type': 'Thing', name })),
+};
+---
+
+<Base
+  title={question.title}
+  description={truncate(question.why_it_matters, 155)}
+  path={`/perguntas/${question.id}`}
+>
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+  <article class="wrap">
+    <header class="question-head">
+      <p class="small"><a href="/perguntas">← todas as perguntas</a></p>
+      <div class="badges" style="margin-top: 1.25rem;">
+        <span class="badge">{kind.label}</span>
+        <span class="badge topic">{topic}</span>
+        <span class="badge lang">{question.language}</span>
+      </div>
+      <h1>{question.title}</h1>
+    </header>
+
+    <div class="quote-block">
+      <blockquote lang={question.language}>{question.quote}</blockquote>
+      {question.quote_pt && (
+        <p class="translation" lang="pt-BR">{question.quote_pt}</p>
+      )}
+      <p class="attribution">
+        {'Trecho do abstract de '}
+        <em>{truncate(question.source.title, 90)}</em>
+        {question.source.venue ? ` · ${question.source.venue}` : ''}
+        {` — ${shortCitation(question)}.`}
+      </p>
+      {question.source.url && (
+        <p class="attribution" style="margin-top: .45rem;">
+          <a href={question.source.url} rel="noopener noreferrer" target="_blank">Ler o original →</a>
+        </p>
+      )}
+    </div>
+
+    <div class="question-body">
+      <div>
+        <section class="field">
+          <h2>Por que importa</h2>
+          <p>{question.why_it_matters}</p>
+        </section>
+
+        <section class="field">
+          <h2>O que responderia</h2>
+          <p>{question.what_would_answer}</p>
+        </section>
+
+        <section class="field">
+          <h2>Recorte</h2>
+          <p>
+            {question.population ?? 'População não especificada no abstract.'}
+            {question.constructs.length > 0 && (
+              <>
+                <br />
+                <span class="muted small">Construtos: {question.constructs.join(', ')}.</span>
+              </>
+            )}
+          </p>
+        </section>
+
+        <section class="field">
+          <h2>Sobre este tipo de lacuna</h2>
+          <p class="muted">{kind.description}</p>
+        </section>
+
+        <hr class="rule" />
+
+        <section class="field">
+          <h2>Como citar a pergunta</h2>
+          <p class="small" style="color: var(--muted);">
+            Se usar esta pergunta em um texto, cite o artigo de origem — a pergunta é
+            uma leitura dele, não uma fonte independente.
+          </p>
+          <p class="small mono" style="margin-top: 0.6rem; line-height: 1.6;">{citation}</p>
+        </section>
+      </div>
+
+      <aside class="side">
+        <div class="panel">
+          <h2>Artigo de origem</h2>
+          <p class="authors">
+            {authorList(question.source.authors, 6)}
+          </p>
+          <dl>
+            <div>
+              <dt>Veículo</dt>
+              <dd>{question.source.venue ?? '—'}</dd>
+            </div>
+            <div>
+              <dt>Ano</dt>
+              <dd>{question.source.year ?? '—'}</dd>
+            </div>
+            <div>
+              <dt>Tipo</dt>
+              <dd>{question.source.source_type === 'preprint' ? 'Preprint' : 'Artigo revisado por pares'}</dd>
+            </div>
+            <div>
+              <dt>País</dt>
+              <dd>{countryName(question.source.country)}</dd>
+            </div>
+            <div>
+              <dt>Acesso</dt>
+              <dd>
+                {question.source.open_access ? 'Aberto' : 'Restrito'}
+                {question.source.license && ` · ${question.source.license.toUpperCase()}`}
+              </dd>
+            </div>
+          </dl>
+          {question.source.url && (
+            <p style="margin-top: 1rem;">
+              <a class="small" href={question.source.url} rel="noopener noreferrer" target="_blank">
+                Abrir o artigo →
+              </a>
+            </p>
+          )}
+        </div>
+
+        <div class="panel">
+          <h2>Procedência</h2>
+          <p class="small">
+            Extraída do lote de {runLabel(question.provenance.run)}
+            {question.provenance.confidence !== null && (
+              <> · confiança {question.provenance.confidence.toFixed(2)}</>
+            )}
+            <br />
+            Revisão: {question.provenance.review === 'manual' ? 'humana' : question.provenance.review}
+            <br />
+            Verificação: citação conferida contra o abstract
+          </p>
+        </div>
+      </aside>
+    </div>
+
+    <hr class="rule" />
+
+    <section>
+      <div class="section-head">
+        <h2>Outras perguntas</h2>
+        <a class="more" href="/perguntas">ver todas →</a>
+      </div>
+      <div class="card-grid">
+        {others.map((other) => <QuestionCard question={other} />)}
+      </div>
+    </section>
+  </article>
+</Base>

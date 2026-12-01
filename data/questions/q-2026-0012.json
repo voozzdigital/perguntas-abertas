@@ -1,0 +1,53 @@
+{
+  "id": "q-2026-0012",
+  "title": "A cannabis medicinal funciona para insônia?",
+  "quote": "The role of medical cannabis in the treatment of insomnia remains unclear because of limited and heterogeneous evidence.",
+  "quote_pt": "O papel da cannabis medicinal no tratamento da insônia permanece incerto por causa de evidências limitadas e heterogêneas.",
+  "language": "en",
+  "kind": "evidencia_conflitante",
+  "topic": "psicologia-clinica",
+  "population": "adultos com insônia",
+  "constructs": [
+    "cannabis medicinal",
+    "insônia",
+    "eficácia"
+  ],
+  "why_it_matters": "O uso clínico cresce, mas as diretrizes não recomendam porque a evidência é limitada e heterogênea. Pacientes e clínicos decidem sem base sólida.",
+  "what_would_answer": "Ensaios randomizados com poder adequado, seguimento longo e desfechos padronizados de sono e eventos adversos.",
+  "source": {
+    "doi": "10.1002/14651858.cd016216.pub2",
+    "title": "Medical cannabis for the treatment of insomnia",
+    "authors": [
+      "Lucia B Varela",
+      "Joselyn Elizabeth Miño Zambrano",
+      "Brenda Maura Goncalves Costa",
+      "Guilherme Santos Marques da Silva",
+      "Camila Micaela Escobar Liquitay",
+      "Samanta Díaz Menai",
+      "Nicolás Meza",
+      "Luis Garegnani"
+    ],
+    "year": 2026,
+    "venue": "Cochrane Database of Systematic Reviews",
+    "publisher": "Wiley",
+    "url": "https://doi.org/10.1002/14651858.cd016216.pub2",
+    "type": "review",
+    "country": "AR",
+    "countries": [
+      "AR",
+      "CA",
+      "CL"
+    ],
+    "license": null,
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.88,
+    "extracted_at": "2026-12-01"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "q-2026-0016",
+  "title": "Como a dor psicológica leva ao planejamento suicida em adolescentes brasileiros?",
+  "quote": "Suicidal behavior among adolescents in low- and middle-income countries remains understudied in ideation-to-action frameworks.",
+  "quote_pt": "O comportamento suicida entre adolescentes de países de baixa e média renda continua pouco estudado nos modelos que ligam a ideação à ação.",
+  "language": "en",
+  "kind": "populacao_nao_estudada",
+  "topic": "psicologia-clinica",
+  "population": "adolescentes de 14 a 19 anos em escolas públicas de Pernambuco",
+  "constructs": [
+    "dor psicológica",
+    "desesperança",
+    "conexão social",
+    "suicídio"
+  ],
+  "why_it_matters": "Os modelos que ligam ideação a ação foram construídos majoritariamente em países de alta renda. Testá-los em adolescentes brasileiros é o que permite saber se a prevenção pode ser importada.",
+  "what_would_answer": "Estudos longitudinais que testem a transição entre ideação e planejamento, com medidas de conexão familiar, escolar e de pares.",
+  "source": {
+    "doi": "10.1016/j.psychres.2026.117557",
+    "title": "Psychological pain, hopelessness, and social connectedness in the suicidal process among Brazilian adolescents: empirical contributions to the three-step theory",
+    "authors": [
+      "Carlos Alberto Moreno Moya",
+      "Ann‐Marie Küchler",
+      "Fernanda Cunha Soares",
+      "Rodrigo Antunes Lima",
+      "Andrea Miranda-Mendizábal",
+      "Mauro Virgílio Gomes de Barros"
+    ],
+    "year": 2026,
+    "venue": "Psychiatry Research",
+    "publisher": "Elsevier BV",
+    "url": "https://doi.org/10.1016/j.psychres.2026.117557",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR",
+      "ES"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.82,
+    "extracted_at": "2026-12-01"
+  }
+}

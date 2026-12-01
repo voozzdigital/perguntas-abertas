@@ -1,0 +1,47 @@
+{
+  "id": "q-2026-0001",
+  "title": "Como avaliar a leitura em línguas originárias sem instrumentos validados?",
+  "quote": "La falta de instrumentos para evaluar la lectura en lenguas originarias limita el diagnóstico de la alfabetización en lengua materna, elemento esencial para el aprendizaje.",
+  "quote_pt": "A falta de instrumentos para avaliar a leitura em línguas originárias limita o diagnóstico da alfabetização na língua materna, elemento essencial para a aprendizagem.",
+  "language": "es",
+  "kind": "instrumento_nao_validado",
+  "topic": "psicometria",
+  "population": "crianças indígenas falantes de línguas originárias no México",
+  "constructs": [
+    "avaliação da leitura",
+    "alfabetização",
+    "línguas originárias"
+  ],
+  "why_it_matters": "Sem instrumentos na língua materna não se mede alfabetização nem se compara o aprendizado com o ensino em espanhol. O artigo valida um instrumento para o tsotsil, e a lacuna continua aberta para as demais línguas indígenas da região.",
+  "what_would_answer": "Instrumentos validados para outras línguas originárias, com evidência de unidimensionalidade, confiabilidade e funcionamento diferencial dos itens.",
+  "source": {
+    "doi": "10.15366/riee2026.19.2.003",
+    "title": "Diseño y Validación del Instrumento MIA-Tsotsil para Evaluar Aprendizajes Básicos de Lectura en Lengua Bats’i k’op",
+    "authors": [
+      "Samana Vergara-Lope",
+      "Felipe Hevia",
+      "Anabel Velásquez-Durán",
+      "Edgar Santiago González Martínez"
+    ],
+    "year": 2026,
+    "venue": "Revista Iberoamericana de Evaluación Educativa",
+    "publisher": "Red Iberoamericana de Investigación sobre Cambio y Eficacia Escolar (RINACE)",
+    "url": "https://doi.org/10.15366/riee2026.19.2.003",
+    "type": "article",
+    "country": "MX",
+    "countries": [
+      "MX"
+    ],
+    "license": "cc-by-nc-nd",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.88,
+    "extracted_at": "2026-12-01"
+  }
+}

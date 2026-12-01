@@ -1,0 +1,48 @@
+{
+  "id": "q-2026-0008",
+  "title": "O Método Trezentos reduz ansiedade em avaliações?",
+  "quote": "Nenhum estudo emprega ensaio controlado, e a ansiedade, desfecho que motivou o método, nunca foi medida antes e depois com instrumento validado.",
+  "quote_pt": null,
+  "language": "pt",
+  "kind": "lacuna_de_intervencao",
+  "topic": "psicologia-educacional",
+  "population": "estudantes universitários brasileiros",
+  "constructs": [
+    "aprendizagem cooperativa",
+    "ansiedade em avaliações",
+    "evasão"
+  ],
+  "why_it_matters": "O método foi criado para enfrentar reprovação, evasão e ansiedade, mas nenhuma aplicação empregou ensaio controlado nem mediu ansiedade com instrumento validado. A eficácia é presumida, não demonstrada.",
+  "what_would_answer": "Um ensaio controlado com medida de ansiedade antes e depois, usando instrumento validado.",
+  "source": {
+    "doi": "10.54901/educa.v9.v8-096",
+    "title": "Entre a segunda chance e a interdependência: o método trezentos como aprendizagem cooperativa nomeada, mas não apropriada (revisão de orientação sistemática e análise lexicométrica, 2015-2026)",
+    "authors": [
+      "José Eduardo de Carvalho Lima",
+      "Ana Cristina Martins Sousa",
+      "José Galberto Martins da Costa",
+      "Gardênia Gonçalves Rodrigues",
+      "Lindsey Rayanne Vieira Grangeiro"
+    ],
+    "year": 2026,
+    "venue": "Revista edUCA - Revista Multidisciplinar da Faculdade Católica Paulista",
+    "publisher": null,
+    "url": "https://doi.org/10.54901/educa.v9.v8-096",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR"
+    ],
+    "license": "cc-by-nc",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.9,
+    "extracted_at": "2026-12-01"
+  }
+}

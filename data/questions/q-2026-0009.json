@@ -1,0 +1,49 @@
+{
+  "id": "q-2026-0009",
+  "title": "Quem atende pessoas com uso de drogas adoece — e fora dos países ricos?",
+  "quote": "These associations, particularly the contrast between perceived and recorded workload, may partly reflect shared self-report measurement; longitudinal, confounder-adjusted studies outside high-income countries are needed.",
+  "quote_pt": "Essas associações, em especial o contraste entre carga de trabalho percebida e registrada, podem refletir em parte o uso de autorrelato; faltam estudos longitudinais, ajustados para confundidores, fora dos países de alta renda.",
+  "language": "en",
+  "kind": "populacao_nao_estudada",
+  "topic": "psicologia-organizacional",
+  "population": "equipes de tratamento de uso de substâncias e redução de danos",
+  "constructs": [
+    "burnout",
+    "carga de trabalho",
+    "estigma"
+  ],
+  "why_it_matters": "A prevalência de burnout nessa força de trabalho varia de 33% a 75% conforme o instrumento, e nove dos dez países com estudos são de alta renda. Sem dados locais, o dimensionamento de equipes é feito no escuro.",
+  "what_would_answer": "Estudos longitudinais, ajustados para confundidores, em países de média e baixa renda, com medidas de carga de trabalho que não dependam só de autorrelato.",
+  "source": {
+    "doi": "10.3390/ijerph23111420",
+    "title": "Prevalence, Determinants and Turnover-Related Consequences of Burnout Among the Substance Use Disorder Treatment and Harm Reduction Workforce: A Systematic Review and Meta-Analysis",
+    "authors": [
+      "Johanna Alcívar Ponce",
+      "Wilson Alexander Zambrano Vélez",
+      "Elena Ileana Muñoz Mirabá",
+      "Gioryi Augusto Sornoza Zavala",
+      "Eduardo Fabio Henríquez Mendoza",
+      "Viviana Carrera Panchana"
+    ],
+    "year": 2026,
+    "venue": "International Journal of Environmental Research and Public Health",
+    "publisher": "Multidisciplinary Digital Publishing Institute",
+    "url": "https://doi.org/10.3390/ijerph23111420",
+    "type": "review",
+    "country": "EC",
+    "countries": [
+      "EC"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.83,
+    "extracted_at": "2026-12-01"
+  }
+}

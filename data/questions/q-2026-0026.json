@@ -1,0 +1,54 @@
+{
+  "id": "q-2026-0026",
+  "title": "Como famílias de mulheres trans com HIV se organizam na América Latina?",
+  "quote": "Furthermore, there is no research that explores these family environments in Latin America and the Caribbean.",
+  "quote_pt": "Além disso, não há pesquisas que explorem esses ambientes familiares na América Latina e no Caribe.",
+  "language": "en",
+  "kind": "populacao_nao_estudada",
+  "topic": "psicologia-social",
+  "population": "mulheres transgênero vivendo com HIV na República Dominicana e no Caribe",
+  "constructs": [
+    "ambiente familiar",
+    "aceitação",
+    "HIV"
+  ],
+  "why_it_matters": "Aceitação e rejeição familiar costumam ser medidas isoladamente. Sem tipologias locais, programas de apoio familiar importam modelos de outros contextos.",
+  "what_would_answer": "Estudos qualitativos e longitudinais em outros países da região, com tipologias comparáveis.",
+  "source": {
+    "doi": "10.1080/13691058.2026.2763640",
+    "title": "Qualitative typologies of family environments of transfeminine adults living with HIV in Santo Domingo, Dominican Republic",
+    "authors": [
+      "Isabella C. A. Higgins",
+      "Tamar Goldenberg",
+      "Ankur Srivastava",
+      "Deshira D. Wallace",
+      "Sarah D. Mills",
+      "Hoisex Gómez",
+      "Martha Pérez",
+      "Yeycy Donastorg",
+      "Deanna L. Kerrigan",
+      "Clare Barrington"
+    ],
+    "year": 2026,
+    "venue": "Culture Health & Sexuality",
+    "publisher": "Taylor & Francis",
+    "url": "https://doi.org/10.1080/13691058.2026.2763640",
+    "type": "article",
+    "country": "US",
+    "countries": [
+      "US",
+      "DO"
+    ],
+    "license": null,
+    "open_access": false,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.75,
+    "extracted_at": "2026-12-01"
+  }
+}

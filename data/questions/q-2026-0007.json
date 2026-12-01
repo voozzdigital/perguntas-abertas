@@ -1,0 +1,45 @@
+{
+  "id": "q-2026-0007",
+  "title": "Como a escola apoia a linguagem oral de filhos ouvintes de pais surdos?",
+  "quote": "They also highlight a scarcity of studies on the schooling and oral language development of CODAs in Early Childhood Education, pointing to the need to expand research on the social and pedagogical conditions that foster their participation and linguistic development.",
+  "quote_pt": "Os estudos também destacam a escassez de pesquisas sobre a escolarização e o desenvolvimento da linguagem oral de CODAs na Educação Infantil, apontando a necessidade de ampliar a investigação sobre as condições sociais e pedagógicas que favorecem sua participação e seu desenvolvimento linguístico.",
+  "language": "en",
+  "kind": "populacao_nao_estudada",
+  "topic": "psicologia-do-desenvolvimento",
+  "population": "crianças CODAs na Educação Infantil",
+  "constructs": [
+    "linguagem oral",
+    "CODA",
+    "educação infantil"
+  ],
+  "why_it_matters": "CODAs crescem entre a língua de sinais dos pais e a língua oral da escola. A escassez de estudos sobre escolarização e linguagem nesse contexto deixa a prática pedagógica sem referência.",
+  "what_would_answer": "Estudos longitudinais e etnográficos sobre práticas escolares e desenvolvimento linguístico de CODAs, com medidas de linguagem.",
+  "source": {
+    "doi": "10.36311/2358-8845.2026.v13n3.e026028",
+    "title": "DESENVOLVIMENTO DA LINGUAGEM ORAL DA CRIANÇA CODA: O QUE REVELAM OS ESTUDOS?",
+    "authors": [
+      "Karlla Patrícia Zloccowick Borner de OLIVEIRA",
+      "Ana Paula de Freitas"
+    ],
+    "year": 2026,
+    "venue": "REVISTA DIÁLOGOS E PERSPECTIVAS EM EDUCAÇÃO ESPECIAL",
+    "publisher": "Unesp de Marília",
+    "url": "https://doi.org/10.36311/2358-8845.2026.v13n3.e026028",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.8,
+    "extracted_at": "2026-12-01"
+  }
+}

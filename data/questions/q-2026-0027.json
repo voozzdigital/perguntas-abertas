@@ -1,0 +1,47 @@
+{
+  "id": "q-2026-0027",
+  "title": "A IA generativa melhora ou piora o bem-estar de quem trabalha no setor público?",
+  "quote": "Generative artificial intelligence is expanding across the public sector, yet how it affects the well-being of those who use it remains unknown.",
+  "quote_pt": "A inteligência artificial generativa avança pelo setor público, mas ainda não se sabe como ela afeta o bem-estar de quem a utiliza.",
+  "language": "en",
+  "kind": "fenomeno_pouco_estudado",
+  "topic": "psicologia-organizacional",
+  "population": "servidores públicos no Equador",
+  "constructs": [
+    "IA generativa",
+    "bem-estar no trabalho",
+    "carga laboral"
+  ],
+  "why_it_matters": "A adoção avança mais rápido que a evidência sobre seus efeitos psicossociais. Sem isso, políticas de implementação tratam bem-estar como efeito colateral.",
+  "what_would_answer": "Estudos longitudinais e quase-experimentais que meçam bem-estar antes e depois da adoção, com grupos de comparação.",
+  "source": {
+    "doi": "10.62131/mlaj-v4-n3-025",
+    "title": "IA generativa y bienestar laboral: efectos en el desempeño percibido y la carga laboral en el sector público",
+    "authors": [
+      "Letty Teolinda Sánchez-Leguísamo",
+      "Saby del Rocío Chávez-Morales",
+      "Dolores Ramón",
+      "Julián Coronel-Reyes"
+    ],
+    "year": 2026,
+    "venue": "Multidisciplinary Latin American Journal (MLAJ)",
+    "publisher": "Editorial Investigativa Latinoamericana (SciELa)",
+    "url": "https://doi.org/10.62131/mlaj-v4-n3-025",
+    "type": "article",
+    "country": "EC",
+    "countries": [
+      "EC"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.8,
+    "extracted_at": "2026-12-01"
+  }
+}

@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="Página não encontrada" description="O endereço não existe neste acervo." path="/404" noindex>
+  <section class="wrap" style="padding-block: 5rem;">
+    <p class="eyebrow">Erro 404</p>
+    <h1 style="font-size: clamp(2rem, 5vw, 3rem); max-width: 20ch;">Esta pergunta não existe — ainda.</h1>
+    <p class="lede" style="margin-top: 1.25rem;">
+      O endereço pode ter mudado, ou a pergunta pode ter sido removida em uma correção.
+      O acervo completo está na lista.
+    </p>
+    <p style="margin-top: 2rem;"><a class="badge" href="/perguntas">Ver todas as perguntas</a></p>
+  </section>
+</Base>

@@ -1,0 +1,60 @@
+{
+  "id": "q-2026-0013",
+  "title": "Os estágios transdiagnósticos valem para jovens fora da clínica?",
+  "quote": "Specifically, it is unknown whether the prevalence and external correlates of stage allocation mirror those observed in clinical samples, whether the model performs consistently across the full 12-25-year developmental window, and whether all individuals in the general population can be meaningfully classified within this framework.",
+  "quote_pt": "Especificamente, não se sabe se a prevalência e os correlatos externos da alocação em estágios espelham os observados em amostras clínicas, se o modelo se comporta de forma consistente ao longo de toda a janela de 12 a 25 anos e se todas as pessoas da população geral podem ser classificadas de modo significativo nesse quadro.",
+  "language": "en",
+  "kind": "populacao_nao_estudada",
+  "topic": "psicologia-clinica",
+  "population": "adolescentes e adultos jovens de 12 a 25 anos em coortes comunitárias",
+  "constructs": [
+    "estadiamento transdiagnóstico",
+    "saúde mental",
+    "população geral"
+  ],
+  "why_it_matters": "O modelo de estadiamento foi construído em amostras clínicas. Se não se sustenta na população geral, não serve como ferramenta de triagem em saúde pública.",
+  "what_would_answer": "Aplicação do algoritmo em coortes comunitárias representativas, com verificação de prevalência, correlatos e classificabilidade de todos os participantes.",
+  "source": {
+    "doi": "10.1111/eip.70304",
+    "title": "Characterizing Transdiagnostic Stages of Mental Health Problems in a Community‐Based Youth Cohort",
+    "authors": [
+      "Letícia Müller Haas",
+      "Sahâmia Martins Ribeiro",
+      "Samantha Xavier Souza",
+      "Aswin Ratheesh",
+      "Frank Iorfino",
+      "Maurício Scopel Hoffmann",
+      "Christian Kieling",
+      "Luís Augusto Rohde",
+      "Eurípedes Constantino Miguel",
+      "Rodrigo A. Bressan",
+      "Giovanni Abrahão Salum",
+      "Jai  L. Shah",
+      "Pedro Mário Pan"
+    ],
+    "year": 2026,
+    "venue": "Early Intervention in Psychiatry",
+    "publisher": "Wiley",
+    "url": "https://doi.org/10.1111/eip.70304",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR",
+      "CA",
+      "AU",
+      "GB",
+      "US"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.84,
+    "extracted_at": "2026-12-01"
+  }
+}

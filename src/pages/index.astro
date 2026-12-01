@@ -1,0 +1,81 @@
+---
+import Base from '../layouts/Base.astro';
+import QuestionCard from '../components/QuestionCard.astro';
+import { questions, stats } from '../lib/questions';
+
+const latest = questions.slice(0, 6);
+const description =
+  'Um acervo aberto de perguntas em aberto na psicologia feita no Brasil e na América Latina, extraídas dos próprios artigos e preprints.';
+---
+
+<Base title="Perguntas Abertas" description={description} path="/">
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Psicologia · Brasil e América Latina</p>
+      <h1>O que a psicologia ainda não sabe, dito pelos próprios artigos.</h1>
+      <p class="lede">
+        Cada pergunta deste acervo vem de uma frase literal de um artigo ou preprint
+        publicado na região, em que os autores afirmam o que falta saber. Nada é
+        parafraseado e nada é encomendado: a fonte é sempre citada e verificável.
+      </p>
+
+      <div class="stats">
+        <div class="stat"><strong>{stats.questions}</strong><span>perguntas</span></div>
+        <div class="stat"><strong>{stats.articles}</strong><span>artigos de origem</span></div>
+        <div class="stat"><strong>{stats.venues}</strong><span>revistas e servidores</span></div>
+        <div class="stat"><strong>{stats.topics}</strong><span>temas</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Perguntas recentes</h2>
+        <a class="more" href="/perguntas">ver todas →</a>
+      </div>
+      <div class="card-grid">
+        {latest.map((question) => <QuestionCard question={question} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Como uma pergunta chega aqui</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>Coleta a cada quinze dias</h3>
+          <p>
+            Um robô consulta o OpenAlex e o SciELO em busca de artigos e preprints de
+            psicologia com ao menos uma instituição latino-americana, publicados no
+            período.
+          </p>
+        </div>
+        <div class="step">
+          <h3>Leitura e extração</h3>
+          <p>
+            Um modelo de linguagem lê os abstracts e identifica frases que declaram uma
+            lacuna. Toda citação precisa existir palavra por palavra no texto original.
+          </p>
+        </div>
+        <div class="step">
+          <h3>Revisão antes de publicar</h3>
+          <p>
+            O lote vira uma proposta de mudança no repositório. Uma pessoa revisa,
+            corrige títulos e descarta o que for genérico — só então o site é publicado.
+          </p>
+        </div>
+      </div>
+
+      <div class="note">
+        <strong>O que este site não é.</strong> Não há recompensas, bounties, pagamentos
+        ou cadastro. O acervo não avalia a qualidade dos artigos e não substitui a
+        leitura do original: ele apenas reúne, com atribuição, o que os próprios autores
+        declararam não saber.
+      </div>
+    </div>
+  </section>
+</Base>

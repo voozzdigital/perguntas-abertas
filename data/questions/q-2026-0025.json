@@ -1,0 +1,46 @@
+{
+  "id": "q-2026-0025",
+  "title": "Como adolescentes LGBTQ+ de Buenos Aires avaliam o próprio bem-estar?",
+  "quote": "Argentina may be considered a regional leader in gender and sexual diversity policy, yet relatively little is known about LGBTQ+ adolescents' lived experiences.",
+  "quote_pt": "A Argentina pode ser considerada líder regional em políticas de diversidade sexual e de gênero, mas ainda se sabe relativamente pouco sobre as experiências vividas por adolescentes LGBTQ+.",
+  "language": "en",
+  "kind": "populacao_nao_estudada",
+  "topic": "psicologia-social",
+  "population": "estudantes de 16 a 18 anos em escolas de Buenos Aires",
+  "constructs": [
+    "bem-estar subjetivo",
+    "juventude LGBTQ+",
+    "essencialismo de gênero"
+  ],
+  "why_it_matters": "A Argentina é referência regional em políticas de diversidade, mas quase não há dados sobre a experiência vivida por esses adolescentes — a distância entre direito e realidade fica invisível.",
+  "what_would_answer": "Estudos representativos e longitudinais com medidas de bem-estar, discriminação escolar e apoio familiar.",
+  "source": {
+    "doi": "10.3389/frsps.2026.1925505",
+    "title": "From rights to reality: gender essentialism and subjective wellbeing among LGBTQ+ youth in Buenos Aires",
+    "authors": [
+      "Darío Judzik",
+      "Verónica Melisa Stewart",
+      "Cecilia I. Calero"
+    ],
+    "year": 2026,
+    "venue": "Frontiers in Social Psychology",
+    "publisher": "Frontiers Media",
+    "url": "https://doi.org/10.3389/frsps.2026.1925505",
+    "type": "article",
+    "country": "AR",
+    "countries": [
+      "AR"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.82,
+    "extracted_at": "2026-12-01"
+  }
+}

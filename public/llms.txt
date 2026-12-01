@@ -1,0 +1,35 @@
+# Perguntas Abertas
+
+> Acervo aberto de perguntas em aberto na psicologia feita no Brasil e na América
+> Latina. Cada pergunta é um trecho literal do abstract de um artigo ou preprint,
+> em que os autores declaram o que ainda não se sabe, com a fonte citada.
+
+## O que é
+
+- As perguntas vêm de artigos e preprints publicados na América Latina e
+  indexados pelo OpenAlex, campo Psychology.
+- A citação de cada pergunta existe palavra por palavra no abstract original.
+- Não há recompensas, pagamentos, cadastro ou anúncios.
+- O acervo não avalia a qualidade dos artigos e não afirma que a lacuna continua
+  aberta hoje: registra o que foi declarado naquele artigo, naquela data.
+
+## Páginas
+
+- /perguntas — lista completa, com filtros por tema, tipo de lacuna, idioma e ano
+- /perguntas/<id> — uma pergunta, sua citação, fonte e desdobramentos
+- /metodo — coleta, extração, verificação e limitações
+- /fontes — bases de dados, licenças e critérios de atribuição
+- /sobre — o projeto e o contato
+- /rss.xml — feed das perguntas mais recentes
+
+## Dados
+
+Cada pergunta é um arquivo JSON em `data/questions/` no repositório. O formato
+inclui `id`, `title`, `quote` (literal), `quote_pt`, `kind`, `topic`,
+`population`, `constructs`, `why_it_matters`, `what_would_answer`, `source` e
+`provenance`.
+
+## Como citar
+
+Cite o artigo de origem, não este site: a pergunta é uma leitura do artigo. A
+página de cada pergunta traz a referência completa e o DOI.

@@ -1,0 +1,48 @@
+{
+  "id": "q-2026-0023",
+  "title": "Terapeutas identificam emoções básicas em sessões reais?",
+  "quote": "However, much of this literature remains anecdotal, and it is unclear whether therapists can reliably identify these emotions in routine practice, especially in the context of a free-flowing narrative.",
+  "quote_pt": "No entanto, boa parte dessa literatura permanece anedótica, e não está claro se terapeutas conseguem identificar essas emoções de forma confiável na prática rotineira, especialmente em narrativas livres.",
+  "language": "en",
+  "kind": "lacuna_metodologica",
+  "topic": "psicologia-clinica",
+  "population": "psicoterapeutas e pacientes em sessões gravadas",
+  "constructs": [
+    "reconhecimento emocional",
+    "prática clínica",
+    "confiabilidade entre avaliadores"
+  ],
+  "why_it_matters": "A literatura sobre temas emocionais recorrentes é sobretudo anedótica. Sem saber se terapeutas concordam entre si, não há como ensinar a habilidade nem avaliá-la.",
+  "what_would_answer": "Estudos de confiabilidade entre avaliadores em transcrições reais, comparando terapeutas e codificadores independentes.",
+  "source": {
+    "doi": "10.3390/psychiatryint7050230",
+    "title": "Reliability in Judging Basic Emotions: Lessons from Session Transcripts",
+    "authors": [
+      "Paul A. Moore",
+      "Christian E. Salas",
+      "Oliver Hugh Turnbull"
+    ],
+    "year": 2026,
+    "venue": "Psychiatry International",
+    "publisher": "Multidisciplinary Digital Publishing Institute",
+    "url": "https://doi.org/10.3390/psychiatryint7050230",
+    "type": "article",
+    "country": "GB",
+    "countries": [
+      "IE",
+      "CL",
+      "GB"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.76,
+    "extracted_at": "2026-12-01"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "q-2026-0004",
+  "title": "A atividade física modifica a relação entre dor crônica e sono ruim?",
+  "quote": "While evidence suggests that physical activity (PA) positively influences both pain management and sleep quality, it remains unclear whether PA influences the association between musculoskeletal complaints and sleep.",
+  "quote_pt": "Embora a evidência sugira que a atividade física influencia positivamente tanto o manejo da dor quanto a qualidade do sono, não está claro se ela modifica a associação entre queixas musculoesqueléticas e sono.",
+  "language": "en",
+  "kind": "mecanismo_desconhecido",
+  "topic": "saude-mental",
+  "population": "adultos e idosos atendidos na atenção primária no Brasil",
+  "constructs": [
+    "atividade física",
+    "dor musculoesquelética",
+    "qualidade do sono"
+  ],
+  "why_it_matters": "Dor musculoesquelética e sono ruim andam juntos, e a atividade física é recomendada para os dois. Saber se ela modifica essa relação muda o que se orienta na atenção primária.",
+  "what_would_answer": "Estudos longitudinais ou ensaios que testem a interação entre atividade física, dor e sono, com medidas objetivas.",
+  "source": {
+    "doi": "10.1002/msc.70280",
+    "title": "Physical Activity and the Association Between Musculoskeletal Complaints and Sleep Quality in Adults and Older Adults From Primary Care: A Cross‐Sectional Study",
+    "authors": [
+      "Juliana Picchi Kappaum",
+      "Rafael Zambelli Pinto",
+      "Ana Paula Coelho Figueira Freire",
+      "Jamile Sanches Codogno",
+      "Bruna Camilo Turi-Lynch",
+      "Rômulo Araújo Fernandes",
+      "Henrique Luiz Monteiro",
+      "Ítalo Ribeiro Lemes"
+    ],
+    "year": 2026,
+    "venue": "Musculoskeletal Care",
+    "publisher": "Wiley",
+    "url": "https://doi.org/10.1002/msc.70280",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR",
+      "AU",
+      "US"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.8,
+    "extracted_at": "2026-12-01"
+  }
+}

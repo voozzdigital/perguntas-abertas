@@ -1,0 +1,46 @@
+{
+  "id": "q-2026-0005",
+  "title": "Por que o Brasil ainda não mede identidade de gênero nas pesquisas populacionais?",
+  "quote": "A recente inclusão do quesito orientação sexual na Pesquisa Nacional de Saúde de 2019 representa um avanço, mas seu caráter experimental e a ausência de informações sobre identidade de gênero evidenciam que persistem desafios significativos.",
+  "quote_pt": null,
+  "language": "pt",
+  "kind": "lacuna_de_dados",
+  "topic": "psicologia-social",
+  "population": "população LGBTQIA+ brasileira",
+  "constructs": [
+    "identidade de gênero",
+    "estatísticas oficiais",
+    "invisibilidade"
+  ],
+  "why_it_matters": "Sem quesito de identidade de gênero nas pesquisas de base populacional não há denominador para estimar saúde, violência e acesso a serviços dessa população. O quesito de orientação sexual entrou em 2019 em caráter experimental.",
+  "what_would_answer": "Quesitos padronizados de orientação sexual e identidade de gênero em pesquisas nacionais, com amostra suficiente para estimativas por região.",
+  "source": {
+    "doi": "10.20947/s0102-3098a0338",
+    "title": "Invisibilidade da população LGBTQIA+: um mapeamento das fontes de dados no Brasil",
+    "authors": [
+      "Priscila de Souza Silva",
+      "Luana Junqueira Dias Myrrha",
+      "Fábio Lúcio Rodrigues"
+    ],
+    "year": 2026,
+    "venue": "Revista Brasileira de Estudos de População",
+    "publisher": "Brazilian Association of Population Studies",
+    "url": "https://doi.org/10.20947/s0102-3098a0338",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.86,
+    "extracted_at": "2026-12-01"
+  }
+}

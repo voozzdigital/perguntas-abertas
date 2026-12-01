@@ -1,0 +1,44 @@
+{
+  "id": "q-2026-0021",
+  "title": "O cronotipo afeta o desempenho escolar de crianças colombianas?",
+  "quote": "En Colombia no se encontraron estudios en población infantil y adolescente con la estrategia aplicada, por lo que es urgente fortalecer la evidencia que permita la orientación de estrategias educativas relacionadas con sueño, horarios escolares y programación de actividades.",
+  "quote_pt": "Na Colômbia não foram encontrados estudos com população infantil e adolescente usando a estratégia aplicada, por isso é urgente fortalecer a evidência que oriente estratégias educacionais relacionadas a sono, horários escolares e programação de atividades.",
+  "language": "es",
+  "kind": "populacao_nao_estudada",
+  "topic": "neuropsicologia",
+  "population": "crianças e adolescentes em idade escolar na Colômbia",
+  "constructs": [
+    "cronotipo",
+    "desempenho escolar",
+    "desenvolvimento neuropsicológico"
+  ],
+  "why_it_matters": "A defasagem entre relógio biológico e horário escolar afeta aprendizagem, mas a Colômbia não tem estudos com esse recorte — o que impede discutir horários escolares com base em evidência local.",
+  "what_would_answer": "Estudos colombianos que relacionem cronotipo, sono e desempenho, com medidas objetivas de ritmo circadiano.",
+  "source": {
+    "doi": "10.70747/cr.v5i4.1423",
+    "title": "Cronotipos y Desarrollo Neuropsicológico en Población Infantil y Adolescente: Revisión Sistemática y Análisis Comparado Internacional con Implicaciones para Colombia",
+    "authors": [
+      "Olga Lucía Agudelo-Valdeleón"
+    ],
+    "year": 2026,
+    "venue": "Ciencia y Reflexión",
+    "publisher": null,
+    "url": "https://doi.org/10.70747/cr.v5i4.1423",
+    "type": "article",
+    "country": "MX",
+    "countries": [
+      "MX"
+    ],
+    "license": "cc-by-nc-nd",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.83,
+    "extracted_at": "2026-12-01"
+  }
+}

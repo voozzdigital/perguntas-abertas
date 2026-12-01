@@ -1,0 +1,21 @@
+# dependências e artefatos de build
+node_modules/
+dist/
+.astro/
+.npm-cache/
+.tmp/
+.screens/
+
+# ambiente
+.env
+.env.*
+
+# intermediários do pipeline: grandes e regeneráveis.
+# o que fica versionado é o resultado: data/questions/, *-extracted.json,
+# *-validation.json, state.json e idmap.json.
+data/runs/*-candidates.json
+data/runs/*-shortlist.json
+data/runs/*-pack.md
+data/runs/*-review.txt
+data/runs/*-context.txt
+data/runs/selected.json

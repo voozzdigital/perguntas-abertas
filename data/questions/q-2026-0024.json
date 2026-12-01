@@ -1,0 +1,46 @@
+{
+  "id": "q-2026-0024",
+  "title": "Como a baixa tolerância à frustração se liga aos problemas de saúde mental infantil?",
+  "quote": "However, little is known about how low frustration tolerance and childhood perfectionism are connected with these domains in school-aged children.",
+  "quote_pt": "No entanto, pouco se sabe sobre como a baixa tolerância à frustração e o perfeccionismo infantil se conectam a esses domínios em crianças em idade escolar.",
+  "language": "en",
+  "kind": "fenomeno_pouco_estudado",
+  "topic": "psicologia-clinica",
+  "population": "crianças peruanas de 8 a 12 anos",
+  "constructs": [
+    "tolerância à frustração",
+    "perfeccionismo",
+    "problemas internalizantes"
+  ],
+  "why_it_matters": "Perfeccionismo e frustração são alvos frequentes de intervenção, mas a rede de relações com sintomas internalizantes e externalizantes em crianças ainda é pouco conhecida.",
+  "what_would_answer": "Estudos longitudinais e de rede em amostras clínicas e comunitárias, com medidas de ambos os construtos.",
+  "source": {
+    "doi": "10.3390/children13101411",
+    "title": "Low Frustration Tolerance, Childhood Perfectionism, and Mental Health Problems in Peruvian Children: A Network Analysis",
+    "authors": [
+      "Roger Joaquin Angulo Salas",
+      "Jonatan Baños-Chaparro",
+      "María Ortiz-Romaina"
+    ],
+    "year": 2026,
+    "venue": "Children",
+    "publisher": "Multidisciplinary Digital Publishing Institute",
+    "url": "https://doi.org/10.3390/children13101411",
+    "type": "article",
+    "country": "PE",
+    "countries": [
+      "PE"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.77,
+    "extracted_at": "2026-12-01"
+  }
+}

@@ -1,0 +1,79 @@
+---
+import Base from '../layouts/Base.astro';
+import { stats } from '../lib/questions';
+
+const description =
+  'O que é o Perguntas Abertas, por que ele existe e o que ele deliberadamente não faz.';
+---
+
+<Base title="Sobre" description={description} path="/sobre">
+  <article class="wrap">
+    <header class="page-head">
+      <p class="eyebrow">Sobre</p>
+      <h1>Um mapa do que ainda falta saber</h1>
+      <p class="lede" style="font-size: 1.02rem; max-width: 62ch;">
+        A pesquisa em psicologia no Brasil e na América Latina cresceu muito. O que ela
+        ainda não sabe, porém, fica espalhado em frases de abstracts que ninguém lê juntas.
+      </p>
+    </header>
+
+    <hr class="rule" />
+
+    <div class="prose" style="margin-top: 0;">
+      <p>
+        O Perguntas Abertas reúne essas frases. Cada pergunta parte de um artigo ou
+        preprint publicado na região, cita o trecho em que os autores declaram a lacuna e
+        mostra a fonte. O objetivo é simples: dar a estudantes, orientadores e equipes de
+        pesquisa um ponto de partida verificável — e tornar visível o que a área já
+        reconhece como pendente.
+      </p>
+
+      <h2>O que ele não faz</h2>
+      <p>
+        Não há recompensas, bounties, pagamentos ou qualquer forma de contratação. Essa é
+        uma decisão de projeto, não uma limitação técnica: intermediar dinheiro em torno
+        de resultados de pesquisa cria conflitos de interesse e questões regulatórias que
+        não fazem sentido para um acervo bibliográfico. Também não há cadastro, anúncios
+        ou rastreamento.
+      </p>
+      <p>
+        O site não avalia a qualidade dos artigos, não ranqueia autores e não afirma que
+        uma lacuna continua aberta hoje — apenas que ela foi declarada naquele artigo,
+        naquela data.
+      </p>
+
+      <h2>Como é mantido</h2>
+      <p>
+        O acervo é gerado por um pipeline aberto que roda a cada quinze dias, revisado por
+        uma pessoa e publicado como site estático. Todo o conteúdo fica versionado no
+        repositório: cada pergunta é um arquivo, e o histórico mostra quando ela entrou,
+        mudou ou saiu.
+      </p>
+      <p>
+        O custo de operação é próximo de zero — hospedagem gratuita para projeto público,
+        sem banco de dados, sem servidor. O único custo recorrente é o modelo que lê os
+        abstracts, na ordem de centavos de dólar por lote.
+      </p>
+
+      <h2>Estado atual</h2>
+      <p>
+        {stats.questions} perguntas, de {stats.articles} artigos, {stats.venues} veículos e{' '}
+        {stats.countries} países. Esta é a primeira versão pública do acervo.
+      </p>
+
+      <h2>Contato e correções</h2>
+      <p>
+        Para corrigir uma pergunta, apontar um erro de atribuição ou pedir a remoção de um
+        trecho, escreva para <a href="mailto:contato@perguntasabertas.com.br">contato@perguntasabertas.com.br</a>.
+        Pedidos de remoção de autores são atendidos sem necessidade de justificativa.
+      </p>
+
+      <h2>Licença</h2>
+      <p>
+        O texto do site está sob <a href="https://creativecommons.org/licenses/by/4.0/deed.pt-br">CC BY 4.0</a>
+        e o código sob <a href="https://opensource.org/licenses/MIT">MIT</a>. Os trechos
+        citados continuam sob a licença de cada artigo, indicada na página da pergunta.
+      </p>
+    </div>
+  </article>
+</Base>

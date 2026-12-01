@@ -1,0 +1,104 @@
+---
+import Base from '../layouts/Base.astro';
+import { questions } from '../lib/questions';
+import { countryName } from '../lib/taxonomy';
+
+const description =
+  'As bases de dados, as licenças e os critérios de atribuição usados no acervo.';
+
+const byCountry = Object.entries(
+  questions.reduce<Record<string, number>>((acc, question) => {
+    const code = question.source.country ?? '—';
+    acc[code] = (acc[code] ?? 0) + 1;
+    return acc;
+  }, {}),
+).sort((a, b) => b[1] - a[1]);
+
+const byLicense = Object.entries(
+  questions.reduce<Record<string, number>>((acc, question) => {
+    const license = question.source.license ?? 'não informada';
+    acc[license] = (acc[license] ?? 0) + 1;
+    return acc;
+  }, {}),
+).sort((a, b) => b[1] - a[1]);
+
+const byType = Object.entries(
+  questions.reduce<Record<string, number>>((acc, question) => {
+    acc[question.source.source_type] = (acc[question.source.source_type] ?? 0) + 1;
+    return acc;
+  }, {}),
+);
+---
+
+<Base title="Fontes" description={description} path="/fontes">
+  <article class="wrap">
+    <header class="page-head">
+      <p class="eyebrow">Fontes e licenças</p>
+      <h1>De onde vêm os textos</h1>
+      <p class="lede" style="font-size: 1.02rem; max-width: 62ch;">
+        O acervo trabalha só com metadados abertos e cita trechos curtos, com atribuição.
+        Nenhum abstract é republicado por inteiro.
+      </p>
+    </header>
+
+    <hr class="rule" />
+
+    <div class="prose" style="margin-top: 0;">
+      <h2>Bases de dados</h2>
+      <ul>
+        <li>
+          <strong><a href="https://openalex.org">OpenAlex</a></strong> — catálogo aberto de
+          trabalhos científicos, com metadados sob CC0. É a fonte principal de artigos,
+          abstracts, filiações e DOIs.
+        </li>
+        <li>
+          <strong><a href="https://www.scielo.org">SciELO</a></strong> — biblioteca
+          científica da América Latina. Os artigos chegam pelo OpenAlex, que indexa as
+          revistas SciELO; a API <a href="https://articlemeta.scielo.org">articlemeta</a>
+          é usada para conferência.
+        </li>
+        <li>
+          <strong><a href="https://www.crossref.org">Crossref</a></strong> — registro de
+          DOIs, usado para resolver os links dos artigos.
+        </li>
+      </ul>
+
+      <h2>Como os trechos são citados</h2>
+      <p>
+        Cada pergunta traz uma frase curta, copiada literalmente do abstract, com o nome
+        dos autores, o veículo e o link do DOI. O trecho é usado como citação, para
+        identificar o que os autores declararam — não como republicação do texto. A
+        tradução, quando existe, é do projeto e aparece separada do original.
+      </p>
+      <p>
+        Se você é autor e quer corrigir ou retirar um trecho, escreva para o contato na
+        página <a href="/sobre">Sobre</a>: a remoção é feita sem discussão.
+      </p>
+
+      <h2>Licenças dos artigos citados</h2>
+      <p>
+        A licença varia por revista. A página de cada pergunta mostra a licença informada
+        pelo OpenAlex e se o artigo está em acesso aberto.
+      </p>
+      <ul>
+        {byLicense.map(([license, count]) => (
+          <li><strong>{count}</strong> — {license}</li>
+        ))}
+      </ul>
+
+      <h2>Cobertura atual</h2>
+      <p>
+        Distribuição por país da instituição correspondente, entre {questions.length}{' '}
+        perguntas:
+      </p>
+      <ul>
+        {byCountry.map(([code, count]) => (
+          <li><strong>{count}</strong> — {code === '—' ? 'não informado' : countryName(code)}</li>
+        ))}
+      </ul>
+      <p class="small muted">
+        Tipos de documento: {byType.map(([type, count]) => `${count} ${type}`).join(', ')}.
+      </p>
+    </div>
+  </article>
+</Base>

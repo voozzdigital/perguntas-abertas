@@ -1,0 +1,45 @@
+{
+  "id": "q-2026-0028",
+  "title": "A ayahuasca em contexto religioso tem efeito terapêutico duradouro?",
+  "quote": "Eventos adversos físicos e psicológicos, dificuldades de controle metodológico e ausência de evidências sobre eficácia em longo prazo impedem generalizações.",
+  "quote_pt": null,
+  "language": "pt",
+  "kind": "evidencia_conflitante",
+  "topic": "psicologia-clinica",
+  "population": "usuários de ayahuasca em contextos religiosos no Brasil",
+  "constructs": [
+    "ayahuasca",
+    "saúde mental",
+    "eficácia de longo prazo"
+  ],
+  "why_it_matters": "Os resultados preliminares são promissores, mas eventos adversos e a ausência de evidência de eficácia em longo prazo impedem generalizações — e o uso cresce.",
+  "what_would_answer": "Estudos longitudinais controlados, com seguimento longo e registro sistemático de eventos adversos.",
+  "source": {
+    "doi": "10.70773/revistatopicos/795423944",
+    "title": "EFEITOS PSICOLÓGICOS DA AYAHUASCA EM CONTEXTOS RELIGIOSOS: ENTRE EXPERIÊNCIAS SUBJETIVAS, EVIDÊNCIAS CLÍNICAS E LIMITES DA PESQUISA",
+    "authors": [
+      "Brainer de Paula Braga",
+      "Neire Abreu Mota Porfiro"
+    ],
+    "year": 2026,
+    "venue": "Revista Tópicos",
+    "publisher": null,
+    "url": "https://doi.org/10.70773/revistatopicos/795423944",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.78,
+    "extracted_at": "2026-12-01"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "q-2026-0006",
+  "title": "Por que meninas adolescentes sofrem mais que meninos?",
+  "quote": "Drivers of this gender gap remain under-studied, despite its large impact on later life and outcomes, especially for women.",
+  "quote_pt": "Os fatores que explicam essa diferença de gênero continuam pouco estudados, apesar do seu grande impacto na vida adulta, sobretudo para as mulheres.",
+  "language": "en",
+  "kind": "mecanismo_desconhecido",
+  "topic": "psicologia-do-desenvolvimento",
+  "population": "adolescentes em países de baixa e média renda",
+  "constructs": [
+    "sofrimento psicológico",
+    "gênero",
+    "exposição diferencial"
+  ],
+  "why_it_matters": "A diferença de gênero no sofrimento psicológico na adolescência é grande e persiste na vida adulta, mas os fatores que a produzem seguem pouco estudados — o que limita políticas de prevenção.",
+  "what_would_answer": "Estudos longitudinais que separem exposição diferencial de suscetibilidade diferencial por domínio (biológico, psicológico, social e ambiental).",
+  "source": {
+    "doi": "10.64898/2026.10.15.26365610",
+    "title": "Why are girls more distressed than boys? A multi-domain framework applied to longitudinal data across four countries",
+    "authors": [
+      "Steven Allsopp",
+      "Thomas Steare",
+      "Vanessa Rojas",
+      "Barkot Milkias",
+      "Revathi Ellanki",
+      "Hai-Anh Dang",
+      "Ola Demkowicz",
+      "Praveetha Patalay"
+    ],
+    "year": 2026,
+    "venue": "medRxiv",
+    "publisher": "Cold Spring Harbor Laboratory Press",
+    "url": "https://doi.org/10.64898/2026.10.15.26365610",
+    "type": "preprint",
+    "country": "GB",
+    "countries": [
+      "GB",
+      "PE",
+      "ET",
+      "IN",
+      "DE",
+      "US"
+    ],
+    "license": "cc-by-nd",
+    "open_access": true,
+    "source_type": "preprint"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.78,
+    "extracted_at": "2026-12-01"
+  }
+}

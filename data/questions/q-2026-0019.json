@@ -1,0 +1,45 @@
+{
+  "id": "q-2026-0019",
+  "title": "O UWES-S mede o mesmo engajamento acadêmico no Equador e no resto da América Latina?",
+  "quote": "Although the Utrecht Work Engagement Scale for Students (UWES-S-9) is one of the most widely used instruments to assess this construct, previous studies have reported inconsistent evidence regarding its factorial structure, particularly in Latin American populations.",
+  "quote_pt": "Embora a Escala Utrecht de Engajamento no Trabalho para Estudantes (UWES-S-9) seja um dos instrumentos mais usados para avaliar esse construto, estudos anteriores relatam evidência inconsistente sobre sua estrutura fatorial, sobretudo em populações latino-americanas.",
+  "language": "en",
+  "kind": "evidencia_conflitante",
+  "topic": "psicometria",
+  "population": "universitários equatorianos e latino-americanos",
+  "constructs": [
+    "engajamento acadêmico",
+    "estrutura fatorial",
+    "invarância"
+  ],
+  "why_it_matters": "Se a estrutura fatorial do instrumento não se repete, comparações entre países e entre estudos ficam comprometidas.",
+  "what_would_answer": "Estudos multicêntricos com análise fatorial confirmatória e teste de invariância de medida entre países.",
+  "source": {
+    "doi": "10.3389/fpsyg.2026.1934172",
+    "title": "Evaluation of a six-item second-order academic engagement model in Ecuadorian university students",
+    "authors": [
+      "Karina Ocampo-Vásquez",
+      "Victor Guerra"
+    ],
+    "year": 2026,
+    "venue": "Frontiers in Psychology",
+    "publisher": "Frontiers Media",
+    "url": "https://doi.org/10.3389/fpsyg.2026.1934172",
+    "type": "article",
+    "country": "EC",
+    "countries": [
+      "EC"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.87,
+    "extracted_at": "2026-12-01"
+  }
+}

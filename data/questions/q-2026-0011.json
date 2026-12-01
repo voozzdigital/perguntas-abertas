@@ -1,0 +1,46 @@
+{
+  "id": "q-2026-0011",
+  "title": "Por que grupos rurais e indígenas ficam fora dos estudos sobre resiliência?",
+  "quote": "At the individual level, resilience, optimism and related dispositions were linked to lower burnout, perceived stress and substance use; at the relational level, family functioning, social support and school climate were associated with better quality of life and fewer risk behaviors; and at the structural level, access to natural spaces and the gratification of basic needs were associated with well-being, while rural and Indigenous groups remained scarcely studied.",
+  "quote_pt": "Na dimensão individual, resiliência, otimismo e disposições afins apareceram associados a menos burnout, estresse percebido e uso de substâncias; na relacional, funcionamento familiar, apoio social e clima escolar se associaram a melhor qualidade de vida e menos comportamentos de risco; na estrutural, acesso a espaços naturais e satisfação de necessidades básicas se associaram ao bem-estar — mas grupos rurais e indígenas continuam pouco estudados.",
+  "language": "en",
+  "kind": "populacao_nao_estudada",
+  "topic": "psicologia-social",
+  "population": "população mexicana, com foco em grupos rurais e indígenas",
+  "constructs": [
+    "resiliência",
+    "bem-estar",
+    "desigualdade"
+  ],
+  "why_it_matters": "A revisão de 71 estudos mexicanos mostra que a pesquisa sobre fatores protetores se concentra em contextos urbanos. Justamente os grupos com maior exposição à desigualdade são os menos estudados.",
+  "what_would_answer": "Estudos com amostras rurais e indígenas que meçam os mesmos fatores protetores, permitindo comparação com populações urbanas.",
+  "source": {
+    "doi": "10.20935/mhealthwellb8669",
+    "title": "Resilience, well-being, and positive psychiatry in Mexico",
+    "authors": [
+      "Ingrid Vargas-Huicochea",
+      "Kelvin Martinez",
+      "Bernardo Ng"
+    ],
+    "year": 2026,
+    "venue": "Academia Mental Health and Well-Being",
+    "publisher": "Academia.edu Journals",
+    "url": "https://doi.org/10.20935/mhealthwellb8669",
+    "type": "article",
+    "country": "MX",
+    "countries": [
+      "MX"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.82,
+    "extracted_at": "2026-12-01"
+  }
+}

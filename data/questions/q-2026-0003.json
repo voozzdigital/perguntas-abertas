@@ -1,0 +1,53 @@
+{
+  "id": "q-2026-0003",
+  "title": "Os sintomas cognitivos e somáticos da depressão variam ao longo do dia?",
+  "quote": "Although diurnal mood variation is well documented in MDD, the daily variability of cognitive and somatic symptoms remains understudied.",
+  "quote_pt": "Embora a variação diurna do humor esteja bem documentada no transtorno depressivo maior, a variabilidade diária dos sintomas cognitivos e somáticos permanece pouco estudada.",
+  "language": "en",
+  "kind": "fenomeno_pouco_estudado",
+  "topic": "psicologia-clinica",
+  "population": "adultos com transtorno depressivo maior",
+  "constructs": [
+    "depressão",
+    "variação diurna",
+    "sintomas somáticos"
+  ],
+  "why_it_matters": "A variação diurna do humor está bem documentada, mas não se sabe se sintomas cognitivos e somáticos seguem o mesmo ritmo. Isso afeta quando avaliar e quando administrar medicação.",
+  "what_would_answer": "Estudos com medidas repetidas ao longo do dia que separem sintomas afetivos, cognitivos e somáticos.",
+  "source": {
+    "doi": "10.1016/j.jadr.2026.101186",
+    "title": "A network analysis of the revised mood rhythm instrument (MRhI-r) in major depressive disorder",
+    "authors": [
+      "Adile Nexha",
+      "André Comiran Tonon",
+      "Guilherme Rodriguez Amando",
+      "Alvaro Gonzalez-Sanchez",
+      "Ana Adán",
+      "Fabiano A. Gomes",
+      "María Paz Loayza Hidalgo",
+      "Benicio Noronha Frey"
+    ],
+    "year": 2026,
+    "venue": "Journal of Affective Disorders Reports",
+    "publisher": "Elsevier BV",
+    "url": "https://doi.org/10.1016/j.jadr.2026.101186",
+    "type": "article",
+    "country": "CA",
+    "countries": [
+      "CA",
+      "BR",
+      "ES"
+    ],
+    "license": "cc-by-nc-nd",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.82,
+    "extracted_at": "2026-12-01"
+  }
+}

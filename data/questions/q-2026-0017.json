@@ -1,0 +1,54 @@
+{
+  "id": "q-2026-0017",
+  "title": "Quantos adolescentes transgêneros usam hormônios sem acompanhamento no Brasil?",
+  "quote": "Transgender adolescents are at high risk for negative health outcomes resulting from marginalization and scarcity of services, intensified by the lack of epidemiological data addressing their needs.",
+  "quote_pt": "Adolescentes transgênero estão sob alto risco de desfechos negativos de saúde por causa da marginalização e da escassez de serviços, agravadas pela falta de dados epidemiológicos que respondam às suas necessidades.",
+  "language": "en",
+  "kind": "lacuna_de_dados",
+  "topic": "saude-publica",
+  "population": "adolescentes transgênero atendidos em ambulatório especializado",
+  "constructs": [
+    "hormonioterapia",
+    "adolescência",
+    "acesso à saúde"
+  ],
+  "why_it_matters": "Sem dados epidemiológicos sobre uso não supervisionado de hormônios não há como dimensionar o risco nem planejar acolhimento na atenção básica.",
+  "what_would_answer": "Registros populacionais ou amostras representativas com estimativa de prevalência e fatores associados ao uso sem acompanhamento.",
+  "source": {
+    "doi": "10.1111/camh.70136",
+    "title": "Suicidal behavior and unsupervised hormone use in outpatient Brazilian transgender adolescents: health and psychosocial factors",
+    "authors": [
+      "Saulo Vito Ciasca",
+      "Andrea Hercowitz",
+      "Gabriel Pardo Silveira",
+      "Leandro Augusto Pinto Benedito",
+      "Caio Antero Monteiro",
+      "Desirèe Monteiro Cordeiro",
+      "Daniel Augusto Mori Gagliotti",
+      "Eduardo de Castro Humes",
+      "Alexandre Saadeh",
+      "Marco de Tubino Scanavino"
+    ],
+    "year": 2026,
+    "venue": "Child and Adolescent Mental Health",
+    "publisher": "Wiley",
+    "url": "https://doi.org/10.1111/camh.70136",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR",
+      "CA"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.85,
+    "extracted_at": "2026-12-01"
+  }
+}

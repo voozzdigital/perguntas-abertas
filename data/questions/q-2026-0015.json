@@ -1,0 +1,51 @@
+{
+  "id": "q-2026-0015",
+  "title": "O apoio social protege pessoas LGBTQIA+ do estresse de minoria?",
+  "quote": "While research documents these harmful effects, few studies examine how discrimination influences emotional responses or the role of social support in mitigating these impacts.",
+  "quote_pt": "Embora a pesquisa documente esses efeitos nocivos, poucos estudos examinam como a discriminação influencia as respostas emocionais ou o papel do apoio social na mitigação desses impactos.",
+  "language": "en",
+  "kind": "fenomeno_pouco_estudado",
+  "topic": "psicologia-social",
+  "population": "pessoas de gênero e sexualidade diversas no Brasil",
+  "constructs": [
+    "estresse de minoria",
+    "apoio social",
+    "saúde mental"
+  ],
+  "why_it_matters": "A discriminação afeta a saúde mental dessa população, mas poucos estudos testam se o apoio social medeia esse efeito — e é justamente o que orientaria intervenções comunitárias.",
+  "what_would_answer": "Estudos longitudinais e de mediação que separem apoio familiar, de pares e institucional, com amostras diversas por identidade de gênero.",
+  "source": {
+    "doi": "10.1007/s43076-026-00546-3",
+    "title": "Minority Stress and Mental Health Outcomes in Gender and Sexual Diverse Groups in Brazil: Evidence on the Mediating Role of Social Support",
+    "authors": [
+      "Vinicius Teixeira Bravim",
+      "Charles Souza Pereira",
+      "Valciclenio Valério Pereira Costa Macedo",
+      "Joseph Ricardo",
+      "André M. Medeiros",
+      "Luciana Holanda Nepomuceno",
+      "Rebeca Valadão Bussinger",
+      "Ezequiel Batista do Nascimento"
+    ],
+    "year": 2026,
+    "venue": "Trends in Psychology",
+    "publisher": "Springer Science+Business Media",
+    "url": "https://doi.org/10.1007/s43076-026-00546-3",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.8,
+    "extracted_at": "2026-12-01"
+  }
+}

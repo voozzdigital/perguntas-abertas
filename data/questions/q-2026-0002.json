@@ -1,0 +1,47 @@
+{
+  "id": "q-2026-0002",
+  "title": "Como comparar maus-tratos infantis entre estudos se as definições não coincidem?",
+  "quote": "Its assessment is challenging due to the lack of consensus in definitions, cultural variations, and methodological limitations in retrospective detection.",
+  "quote_pt": "Sua avaliação é difícil por causa da falta de consenso nas definições, das variações culturais e das limitações metodológicas na detecção retrospectiva.",
+  "language": "en",
+  "kind": "falta_de_consenso",
+  "topic": "psicometria",
+  "population": "adultos avaliados retrospectivamente em países de língua espanhola",
+  "constructs": [
+    "maus-tratos infantis",
+    "definições",
+    "adaptação transcultural"
+  ],
+  "why_it_matters": "A maioria dos instrumentos nasceu em contextos anglo-saxões e depende de definições que variam entre estudos. Sem uma base comum, prevalências de países diferentes não são comparáveis e a tradução vira o principal risco de medida.",
+  "what_would_answer": "Uma definição operacional comum e instrumentos adaptados e validados para o espanhol, com qualidade metodológica comparável entre países.",
+  "source": {
+    "doi": "10.5867/medwave.2026.10.3243",
+    "title": "Analysis of retrospective child maltreatment measurement instruments validated in Spanish: A narrative review",
+    "authors": [
+      "Paula Vargas",
+      "Ulises Ríos",
+      "Javier Morán",
+      "Marcelo Arancibia"
+    ],
+    "year": 2026,
+    "venue": "Medwave",
+    "publisher": "Medwave Estudios Limitada",
+    "url": "https://doi.org/10.5867/medwave.2026.10.3243",
+    "type": "review",
+    "country": "CL",
+    "countries": [
+      "CL"
+    ],
+    "license": "cc-by-nc",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.85,
+    "extracted_at": "2026-12-01"
+  }
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://perguntasabertas.com.br/sitemap.xml

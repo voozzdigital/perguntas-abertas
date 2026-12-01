@@ -1,0 +1,27 @@
+---
+import type { Question } from '../lib/types';
+import { KINDS, TOPICS } from '../lib/taxonomy';
+import { shortCitation, truncate } from '../lib/format';
+
+interface Props {
+  question: Question;
+}
+
+const { question } = Astro.props;
+const kind = KINDS[question.kind];
+const topic = TOPICS[question.topic];
+---
+
+<a class="card" href={`/perguntas/${question.id}`}>
+  <div class="badges">
+    <span class="badge">{kind.label}</span>
+    <span class="badge topic">{topic}</span>
+  </div>
+  <h3>{question.title}</h3>
+  <p class="excerpt">{question.why_it_matters}</p>
+  <p class="meta">
+    <span class="venue">
+      {shortCitation(question)}{question.source.venue && ` · ${truncate(question.source.venue, 42)}`}
+    </span>
+  </p>
+</a>

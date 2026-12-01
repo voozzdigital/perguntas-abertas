@@ -1,0 +1,48 @@
+{
+  "id": "q-2026-0022",
+  "title": "A procrastinação acadêmica varia entre áreas do conhecimento?",
+  "quote": "Although disciplinary contexts and learning methodologies are theorized to influence procrastinatory behavior, empirical evidence—particularly from Latin America—remains limited and inconsistent.",
+  "quote_pt": "Embora se teorize que contextos disciplinares e metodologias de ensino influenciem a procrastinação, a evidência empírica — sobretudo da América Latina — continua limitada e inconsistente.",
+  "language": "en",
+  "kind": "evidencia_conflitante",
+  "topic": "psicologia-educacional",
+  "population": "universitários peruanos de saúde, engenharia e direito",
+  "constructs": [
+    "procrastinação acadêmica",
+    "contexto disciplinar",
+    "América Latina"
+  ],
+  "why_it_matters": "Se a procrastinação depende do contexto disciplinar, intervenções genéricas erram o alvo. A evidência latino-americana é limitada e inconsistente.",
+  "what_would_answer": "Estudos comparativos entre áreas, com medidas padronizadas e controle de variáveis sociodemográficas.",
+  "source": {
+    "doi": "10.1016/j.ssaho.2026.103764",
+    "title": "Academic procrastination as a transversal phenomenon across academic areas and learning contexts",
+    "authors": [
+      "Carla Cuya-Zevallos",
+      "Grace Ximena Villanueva-Paredes",
+      "Karen Soledad Villanueva Paredes",
+      "Henry Zegarra-Gago",
+      "Elizabeth Susan Mamani Machaca"
+    ],
+    "year": 2026,
+    "venue": "Social Sciences & Humanities Open",
+    "publisher": "Elsevier BV",
+    "url": "https://doi.org/10.1016/j.ssaho.2026.103764",
+    "type": "article",
+    "country": "PE",
+    "countries": [
+      "PE"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-01",
+    "model": "deepseek-v4-flash via DSH",
+    "review": "manual",
+    "confidence": 0.78,
+    "extracted_at": "2026-12-01"
+  }
+}
