@@ -154,12 +154,13 @@ Pages — ambos servem o mesmo `dist/` sem essa restrição.
 - **Relógio:** [`.github/workflows/quinzenal.yml`](.github/workflows/quinzenal.yml)
   roda nos dias 1 e 15, executa o ciclo e abre um pull request. Nada é publicado
   sem revisão e merge.
-- **Operador:** uma tarefa agendada no DSH revisa o lote, corrige títulos e
-  aprova o pull request. O roteiro está em
+- **Operador:** uma tarefa agendada no DSH roda nos dias 2 e 16, revisa o PR do
+  dia anterior, corrige títulos e traduções, roda as verificações e faz o merge.
+  Se não houver PR, ela executa o ciclo e abre um. O roteiro está em
   [`docs/automacao-dsh.md`](docs/automacao-dsh.md).
 
-O job do GitHub roda mesmo com o computador desligado; o DSH entra na revisão,
-onde a decisão editorial acontece.
+O job do GitHub roda mesmo com o computador desligado; o DSH entra no dia
+seguinte, onde a decisão editorial acontece.
 
 ## Limites
 
