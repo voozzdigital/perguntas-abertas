@@ -18,6 +18,7 @@
     "commit": "node pipeline/commit.mjs"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "astro": "^7.4.13"
   },
   "devDependencies": {
