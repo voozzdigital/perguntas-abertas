@@ -1,0 +1,54 @@
+{
+  "id": "q-2026-0054",
+  "title": "Como medir os indicadores específicos do transtorno disruptivo da desregulação do humor?",
+  "quote": "Few measures assess the specific indicators of disruptive mood dysregulation disorder (DMDD).",
+  "quote_pt": "Poucas medidas avaliam os indicadores específicos do transtorno disruptivo da desregulação do humor (DMDD).",
+  "language": "en",
+  "kind": "lacuna_de_dados",
+  "topic": "psicometria",
+  "population": "Crianças e adolescentes com sintomas de transtorno disruptivo da desregulação do humor (DMDD)",
+  "constructs": [
+    "transtorno disruptivo da desregulação do humor",
+    "avaliação de sintomas",
+    "carga de resposta"
+  ],
+  "why_it_matters": "A escassez de medidas específicas e breves dificulta a avaliação do DMDD em serviços com poucos recursos. Isso pode atrasar a identificação e o acompanhamento dos casos.",
+  "what_would_answer": "Desenvolvimento e validação de instrumentos curtos, com calibração psicométrica, validade de critério e testagem em diferentes contextos e populações.",
+  "source": {
+    "doi": "10.1177/10731911261511067",
+    "title": "Development of an Abbreviated Form of the Extended Strengths and Weaknesses Assessment of Normal Behavior for Disruptive Mood Dysregulation Disorder (E-SWAN DMDD)",
+    "authors": [
+      "Juliette B. H. Brook",
+      "Isabella C. Stallworthy",
+      "Golia Shafiei",
+      "Joëlle Bagautdinova",
+      "S. Parker Singleton",
+      "Brooke L. Sevchik",
+      "Giovanni Abrahão Salum",
+      "Michael Peter Milham",
+      "Theodore Daniel Satterthwaite",
+      "Tyler M. Moore"
+    ],
+    "year": 2026,
+    "venue": "Assessment",
+    "publisher": "SAGE Publishing",
+    "url": "https://doi.org/10.1177/10731911261511067",
+    "type": "article",
+    "country": "US",
+    "countries": [
+      "US",
+      "BR"
+    ],
+    "license": "cc-by-nc",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-16",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.6,
+    "extracted_at": "2026-12-16"
+  }
+}

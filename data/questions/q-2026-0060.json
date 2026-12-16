@@ -1,0 +1,46 @@
+{
+  "id": "q-2026-0060",
+  "title": "Que sentidos adolescentes latino-americanos atribuem às apostas, além da ludopatia?",
+  "quote": "Se discuten sus implicancias para las políticas públicas y se señala la escasez de estudios latinoamericanos.",
+  "quote_pt": "Discutem-se suas implicações para as políticas públicas e aponta-se a escassez de estudos latino-americanos.",
+  "language": "es",
+  "kind": "lacuna_de_dados",
+  "topic": "saude-mental",
+  "population": "Crianças e adolescentes latino-americanos que apostam",
+  "constructs": [
+    "apostas",
+    "motivações",
+    "significados",
+    "normalização",
+    "percepção de risco"
+  ],
+  "why_it_matters": "A maior parte da evidência qualitativa vem de outros contextos, e políticas de prevenção baseadas só na ideia de patologia podem não dialogar com os sentidos dos jovens da região.",
+  "what_would_answer": "Estudos qualitativos primários, com entrevistas ou grupos focais, com crianças e adolescentes em vários países latino-americanos, analisando motivações e leitura crítica da indústria de apostas.",
+  "source": {
+    "doi": "10.62174/rs.11739",
+    "title": "Más allá de la ludopatía: diversión, dinero y problemas",
+    "authors": [
+      "Astor José Borotto"
+    ],
+    "year": 2026,
+    "venue": "Revista Sociedad",
+    "publisher": "Facultad de Ciencias Sociales de la Universidad de Buenos Aires",
+    "url": "https://doi.org/10.62174/rs.11739",
+    "type": "article",
+    "country": "AR",
+    "countries": [
+      "AR"
+    ],
+    "license": "cc-by-nc-sa",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-16",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.65,
+    "extracted_at": "2026-12-16"
+  }
+}

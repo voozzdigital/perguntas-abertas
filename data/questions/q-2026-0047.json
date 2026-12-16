@@ -1,0 +1,51 @@
+{
+  "id": "q-2026-0047",
+  "title": "Como funciona a implementação da terapia PCIT para famílias na América Latina?",
+  "quote": "Despite its strong empirical support, little research has examined PCIT implementation in Latin America.",
+  "quote_pt": "Apesar de seu forte respaldo empírico, poucas pesquisas examinaram a implementação da PCIT na América Latina.",
+  "language": "en",
+  "kind": "lacuna_de_dados",
+  "topic": "psicologia-clinica",
+  "population": "Famílias com crianças pequenas na América Latina",
+  "constructs": [
+    "Terapia de Interação Pais-Criança (PCIT)",
+    "implementação",
+    "comportamento disruptivo infantil",
+    "habilidades parentais"
+  ],
+  "why_it_matters": "Sem evidência regional, não se sabe se a PCIT mantém sua eficácia e é aceita em serviços latino-americanos. Isso dificulta decisões de gestores sobre adotá-la.",
+  "what_would_answer": "Estudos de implementação e efetividade em diferentes países latino-americanos, com acompanhamento de engajamento, fidelidade e resultados a longo prazo.",
+  "source": {
+    "doi": "10.1017/gmh.2026.10355",
+    "title": "Engagement in and preliminary effectiveness of parent–child interaction therapy in Chile",
+    "authors": [
+      "Miya L. Barnett",
+      "Carolina Lechuga",
+      "Ana María Salinas",
+      "Berta Erika Luis Sanchez",
+      "Yessica Green Rosas",
+      "Larissa Nicole Niec"
+    ],
+    "year": 2026,
+    "venue": "Cambridge Prisms Global Mental Health",
+    "publisher": "Cambridge University Press",
+    "url": "https://doi.org/10.1017/gmh.2026.10355",
+    "type": "article",
+    "country": "US",
+    "countries": [
+      "US",
+      "CL"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-16",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.8,
+    "extracted_at": "2026-12-16"
+  }
+}

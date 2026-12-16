@@ -1,0 +1,56 @@
+{
+  "id": "q-2026-0051",
+  "title": "A K-SF-42 de estratégias de história de vida é válida em espanhol?",
+  "quote": "The K-SF-42 is a multidimensional measure of this construct, but no validated Spanish version exists.",
+  "quote_pt": "A K-SF-42 é uma medida multidimensional desse construto, mas não existe uma versão validada em espanhol.",
+  "language": "en",
+  "kind": "instrumento_nao_validado",
+  "topic": "psicometria",
+  "population": "Adultos e estudantes de países de língua espanhola",
+  "constructs": [
+    "estratégias de história de vida",
+    "K-SF-42",
+    "validade psicométrica",
+    "invariância de medida"
+  ],
+  "why_it_matters": "Sem versão validada em espanhol, a pesquisa sobre estratégias de história de vida em países hispanofalantes fica sem medida multidimensional confiável. Isso limita comparações transculturais.",
+  "what_would_answer": "Estudo de adaptação transcultural com análise fatorial confirmatória, testes de invariância e evidências de validade convergente em amostras hispanofalantes.",
+  "source": {
+    "doi": "10.21203/rs.3.rs-11808201/v1",
+    "title": "The Spanish K-SF-42: A Multidimensional Measure of Life History Strategies with an Asymmetric Relational Core",
+    "authors": [
+      "Pablo Ruisoto",
+      "O. Sáez-Atxukarro",
+      "Ainara Gómez‐Gastiasoro",
+      "Eduardo Fano-Ardanaz",
+      "Mateo Peñaherrera‐Aguirre",
+      "Raquel Zambrano",
+      "Aurelio José Figueredo",
+      "Cesar Octavio Tapia-Fonllem",
+      "Norma Isabel Beltrán-Sierra",
+      "Raúl Cacho-Fernández"
+    ],
+    "year": 2026,
+    "venue": "Research Square",
+    "publisher": null,
+    "url": "https://doi.org/10.21203/rs.3.rs-11808201/v1",
+    "type": "preprint",
+    "country": "ES",
+    "countries": [
+      "ES",
+      "US",
+      "MX"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "preprint"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-16",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.9,
+    "extracted_at": "2026-12-16"
+  }
+}

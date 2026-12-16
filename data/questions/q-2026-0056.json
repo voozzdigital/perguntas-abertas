@@ -1,0 +1,47 @@
+{
+  "id": "q-2026-0056",
+  "title": "Como a representação de identidades trans mudou na mídia de língua espanhola ao longo do tempo?",
+  "quote": "yet, the discursive transformation of trans identities in Spanish media contexts remains largely unexplored.",
+  "quote_pt": "No entanto, a transformação discursiva das identidades trans nos contextos midiáticos de língua espanhola permanece em grande parte inexplorada.",
+  "language": "en",
+  "kind": "fenomeno_pouco_estudado",
+  "topic": "psicologia-social",
+  "population": "Pessoas trans representadas na imprensa de língua espanhola",
+  "constructs": [
+    "representação midiática",
+    "identidades trans",
+    "deslegitimação",
+    "terminologia"
+  ],
+  "why_it_matters": "Sem esse mapeamento, não se sabe como a imprensa legitima ou deslegitima identidades trans, o que afeta o estigma e o reconhecimento público. Isso limita estratégias de comunicação e políticas contra a discriminação.",
+  "what_would_answer": "Análises longitudinais de corpora de imprensa em diferentes países hispanofalantes, combinando análise de termos, tópicos e índices de deslegitimação.",
+  "source": {
+    "doi": "10.1177/14648849261515345",
+    "title": "Representation and (de)legitimation of trans identities in Mexican press (2004–2024)",
+    "authors": [
+      "Carlos Villalobos",
+      "Venus Villalobos"
+    ],
+    "year": 2026,
+    "venue": "Journalism",
+    "publisher": "SAGE Publishing",
+    "url": "https://doi.org/10.1177/14648849261515345",
+    "type": "article",
+    "country": "ES",
+    "countries": [
+      "ES",
+      "MX"
+    ],
+    "license": null,
+    "open_access": false,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-16",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.85,
+    "extracted_at": "2026-12-16"
+  }
+}

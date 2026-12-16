@@ -1,0 +1,47 @@
+{
+  "id": "q-2026-0042",
+  "title": "A IA em saúde mental melhora desfechos clínicos e humanização no cuidado psiquiátrico brasileiro?",
+  "quote": "Nenhum estudo reuniu tecnologia, desfecho clínico, humanização, segurança e contexto psiquiátrico, e os 5 estudos brasileiros não testaram IA com desfecho clínico.",
+  "quote_pt": null,
+  "language": "pt",
+  "kind": "lacuna_de_intervencao",
+  "topic": "saude-mental",
+  "population": "Pessoas em cuidado psiquiátrico no Brasil",
+  "constructs": [
+    "inteligência artificial",
+    "tecnologias digitais",
+    "desfecho clínico",
+    "humanização do cuidado",
+    "segurança"
+  ],
+  "why_it_matters": "Sem estudos que unam desfecho clínico, segurança e humanização, serviços psiquiátricos não têm base para adotar IA sem comprometer a qualidade do cuidado. A ausência de testes no Brasil impede saber se os resultados internacionais valem para o contexto local.",
+  "what_would_answer": "Ensaios clínicos em serviços psiquiátricos brasileiros que testem intervenções com IA, medindo desfecho clínico, eventos adversos e indicadores de humanização do cuidado.",
+  "source": {
+    "doi": "10.33448/rsd-v15i12.52282",
+    "title": "Integração de tecnologias digitais e inteligência artificial na promoção da saúde mental e no fortalecimento do cuidado psiquiátrico humanizado",
+    "authors": [
+      "Laiza Caroline Alves",
+      "Wabison Júnior Fernandes dos Santos"
+    ],
+    "year": 2026,
+    "venue": "Research Society and Development",
+    "publisher": "Grupo de Pesquisa Metodologias em Ensino e Aprendizagem em Ciências",
+    "url": "https://doi.org/10.33448/rsd-v15i12.52282",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-16",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.85,
+    "extracted_at": "2026-12-16"
+  }
+}

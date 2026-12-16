@@ -1,0 +1,45 @@
+{
+  "id": "q-2026-0043",
+  "title": "Como o envio de sexts com imagens se comporta ao longo da vida adulta?",
+  "quote": "Despite growing interest in digital sexual communication, empirical research on sexting has focused primarily on adolescents and young adults, leaving its patterns across adulthood comparatively understudied.",
+  "quote_pt": "Apesar do interesse crescente na comunicação sexual digital, a pesquisa empírica sobre sexting concentrou-se sobretudo em adolescentes e jovens adultos, deixando seus padrões na vida adulta comparativamente pouco estudados.",
+  "language": "en",
+  "kind": "populacao_nao_estudada",
+  "topic": "psicologia-social",
+  "population": "Adultos de todas as faixas etárias",
+  "constructs": [
+    "sexting",
+    "comunicação sexual digital",
+    "idade de início",
+    "diferenças de gênero"
+  ],
+  "why_it_matters": "Sem dados sobre adultos mais velhos, programas de educação sexual e digital seguem voltados só a jovens. Isso deixa sem orientação adultos que também enfrentam riscos como vazamento de imagens.",
+  "what_would_answer": "Estudos transversais ou longitudinais com amostras amplas de adultos de várias coortes, medindo prevalência, motivações e significados relacionais do sexting.",
+  "source": {
+    "doi": "10.1080/19419899.2026.2771858",
+    "title": "Image-based sext sending across adulthood: prevalence, age of initiation, and gender differences in a large Honduran cross-sectional sample",
+    "authors": [
+      "Josias Guzman"
+    ],
+    "year": 2026,
+    "venue": "Psychology and Sexuality",
+    "publisher": "Taylor & Francis",
+    "url": "https://doi.org/10.1080/19419899.2026.2771858",
+    "type": "article",
+    "country": "HN",
+    "countries": [
+      "HN"
+    ],
+    "license": null,
+    "open_access": false,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-16",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.85,
+    "extracted_at": "2026-12-16"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "q-2026-0061",
+  "title": "Como adversidade infantil e nível socioeconômico se relacionam em países de baixa e média renda?",
+  "quote": "Furthermore, the inter-relationships between ACEs and socioeconomic position (SEP) have been understudied in LMICs.",
+  "quote_pt": "Além disso, as inter-relações entre experiências adversas na infância e posição socioeconômica têm sido pouco estudadas em países de baixa e média renda.",
+  "language": "en",
+  "kind": "fenomeno_pouco_estudado",
+  "topic": "saude-publica",
+  "population": "Crianças, adolescentes e jovens em países de baixa e média renda",
+  "constructs": [
+    "experiências adversas na infância",
+    "posição socioeconômica",
+    "depressão",
+    "ansiedade"
+  ],
+  "why_it_matters": "Sem entender como adversidades e posição socioeconômica se relacionam, programas de prevenção em contextos com poucos recursos podem escolher mal os alvos e subestimar desigualdades.",
+  "what_would_answer": "Estudos de coorte longitudinais em vários países de baixa e média renda, testando posição socioeconômica como confundidor, modificador ou mediador entre adversidades e saúde mental.",
+  "source": {
+    "doi": "10.1371/journal.pmen.0000807",
+    "title": "Adverse childhood experiences, socioeconomic position and mental health in low- and middle- income countries: Analysis of Brazilian and Filipino birth cohorts",
+    "authors": [
+      "Lucy Barrass",
+      "Lucy Riglin",
+      "Maria Theresa Redaniel",
+      "Nanette R Lee",
+      "Duleeka W. Knipe",
+      "Iná S Santos",
+      "Tovo-Rodrigues Luciana",
+      "Frances Rice",
+      "Delia Belleza",
+      "Laura D Howe",
+      "Alícia Matijasevich"
+    ],
+    "year": 2026,
+    "venue": "PLOS Mental Health",
+    "publisher": "Public Library of Science",
+    "url": "https://doi.org/10.1371/journal.pmen.0000807",
+    "type": "article",
+    "country": "GB",
+    "countries": [
+      "GB",
+      "IE",
+      "PH",
+      "LK",
+      "BR"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-16",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.8,
+    "extracted_at": "2026-12-16"
+  }
+}

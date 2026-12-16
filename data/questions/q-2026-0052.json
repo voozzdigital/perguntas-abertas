@@ -1,0 +1,48 @@
+{
+  "id": "q-2026-0052",
+  "title": "O efeito de psicodélicos serotoninérgicos sobre ansiedade e medo em roedores é linear com a dose?",
+  "quote": "However, it remains unclear whether these effects scale linearly across different doses and compounds.",
+  "quote_pt": "No entanto, continua incerto se esses efeitos escalam linearmente entre diferentes doses e compostos.",
+  "language": "en",
+  "kind": "mecanismo_desconhecido",
+  "topic": "neuropsicologia",
+  "population": "Camundongos e ratos em modelos de ansiedade e medo condicionado",
+  "constructs": [
+    "psicodélicos serotoninérgicos",
+    "relação dose-efeito",
+    "ansiedade",
+    "medo condicionado"
+  ],
+  "why_it_matters": "Sem saber se o efeito escala de forma linear, a escolha de doses em estudos pré-clínicos e a extrapolação para a clínica ficam pouco fundamentadas. Isso afeta o planejamento de ensaios com psicodélicos.",
+  "what_would_answer": "Estudos pré-clínicos com várias doses por composto e protocolos padronizados, além de análises integradas entre estudos que comparem modelos lineares e não lineares.",
+  "source": {
+    "doi": "10.1016/j.pbb.2026.174311",
+    "title": "Dose-effect relationships of serotonergic psychedelics on anxiety and fear in rodents: A cross-study regression analysis",
+    "authors": [
+      "Maria E. C. Probst",
+      "Maria E. G. Lewandowski",
+      "Isabel Werle",
+      "Leandro Jose Bertoglio"
+    ],
+    "year": 2026,
+    "venue": "Pharmacology Biochemistry and Behavior",
+    "publisher": "Elsevier BV",
+    "url": "https://doi.org/10.1016/j.pbb.2026.174311",
+    "type": "review",
+    "country": "BR",
+    "countries": [
+      "BR"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-16",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.75,
+    "extracted_at": "2026-12-16"
+  }
+}
