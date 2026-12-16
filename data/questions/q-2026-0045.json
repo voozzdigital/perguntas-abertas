@@ -1,0 +1,53 @@
+{
+  "id": "q-2026-0045",
+  "title": "As escalas BPNS-W e BPNS-C são estáveis no tempo em crianças e adolescentes espanhóis?",
+  "quote": "Overall, both BPNS-W and BPNS-C scales may be useful for assessing BPN satisfaction related to walking and cycling to and from school, although further studies are needed to strengthen the psychometric evidence, particularly regarding temporal stability.",
+  "quote_pt": "De modo geral, as escalas BPNS-W e BPNS-C podem ser úteis para avaliar a satisfação das necessidades psicológicas básicas ao caminhar e pedalar de e para a escola, embora sejam necessários mais estudos para fortalecer a evidência psicométrica, sobretudo quanto à estabilidade temporal.",
+  "language": "en",
+  "kind": "proximo_passo",
+  "topic": "psicometria",
+  "population": "Crianças e adolescentes escolares da Espanha",
+  "constructs": [
+    "satisfação das necessidades psicológicas básicas",
+    "estabilidade temporal",
+    "deslocamento ativo",
+    "validade psicométrica"
+  ],
+  "why_it_matters": "Com estabilidade temporal fraca a moderada, não se pode saber se mudanças nos escores refletem efeito real de intervenções. Isso limita o uso das escalas para avaliar programas de deslocamento ativo.",
+  "what_would_answer": "Estudos de teste-reteste com amostras maiores e intervalos variados, além de replicação em outros contextos e idades.",
+  "source": {
+    "doi": "10.1016/j.trf.2026.103879",
+    "title": "Basic psychological needs satisfaction for walking and cycling to school in Spanish children and adolescents: psychometric properties for BPNS-W and BPNS-C scales",
+    "authors": [
+      "Natalia Zurita-Corvalán",
+      "Ana Ramírez-Osuna",
+      "David Rodríguez-Sánchez",
+      "María del Mar Navarro-Moreno",
+      "Palma Chillón",
+      "Francisco Javier Huertas-Delgado",
+      "Ximena Palma-Leal",
+      "Manuel Herrador‐Colmenero"
+    ],
+    "year": 2026,
+    "venue": "Transportation Research Part F Traffic Psychology and Behaviour",
+    "publisher": "Elsevier BV",
+    "url": "https://doi.org/10.1016/j.trf.2026.103879",
+    "type": "article",
+    "country": "ES",
+    "countries": [
+      "ES",
+      "CL"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-16",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.6,
+    "extracted_at": "2026-12-16"
+  }
+}

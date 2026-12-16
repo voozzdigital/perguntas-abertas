@@ -1,0 +1,46 @@
+{
+  "id": "q-2026-0032",
+  "title": "Que instrumento padronizado avalia competências parentais de cuidadores mexicanos de crianças neurodivergentes?",
+  "quote": "Ante la carencia de instrumentos estandarizados para población mexicana en este contexto de crianza",
+  "quote_pt": "Diante da carência de instrumentos padronizados para a população mexicana neste contexto de criação",
+  "language": "es",
+  "kind": "instrumento_nao_validado",
+  "topic": "psicometria",
+  "population": "Cuidadores mexicanos de crianças de 8 a 12 anos com transtornos do neurodesenvolvimento",
+  "constructs": [
+    "competências parentais",
+    "parentalidade positiva",
+    "transtornos do neurodesenvolvimento"
+  ],
+  "why_it_matters": "Sem instrumentos padronizados para esse contexto, as dificuldades de criação de crianças com transtornos do neurodesenvolvimento são identificadas sem medida confiável. Isso limita o acompanhamento dos cuidadores.",
+  "what_would_answer": "Estudos de validação com amostras maiores, incluindo análise fatorial, validade de critério e estabilidade temporal da escala adaptada em população mexicana.",
+  "source": {
+    "doi": "10.37811/cl_rcm.v10i6.27199",
+    "title": "Adaptación de escala de competencias parentales en cuidadores mexicanos de menores con trastornos del neurodesarrollo",
+    "authors": [
+      "Bianca Alicia Pons Cabrera",
+      "Magali Huerta Reyes",
+      "Rodolfo Uscanga Hermida"
+    ],
+    "year": 2026,
+    "venue": "Ciencia Latina Revista Científica Multidisciplinar",
+    "publisher": "Latin American Association for the Advancement of Sciences",
+    "url": "https://doi.org/10.37811/cl_rcm.v10i6.27199",
+    "type": "article",
+    "country": "MX",
+    "countries": [
+      "MX"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-16",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.6,
+    "extracted_at": "2026-12-16"
+  }
+}

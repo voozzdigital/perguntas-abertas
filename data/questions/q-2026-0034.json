@@ -1,0 +1,48 @@
+{
+  "id": "q-2026-0034",
+  "title": "Que processos escolares influenciam o crescimento pós-traumático em jovens expostos a eventos coletivos?",
+  "quote": "Individual-level factors predominated, whereas school-related processes remained comparatively understudied.",
+  "quote_pt": "Os fatores de nível individual predominaram, enquanto os processos relacionados à escola permaneceram comparativamente pouco estudados.",
+  "language": "en",
+  "kind": "fenomeno_pouco_estudado",
+  "topic": "saude-mental",
+  "population": "Crianças e adolescentes expostos a desastres, pandemias e conflitos armados",
+  "constructs": [
+    "crescimento pós-traumático",
+    "estresse pós-traumático",
+    "processos escolares"
+  ],
+  "why_it_matters": "Sem saber como a escola influencia a recuperação, intervenções pós-desastre se concentram em fatores individuais. Isso deixa de lado um contexto de grande alcance.",
+  "what_would_answer": "Estudos longitudinais que meçam clima escolar, apoio de professores e pares, e sua relação com crescimento pós-traumático e sintomas de estresse.",
+  "source": {
+    "doi": "10.3390/children13121792",
+    "title": "Psychosocial Factors Associated with Posttraumatic Growth and Posttraumatic Stress Outcomes in Children and Adolescents Exposed to Collective Adverse Events: A Systematic Review",
+    "authors": [
+      "Mariela Andrades",
+      "Diego Manríquez-Robles",
+      "Ryan P. Kilmer",
+      "Kimberly Ecker"
+    ],
+    "year": 2026,
+    "venue": "Children",
+    "publisher": "Multidisciplinary Digital Publishing Institute",
+    "url": "https://doi.org/10.3390/children13121792",
+    "type": "review",
+    "country": "CL",
+    "countries": [
+      "CL",
+      "US"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-16",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.75,
+    "extracted_at": "2026-12-16"
+  }
+}

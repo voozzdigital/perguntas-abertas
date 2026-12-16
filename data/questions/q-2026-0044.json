@@ -1,0 +1,58 @@
+{
+  "id": "q-2026-0044",
+  "title": "Como uso de substâncias e transtornos psiquiátricos na adolescência predizem tentativas de suicídio?",
+  "quote": "Few longitudinal studies have jointly examined adolescent substance use and psychiatric disorders.",
+  "quote_pt": "Poucos estudos longitudinais examinaram conjuntamente o uso de substâncias e os transtornos psiquiátricos na adolescência.",
+  "language": "en",
+  "kind": "lacuna_metodologica",
+  "topic": "saude-mental",
+  "population": "Adolescentes e jovens adultos brasileiros",
+  "constructs": [
+    "uso de álcool",
+    "uso de cannabis",
+    "depressão",
+    "tentativa de suicídio"
+  ],
+  "why_it_matters": "Analisar substâncias e transtornos separadamente pode superestimar o peso de cada fator de risco. Isso prejudica a definição de prioridades de triagem na atenção ao adolescente.",
+  "what_would_answer": "Coortes longitudinais que modelem em conjunto histórias de uso de substâncias e transtornos psiquiátricos, com desfechos de tentativas de suicídio registrados de forma prospectiva.",
+  "source": {
+    "doi": "10.1016/j.lana.2026.101720",
+    "title": "Alcohol, cannabis use, and depression histories as markers of suicide attempts and medically serious suicide attempts: a longitudinal cohort study in Brazil",
+    "authors": [
+      "Rodolfo Furlan Damiano",
+      "Pedro Mário Pan",
+      "Arthur Caye",
+      "Lucas Toshio Ito",
+      "Sintia Iole Belangero",
+      "Craig J. Bryan",
+      "Caio Petrus Monteiro Figueiredo",
+      "Clarice Sandi Madruga",
+      "Jocelyn I. Meza",
+      "Eurípedes Constantino Miguel",
+      "Luís Augusto Rohde",
+      "John Harrison Krystal",
+      "Giovanni Abrahão Salum"
+    ],
+    "year": 2026,
+    "venue": "The Lancet Regional Health - Americas",
+    "publisher": "Elsevier BV",
+    "url": "https://doi.org/10.1016/j.lana.2026.101720",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR",
+      "US"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-16",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.8,
+    "extracted_at": "2026-12-16"
+  }
+}

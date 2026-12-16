@@ -1,0 +1,47 @@
+{
+  "id": "q-2026-0055",
+  "title": "Qual a acurácia de um sistema de visão computacional para detectar estresse e raiva em motoristas urbanos?",
+  "quote": "The accuracy of the integrated classifier has not yet been fully established; its formal validation against an independent ground truth using real-world drivers remains a task for future research.",
+  "quote_pt": "A acurácia do classificador integrado ainda não foi plenamente estabelecida; sua validação formal contra uma referência independente, com motoristas reais, continua sendo tarefa para pesquisas futuras.",
+  "language": "en",
+  "kind": "proximo_passo",
+  "topic": "saude-publica",
+  "population": "Motoristas de transporte público urbano em Lima",
+  "constructs": [
+    "fadiga",
+    "estresse",
+    "raiva",
+    "desatenção",
+    "acurácia do classificador"
+  ],
+  "why_it_matters": "Sem validação do classificador integrado, não se sabe se o sistema detecta estados de risco de forma confiável. Isso impede seu uso para prevenir acidentes no transporte público.",
+  "what_would_answer": "Estudo de validação com motoristas reais, comparando as saídas do sistema com um padrão de referência independente de estados emocionais e de fadiga.",
+  "source": {
+    "doi": "10.3390/futuretransp6060316",
+    "title": "Preliminary Proof-of-Concept of a Computer Vision Pipeline for Monitoring Behavioral Risk Indicators in Urban Public Transport Drivers",
+    "authors": [
+      "Damaso Hilario Quiña",
+      "Nelson Chambi"
+    ],
+    "year": 2026,
+    "venue": "Future Transportation",
+    "publisher": "Multidisciplinary Digital Publishing Institute",
+    "url": "https://doi.org/10.3390/futuretransp6060316",
+    "type": "article",
+    "country": "PE",
+    "countries": [
+      "PE"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-16",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.75,
+    "extracted_at": "2026-12-16"
+  }
+}

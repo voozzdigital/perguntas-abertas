@@ -1,0 +1,584 @@
+{
+  "run": "2026-12-16",
+  "model": "claude-sonnet-5-5",
+  "review": "manual",
+  "usage": {
+    "prompt_tokens": 43110,
+    "completion_tokens": 16044
+  },
+  "questions": [
+    {
+      "index": 2,
+      "quote": "el diseño no permite afirmar que \"supera\", \"elimina\" o \"corrobora\" efectos debido a la ausencia de grupo control e instrumentos equivalentes, por lo que se necesitan estudios más amplios y controlados",
+      "title": "A gamificação melhora a compreensão leitora no 3º ano do ensino básico equatoriano?",
+      "kind": "lacuna_metodologica",
+      "topic": "psicologia-educacional",
+      "population": "Estudantes do 3.º ano de EGB (ensino básico) em escola do Equador",
+      "constructs": [
+        "gamificação",
+        "compreensão leitora"
+      ],
+      "why_it_matters": "Sem grupo controle nem instrumentos equivalentes, não se sabe se a melhora observada se deve à proposta GamiLee. Isso impede escolas de decidir se vale adotá-la.",
+      "what_would_answer": "Um ensaio controlado, com grupo de comparação, amostra maior, instrumentos equivalentes no pré e no pós-teste e acompanhamento mais longo que quatro semanas.",
+      "translation": "o desenho não permite afirmar que \"supera\", \"elimina\" ou \"corrobora\" efeitos devido à ausência de grupo controle e de instrumentos equivalentes, razão pela qual são necessários estudos mais amplos e controlados",
+      "confidence": 0.7
+    },
+    {
+      "index": 3,
+      "quote": "Ante la carencia de instrumentos estandarizados para población mexicana en este contexto de crianza",
+      "title": "Que instrumento padronizado avalia competências parentais de cuidadores mexicanos de crianças neurodivergentes?",
+      "kind": "instrumento_nao_validado",
+      "topic": "psicometria",
+      "population": "Cuidadores mexicanos de crianças de 8 a 12 anos com transtornos do neurodesenvolvimento",
+      "constructs": [
+        "competências parentais",
+        "parentalidade positiva",
+        "transtornos do neurodesenvolvimento"
+      ],
+      "why_it_matters": "Sem instrumentos padronizados para esse contexto, as dificuldades de criação de crianças com transtornos do neurodesenvolvimento são identificadas sem medida confiável. Isso limita o acompanhamento dos cuidadores.",
+      "what_would_answer": "Estudos de validação com amostras maiores, incluindo análise fatorial, validade de critério e estabilidade temporal da escala adaptada em população mexicana.",
+      "translation": "Diante da carência de instrumentos padronizados para a população mexicana neste contexto de criação",
+      "confidence": 0.6
+    },
+    {
+      "index": 4,
+      "quote": "a hipótese de que o TCSC exigiria doses equivalentes às do transtorno obsessivo-compulsivo permanece não testada, pois nenhum estudo administrou tais doses",
+      "title": "ISRS em doses de TOC são mais eficazes no transtorno do comportamento sexual compulsivo?",
+      "kind": "lacuna_de_intervencao",
+      "topic": "psicologia-clinica",
+      "population": "Adultos com transtorno do comportamento sexual compulsivo ou transtornos parafílicos",
+      "constructs": [
+        "ISRS",
+        "dose farmacológica",
+        "transtorno do comportamento sexual compulsivo",
+        "transtornos parafílicos"
+      ],
+      "why_it_matters": "A prescrição off-label ocorre sem saber se doses semelhantes às do TOC trariam benefício. Clínicos decidem a dose sem evidência controlada.",
+      "what_would_answer": "Ensaios randomizados que comparem doses de ISRS equivalentes às do TOC com doses menores e com placebo, registrando eventos adversos.",
+      "translation": null,
+      "confidence": 0.8
+    },
+    {
+      "index": 44,
+      "quote": "Individual-level factors predominated, whereas school-related processes remained comparatively understudied.",
+      "title": "Que processos escolares influenciam o crescimento pós-traumático em jovens expostos a eventos coletivos?",
+      "kind": "fenomeno_pouco_estudado",
+      "topic": "saude-mental",
+      "population": "Crianças e adolescentes expostos a desastres, pandemias e conflitos armados",
+      "constructs": [
+        "crescimento pós-traumático",
+        "estresse pós-traumático",
+        "processos escolares"
+      ],
+      "why_it_matters": "Sem saber como a escola influencia a recuperação, intervenções pós-desastre se concentram em fatores individuais. Isso deixa de lado um contexto de grande alcance.",
+      "what_would_answer": "Estudos longitudinais que meçam clima escolar, apoio de professores e pares, e sua relação com crescimento pós-traumático e sintomas de estresse.",
+      "translation": "Os fatores de nível individual predominaram, enquanto os processos relacionados à escola permaneceram comparativamente pouco estudados.",
+      "confidence": 0.75
+    },
+    {
+      "index": 6,
+      "quote": "Standardized assessment methods and further research across diverse populations are needed to improve the comparability of prevalence estimates.",
+      "title": "Como padronizar a medida da ideação suicida para comparar a prevalência entre adolescentes?",
+      "kind": "lacuna_metodologica",
+      "topic": "saude-publica",
+      "population": "Adolescentes de 10 a 19 anos em diversas populações",
+      "constructs": [
+        "ideação suicida",
+        "método de avaliação",
+        "prevalência"
+      ],
+      "why_it_matters": "O método de avaliação alterou as estimativas (questionários deram prevalências maiores que escalas). Sem padronização, é difícil comparar dados e planejar prevenção.",
+      "what_would_answer": "Estudos que apliquem diferentes instrumentos à mesma amostra e estudos de prevalência com método padronizado em populações diversas.",
+      "translation": "São necessários métodos de avaliação padronizados e mais pesquisas em populações diversas para melhorar a comparabilidade das estimativas de prevalência.",
+      "confidence": 0.55
+    },
+    {
+      "index": 7,
+      "quote": "Entretanto, os resultados foram divergentes: alguns estudos identificaram associação entre o sono na noite anterior e o desempenho em avaliação prática, enquanto outros não observaram relação estatisticamente significativa com médias acadêmicas gerais.",
+      "title": "A privação de sono prejudica o desempenho acadêmico de estudantes de Medicina?",
+      "kind": "evidencia_conflitante",
+      "topic": "psicologia-educacional",
+      "population": "Estudantes de Medicina",
+      "constructs": [
+        "privação do sono",
+        "desempenho acadêmico",
+        "avaliação prática"
+      ],
+      "why_it_matters": "Resultados divergentes dificultam saber se intervenções sobre o sono melhorariam o desempenho. Instituições ficam sem base para políticas de promoção de hábitos saudáveis.",
+      "what_would_answer": "Estudos longitudinais com medidas objetivas de sono, como actigrafia, relacionadas a diferentes tipos de avaliação e às médias gerais.",
+      "translation": null,
+      "confidence": 0.75
+    },
+    {
+      "index": 11,
+      "quote": "Further research is therefore needed to assess this outcome using objective measures of academic achievement.",
+      "title": "A gamificação melhora o desempenho acadêmico medido objetivamente no ensino superior?",
+      "kind": "lacuna_metodologica",
+      "topic": "psicologia-educacional",
+      "population": "Estudantes de ensino superior em San Ignacio, Paraguai",
+      "constructs": [
+        "gamificação",
+        "desempenho acadêmico",
+        "engajamento",
+        "motivação"
+      ],
+      "why_it_matters": "O efeito da gamificação sobre o desempenho hoje se apoia apenas em percepções autorrelatadas. Sem medidas objetivas, instituições não sabem se vale investir nela para melhorar a aprendizagem.",
+      "what_would_answer": "Estudo quase-experimental ou longitudinal que compare notas ou provas padronizadas entre turmas com e sem gamificação, em contextos reais de sala de aula.",
+      "translation": "Portanto, são necessárias mais pesquisas para avaliar esse resultado usando medidas objetivas de desempenho acadêmico.",
+      "confidence": 0.8
+    },
+    {
+      "index": 12,
+      "quote": "A produção nacional revela lacunas metodológicas, como: ausência de medidas padronizadas de magnitude de efeito, escassez de indicadores de fidelidade de implementação, predominância de instrumentos autorais sem validação e avaliação insuficiente de acessibilidade e equidade digital.",
+      "title": "Como avaliar com rigor escape rooms digitais na educação em enfermagem e saúde no Brasil?",
+      "kind": "lacuna_metodologica",
+      "topic": "psicologia-educacional",
+      "population": "Estudantes de enfermagem e saúde; produção acadêmica brasileira (teses e dissertações)",
+      "constructs": [
+        "escape room digital",
+        "magnitude de efeito",
+        "fidelidade de implementação",
+        "validade de instrumentos",
+        "acessibilidade digital"
+      ],
+      "why_it_matters": "Sem medidas padronizadas, instrumentos validados e avaliação de acessibilidade, não dá para comparar estudos nem saber se os escape rooms funcionam e para quem. Isso limita a adoção segura dessa estratégia no ensino.",
+      "what_would_answer": "Estudos com delineamento comparativo que usem instrumentos validados, relatem tamanhos de efeito e fidelidade de implementação e avaliem acessibilidade e equidade digital.",
+      "translation": null,
+      "confidence": 0.8
+    },
+    {
+      "index": 15,
+      "quote": "Como limitações, o estudo aponta sua natureza estritamente documental e teórica, evidenciando a escassez de pesquisas empíricas longitudinais que cruzem a DD com o ensino de inteiros no ambiente das salas de aula regulares.",
+      "title": "Materiais manipuláveis ajudam alunos com discalculia a aprender números inteiros ao longo do tempo?",
+      "kind": "lacuna_de_dados",
+      "topic": "psicologia-educacional",
+      "population": "Estudantes com discalculia do desenvolvimento em salas de aula regulares",
+      "constructs": [
+        "discalculia do desenvolvimento",
+        "números inteiros",
+        "materiais manipuláveis",
+        "memória de trabalho"
+      ],
+      "why_it_matters": "As contribuições dos materiais concretos vêm só de revisão teórica, sem evidência empírica em sala regular. Professores carecem de base para decidir como apoiar esses alunos.",
+      "what_would_answer": "Estudos empíricos longitudinais em turmas regulares que acompanhem a aprendizagem de números inteiros de alunos com discalculia com e sem materiais manipuláveis.",
+      "translation": null,
+      "confidence": 0.8
+    },
+    {
+      "index": 17,
+      "quote": "o componente curricular Projeto de Vida foi implantado sem consenso conceitual",
+      "title": "Qual conceito de projeto de vida sustenta o componente curricular no ensino médio brasileiro?",
+      "kind": "falta_de_consenso",
+      "topic": "psicologia-educacional",
+      "population": "Estudantes do ensino médio de escolas públicas e privadas no Brasil",
+      "constructs": [
+        "projeto de vida",
+        "perspectivas de futuro",
+        "atuação da psicologia escolar"
+      ],
+      "why_it_matters": "Sem definição conceitual compartilhada, escolas e psicólogos escolares trabalham o projeto de vida de modos muito diferentes. Isso dificulta comparar práticas e avaliar seus efeitos.",
+      "what_would_answer": "Estudo de consenso (como Delphi) ou análise comparativa de currículos e práticas que proponha uma definição operacional de projeto de vida para o ensino médio.",
+      "translation": null,
+      "confidence": 0.5
+    },
+    {
+      "index": 18,
+      "quote": "Quanto ao conceito de \"luto de si\", nenhum estudo o utiliza ou mede diretamente, de modo que sua interpretação é limitada e teórica, apoiada em Freud, Erikson, Mucida e Beauvoir.",
+      "title": "O \"luto de si\" pode ser definido e medido empiricamente em mulheres idosas brasileiras?",
+      "kind": "fenomeno_pouco_estudado",
+      "topic": "saude-mental",
+      "population": "Mulheres idosas brasileiras",
+      "constructs": [
+        "luto de si",
+        "perdas simbólicas",
+        "identidade",
+        "invisibilidade social",
+        "ageísmo"
+      ],
+      "why_it_matters": "Sem estudos que o meçam, o \"luto de si\" segue como interpretação teórica e não orienta o cuidado psicológico. Fica difícil distinguir esse processo de sofrimento patológico.",
+      "what_would_answer": "Estudos empíricos que operacionalizem o \"luto de si\", com instrumento validado ou pesquisa qualitativa sistemática, e o relacionem a identidade, autoestima e sintomas em mulheres idosas.",
+      "translation": null,
+      "confidence": 0.7
+    },
+    {
+      "index": 20,
+      "quote": "Nenhum estudo reuniu tecnologia, desfecho clínico, humanização, segurança e contexto psiquiátrico, e os 5 estudos brasileiros não testaram IA com desfecho clínico.",
+      "title": "A IA em saúde mental melhora desfechos clínicos e humanização no cuidado psiquiátrico brasileiro?",
+      "kind": "lacuna_de_intervencao",
+      "topic": "saude-mental",
+      "population": "Pessoas em cuidado psiquiátrico no Brasil",
+      "constructs": [
+        "inteligência artificial",
+        "tecnologias digitais",
+        "desfecho clínico",
+        "humanização do cuidado",
+        "segurança"
+      ],
+      "why_it_matters": "Sem estudos que unam desfecho clínico, segurança e humanização, serviços psiquiátricos não têm base para adotar IA sem comprometer a qualidade do cuidado. A ausência de testes no Brasil impede saber se os resultados internacionais valem para o contexto local.",
+      "what_would_answer": "Ensaios clínicos em serviços psiquiátricos brasileiros que testem intervenções com IA, medindo desfecho clínico, eventos adversos e indicadores de humanização do cuidado.",
+      "translation": null,
+      "confidence": 0.85
+    },
+    {
+      "index": 25,
+      "quote": "It is concluded that the impacts of betting are multidimensional; however, the heterogeneity of the studies, the predominance of cross-sectional designs, and the absence of Brazilian primary studies limit the generalization of the findings.",
+      "title": "Quais os impactos psicológicos e financeiros das apostas digitais em apostadores brasileiros?",
+      "kind": "lacuna_de_dados",
+      "topic": "saude-publica",
+      "population": "Apostadores adultos no Brasil",
+      "constructs": [
+        "apostas digitais",
+        "jogo problemático",
+        "sofrimento psicológico",
+        "dificuldades financeiras"
+      ],
+      "why_it_matters": "Sem estudos primários brasileiros, políticas de prevenção e tratamento do jogo problemático ficam apoiadas em dados de outros países. O predomínio de estudos transversais impede saber o que vem antes: o jogo ou o sofrimento.",
+      "what_would_answer": "Estudos longitudinais com amostras brasileiras que acompanhem apostadores ao longo do tempo, medindo sofrimento psicológico, comorbidades e situação financeira.",
+      "translation": null,
+      "confidence": 0.82
+    },
+    {
+      "index": 27,
+      "quote": "Despite growing interest in digital sexual communication, empirical research on sexting has focused primarily on adolescents and young adults, leaving its patterns across adulthood comparatively understudied.",
+      "title": "Como o envio de sexts com imagens se comporta ao longo da vida adulta?",
+      "kind": "populacao_nao_estudada",
+      "topic": "psicologia-social",
+      "population": "Adultos de todas as faixas etárias",
+      "constructs": [
+        "sexting",
+        "comunicação sexual digital",
+        "idade de início",
+        "diferenças de gênero"
+      ],
+      "why_it_matters": "Sem dados sobre adultos mais velhos, programas de educação sexual e digital seguem voltados só a jovens. Isso deixa sem orientação adultos que também enfrentam riscos como vazamento de imagens.",
+      "what_would_answer": "Estudos transversais ou longitudinais com amostras amplas de adultos de várias coortes, medindo prevalência, motivações e significados relacionais do sexting.",
+      "translation": "Apesar do interesse crescente na comunicação sexual digital, a pesquisa empírica sobre sexting concentrou-se sobretudo em adolescentes e jovens adultos, deixando seus padrões na vida adulta comparativamente pouco estudados.",
+      "confidence": 0.85
+    },
+    {
+      "index": 28,
+      "quote": "Few longitudinal studies have jointly examined adolescent substance use and psychiatric disorders.",
+      "title": "Como uso de substâncias e transtornos psiquiátricos na adolescência predizem tentativas de suicídio?",
+      "kind": "lacuna_metodologica",
+      "topic": "saude-mental",
+      "population": "Adolescentes e jovens adultos brasileiros",
+      "constructs": [
+        "uso de álcool",
+        "uso de cannabis",
+        "depressão",
+        "tentativa de suicídio"
+      ],
+      "why_it_matters": "Analisar substâncias e transtornos separadamente pode superestimar o peso de cada fator de risco. Isso prejudica a definição de prioridades de triagem na atenção ao adolescente.",
+      "what_would_answer": "Coortes longitudinais que modelem em conjunto histórias de uso de substâncias e transtornos psiquiátricos, com desfechos de tentativas de suicídio registrados de forma prospectiva.",
+      "translation": "Poucos estudos longitudinais examinaram conjuntamente o uso de substâncias e os transtornos psiquiátricos na adolescência.",
+      "confidence": 0.8
+    },
+    {
+      "index": 29,
+      "quote": "Overall, both BPNS-W and BPNS-C scales may be useful for assessing BPN satisfaction related to walking and cycling to and from school, although further studies are needed to strengthen the psychometric evidence, particularly regarding temporal stability.",
+      "title": "As escalas BPNS-W e BPNS-C são estáveis no tempo em crianças e adolescentes espanhóis?",
+      "kind": "proximo_passo",
+      "topic": "psicometria",
+      "population": "Crianças e adolescentes escolares da Espanha",
+      "constructs": [
+        "satisfação das necessidades psicológicas básicas",
+        "estabilidade temporal",
+        "deslocamento ativo",
+        "validade psicométrica"
+      ],
+      "why_it_matters": "Com estabilidade temporal fraca a moderada, não se pode saber se mudanças nos escores refletem efeito real de intervenções. Isso limita o uso das escalas para avaliar programas de deslocamento ativo.",
+      "what_would_answer": "Estudos de teste-reteste com amostras maiores e intervalos variados, além de replicação em outros contextos e idades.",
+      "translation": "De modo geral, as escalas BPNS-W e BPNS-C podem ser úteis para avaliar a satisfação das necessidades psicológicas básicas ao caminhar e pedalar de e para a escola, embora sejam necessários mais estudos para fortalecer a evidência psicométrica, sobretudo quanto à estabilidade temporal.",
+      "confidence": 0.6
+    },
+    {
+      "index": 30,
+      "quote": "A identificação de estudantes com AH/SD constitui uma problemática relevante no contexto educacional brasileiro, especialmente diante da escassez de estudos que considerem as especificidades dos estudantes da Educação do Campo.",
+      "title": "Como identificar altas habilidades/superdotação em estudantes da Educação do Campo?",
+      "kind": "populacao_nao_estudada",
+      "topic": "psicologia-educacional",
+      "population": "Crianças de escolas do campo no Brasil",
+      "constructs": [
+        "altas habilidades/superdotação",
+        "identificação",
+        "inteligência naturalista",
+        "enriquecimento educacional"
+      ],
+      "why_it_matters": "Sem estudos sobre o contexto rural, os critérios de identificação podem deixar passar estudantes com AH/SD. Eles ficam sem acesso ao atendimento educacional especializado.",
+      "what_would_answer": "Estudos de identificação e validação de instrumentos e procedimentos com amostras de escolas do campo, incluindo programas de enriquecimento avaliados em comparação com a avaliação tradicional.",
+      "translation": null,
+      "confidence": 0.8
+    },
+    {
+      "index": 33,
+      "quote": "Despite its strong empirical support, little research has examined PCIT implementation in Latin America.",
+      "title": "Como funciona a implementação da terapia PCIT para famílias na América Latina?",
+      "kind": "lacuna_de_dados",
+      "topic": "psicologia-clinica",
+      "population": "Famílias com crianças pequenas na América Latina",
+      "constructs": [
+        "Terapia de Interação Pais-Criança (PCIT)",
+        "implementação",
+        "comportamento disruptivo infantil",
+        "habilidades parentais"
+      ],
+      "why_it_matters": "Sem evidência regional, não se sabe se a PCIT mantém sua eficácia e é aceita em serviços latino-americanos. Isso dificulta decisões de gestores sobre adotá-la.",
+      "what_would_answer": "Estudos de implementação e efetividade em diferentes países latino-americanos, com acompanhamento de engajamento, fidelidade e resultados a longo prazo.",
+      "translation": "Apesar de seu forte respaldo empírico, poucas pesquisas examinaram a implementação da PCIT na América Latina.",
+      "confidence": 0.8
+    },
+    {
+      "index": 34,
+      "quote": "Aunque en el país se han endurecido las penas, existe poca evidencia sobre las condiciones que influyen en que una persona vuelva a cometer estos delitos.",
+      "title": "Quais fatores se associam à reincidência por violência sexual em prisões colombianas?",
+      "kind": "lacuna_de_dados",
+      "topic": "psicologia-social",
+      "population": "Pessoas condenadas por delitos sexuais na Colômbia",
+      "constructs": [
+        "reincidência sexual",
+        "fatores penitenciários",
+        "fatores sociodemográficos",
+        "avaliação de risco"
+      ],
+      "why_it_matters": "Endurecer penas sem saber o que sustenta a reincidência pode não reduzi-la. Faltam bases para avaliação de risco e programas de ressocialização.",
+      "what_would_answer": "Estudos com amostras maiores e seguimento após a soltura, que identifiquem preditores de reincidência e testem instrumentos de avaliação de risco no contexto colombiano.",
+      "translation": "Embora no país as penas tenham sido endurecidas, há pouca evidência sobre as condições que influenciam o fato de uma pessoa voltar a cometer esses delitos.",
+      "confidence": 0.6
+    },
+    {
+      "index": 36,
+      "quote": "Coping behaviours may be relevant, but their independent associations with stress, depressive symptoms and resilience within academic communities remain unclear.",
+      "title": "Quais estratégias de enfrentamento se associam a estresse, depressão e resiliência na universidade?",
+      "kind": "lacuna_de_dados",
+      "topic": "saude-mental",
+      "population": "Estudantes, pós-graduandos, técnicos e docentes universitários",
+      "constructs": [
+        "estratégias de coping",
+        "estresse percebido",
+        "sintomas depressivos",
+        "resiliência"
+      ],
+      "why_it_matters": "Sem saber quais estratégias têm associação independente com o bem-estar, programas de apoio psicológico na universidade ficam sem foco. Isso vale para os diferentes papéis acadêmicos.",
+      "what_would_answer": "Estudos com amostras maiores e delineamento longitudinal, que estimem a associação de cada domínio de coping com os desfechos, controlando papel acadêmico e variáveis demográficas.",
+      "translation": "Os comportamentos de enfrentamento podem ser relevantes, mas suas associações independentes com estresse, sintomas depressivos e resiliência em comunidades acadêmicas continuam pouco claras.",
+      "confidence": 0.7
+    },
+    {
+      "index": 37,
+      "quote": "bem como à ausência de consenso sobre quais elementos dos jogos são mais adequados e efetivos para cada contexto educacional.",
+      "title": "Quais elementos de gamificação são mais efetivos em cada contexto do ensino superior?",
+      "kind": "falta_de_consenso",
+      "topic": "psicologia-educacional",
+      "population": "Estudantes e docentes do ensino superior",
+      "constructs": [
+        "gamificação",
+        "elementos de jogos",
+        "engajamento",
+        "aprendizagem"
+      ],
+      "why_it_matters": "Sem consenso sobre quais elementos de jogos funcionam em cada contexto, docentes planejam atividades sem orientação baseada em evidências. Isso gera gasto de tempo e recursos em intervenções de efeito incerto.",
+      "what_would_answer": "Estudos comparativos ou ensaios controlados que testem elementos de jogos específicos em diferentes cursos e contextos, com desfechos padronizados, e revisões sistemáticas que permitam comparação.",
+      "translation": null,
+      "confidence": 0.8
+    },
+    {
+      "index": 39,
+      "quote": "The K-SF-42 is a multidimensional measure of this construct, but no validated Spanish version exists.",
+      "title": "A K-SF-42 de estratégias de história de vida é válida em espanhol?",
+      "kind": "instrumento_nao_validado",
+      "topic": "psicometria",
+      "population": "Adultos e estudantes de países de língua espanhola",
+      "constructs": [
+        "estratégias de história de vida",
+        "K-SF-42",
+        "validade psicométrica",
+        "invariância de medida"
+      ],
+      "why_it_matters": "Sem versão validada em espanhol, a pesquisa sobre estratégias de história de vida em países hispanofalantes fica sem medida multidimensional confiável. Isso limita comparações transculturais.",
+      "what_would_answer": "Estudo de adaptação transcultural com análise fatorial confirmatória, testes de invariância e evidências de validade convergente em amostras hispanofalantes.",
+      "translation": "A K-SF-42 é uma medida multidimensional desse construto, mas não existe uma versão validada em espanhol.",
+      "confidence": 0.9
+    },
+    {
+      "index": 40,
+      "quote": "However, it remains unclear whether these effects scale linearly across different doses and compounds.",
+      "title": "O efeito de psicodélicos serotoninérgicos sobre ansiedade e medo em roedores é linear com a dose?",
+      "kind": "mecanismo_desconhecido",
+      "topic": "neuropsicologia",
+      "population": "Camundongos e ratos em modelos de ansiedade e medo condicionado",
+      "constructs": [
+        "psicodélicos serotoninérgicos",
+        "relação dose-efeito",
+        "ansiedade",
+        "medo condicionado"
+      ],
+      "why_it_matters": "Sem saber se o efeito escala de forma linear, a escolha de doses em estudos pré-clínicos e a extrapolação para a clínica ficam pouco fundamentadas. Isso afeta o planejamento de ensaios com psicodélicos.",
+      "what_would_answer": "Estudos pré-clínicos com várias doses por composto e protocolos padronizados, além de análises integradas entre estudos que comparem modelos lineares e não lineares.",
+      "translation": "No entanto, continua incerto se esses efeitos escalam linearmente entre diferentes doses e compostos.",
+      "confidence": 0.75
+    },
+    {
+      "index": 41,
+      "quote": "Emotions are central to political communication on social media, yet little is known about how the humor that politicians post relates to the emotions that citizens express in response.",
+      "title": "Como o humor de políticos nas redes sociais se relaciona com as emoções expressas pelos cidadãos?",
+      "kind": "fenomeno_pouco_estudado",
+      "topic": "psicologia-social",
+      "population": "Políticos chilenos e usuários que respondem a eles nas redes sociais",
+      "constructs": [
+        "humor político",
+        "emoções",
+        "afinidade partidária",
+        "comunicação política"
+      ],
+      "why_it_matters": "Entender como o humor de políticos molda emoções como raiva e alegria ajuda a explicar a polarização afetiva online. Isso informa o debate sobre comunicação política em redes sociais.",
+      "what_would_answer": "Análise em larga escala de publicações e respostas, distinguindo tipos de humor e afinidade política dos usuários, em diferentes países e plataformas.",
+      "translation": "As emoções são centrais para a comunicação política nas redes sociais, mas pouco se sabe sobre como o humor publicado por políticos se relaciona com as emoções que os cidadãos expressam em resposta.",
+      "confidence": 0.85
+    },
+    {
+      "index": 42,
+      "quote": "Few measures assess the specific indicators of disruptive mood dysregulation disorder (DMDD).",
+      "title": "Existem medidas breves para avaliar indicadores específicos do transtorno disruptivo da desregulação do humor?",
+      "kind": "lacuna_de_dados",
+      "topic": "psicometria",
+      "population": "Crianças e adolescentes com sintomas de transtorno disruptivo da desregulação do humor (DMDD)",
+      "constructs": [
+        "transtorno disruptivo da desregulação do humor",
+        "avaliação de sintomas",
+        "carga de resposta"
+      ],
+      "why_it_matters": "A escassez de medidas específicas e breves dificulta a avaliação do DMDD em serviços com poucos recursos. Isso pode atrasar a identificação e o acompanhamento dos casos.",
+      "what_would_answer": "Desenvolvimento e validação de instrumentos curtos, com calibração psicométrica, validade de critério e testagem em diferentes contextos e populações.",
+      "translation": "Poucas medidas avaliam os indicadores específicos do transtorno disruptivo da desregulação do humor (DMDD).",
+      "confidence": 0.6
+    },
+    {
+      "index": 43,
+      "quote": "The accuracy of the integrated classifier has not yet been fully established; its formal validation against an independent ground truth using real-world drivers remains a task for future research.",
+      "title": "Qual a acurácia de um sistema de visão computacional para detectar estresse e raiva em motoristas urbanos?",
+      "kind": "proximo_passo",
+      "topic": "saude-publica",
+      "population": "Motoristas de transporte público urbano em Lima",
+      "constructs": [
+        "fadiga",
+        "estresse",
+        "raiva",
+        "desatenção",
+        "acurácia do classificador"
+      ],
+      "why_it_matters": "Sem validação do classificador integrado, não se sabe se o sistema detecta estados de risco de forma confiável. Isso impede seu uso para prevenir acidentes no transporte público.",
+      "what_would_answer": "Estudo de validação com motoristas reais, comparando as saídas do sistema com um padrão de referência independente de estados emocionais e de fadiga.",
+      "translation": "A acurácia do classificador integrado ainda não foi plenamente estabelecida; sua validação formal contra uma referência independente, com motoristas reais, continua sendo tarefa para pesquisas futuras.",
+      "confidence": 0.75
+    },
+    {
+      "index": 45,
+      "quote": "yet, the discursive transformation of trans identities in Spanish media contexts remains largely unexplored.",
+      "title": "Como a representação de identidades trans mudou na mídia de língua espanhola ao longo do tempo?",
+      "kind": "fenomeno_pouco_estudado",
+      "topic": "psicologia-social",
+      "population": "Pessoas trans representadas na imprensa de língua espanhola",
+      "constructs": [
+        "representação midiática",
+        "identidades trans",
+        "deslegitimação",
+        "terminologia"
+      ],
+      "why_it_matters": "Sem esse mapeamento, não se sabe como a imprensa legitima ou deslegitima identidades trans, o que afeta o estigma e o reconhecimento público. Isso limita estratégias de comunicação e políticas contra a discriminação.",
+      "what_would_answer": "Análises longitudinais de corpora de imprensa em diferentes países hispanofalantes, combinando análise de termos, tópicos e índices de deslegitimação.",
+      "translation": "No entanto, a transformação discursiva das identidades trans nos contextos midiáticos de língua espanhola permanece em grande parte inexplorada.",
+      "confidence": 0.85
+    },
+    {
+      "index": 47,
+      "quote": "Furthermore, this study provides empirical evidence on a growing and scarcely explored topic in the Republic of Panama.",
+      "title": "Como é a ansiedade competitiva em jogadores de padel no Panamá?",
+      "kind": "fenomeno_pouco_estudado",
+      "topic": "psicologia-clinica",
+      "population": "Jogadores de padel do Panamá, Colón e Chiriquí (Panamá)",
+      "constructs": [
+        "ansiedade competitiva",
+        "ansiedade cognitiva",
+        "ansiedade somática",
+        "autoconfiança"
+      ],
+      "why_it_matters": "Sem dados locais sobre um esporte em crescimento, a preparação psicológica dos atletas panamenhos segue sem base empírica. Isso limita o desenho de intervenções adequadas a esse contexto.",
+      "what_would_answer": "Estudos replicados, com amostras maiores e acompanhamento longitudinal em atletas de padel do Panamá e de outros países da região, usando instrumentos validados como o CSAI-2R.",
+      "translation": "Além disso, este estudo fornece evidência empírica sobre um tema em crescimento e pouco explorado na República do Panamá.",
+      "confidence": 0.6
+    },
+    {
+      "index": 48,
+      "quote": "The paper concludes by arguing that future research should treat motion lexicalization patterns as tightly integrated form-meaning configurations and refine reading-based methods accordingly.",
+      "title": "Como medir a lexicalização de movimento na leitura de bilíngues português-inglês?",
+      "kind": "lacuna_metodologica",
+      "topic": "neuropsicologia",
+      "population": "Bilíngues com L1 português e L2 inglês",
+      "constructs": [
+        "lexicalização de movimento",
+        "processamento da leitura",
+        "bilinguismo",
+        "Trajetória e Maneira"
+      ],
+      "why_it_matters": "Se Trajetória e Maneira não podem ser separadas da forma morfossintática, a interpretação por região nos experimentos de leitura fica comprometida. Isso afeta a validade das comparações entre línguas.",
+      "what_would_answer": "Estudos de leitura automonitorada ou de rastreamento ocular com delineamentos que tratem forma e significado como configurações integradas, analisando efeitos de spillover e integração na sentença.",
+      "translation": "O artigo conclui argumentando que pesquisas futuras devem tratar os padrões de lexicalização de movimento como configurações forma-significado fortemente integradas e refinar de acordo os métodos baseados em leitura.",
+      "confidence": 0.5
+    },
+    {
+      "index": 50,
+      "quote": "Identifica-se, ainda, a insuficiência de dados específicos para avaliar o ingresso pelas reservas de vagas no serviço público.",
+      "title": "Quantas pessoas trans e travestis ingressam no serviço público pelas cotas no Brasil?",
+      "kind": "lacuna_de_dados",
+      "topic": "psicologia-social",
+      "population": "Pessoas trans e travestis no Brasil",
+      "constructs": [
+        "ações afirmativas",
+        "inclusão laboral",
+        "reserva de vagas",
+        "acesso ao serviço público"
+      ],
+      "why_it_matters": "Sem dados específicos, não é possível saber se as cotas alcançam essa população nem corrigir a política. Isso enfraquece a avaliação da inclusão laboral.",
+      "what_would_answer": "Levantamento administrativo e censos de órgãos públicos com registro de identidade de gênero entre ingressantes por cota, permitindo análise de acesso e permanência.",
+      "translation": null,
+      "confidence": 0.7
+    },
+    {
+      "index": 51,
+      "quote": "Se discuten sus implicancias para las políticas públicas y se señala la escasez de estudios latinoamericanos.",
+      "title": "Que sentidos adolescentes latino-americanos atribuem às apostas, além da ludopatia?",
+      "kind": "lacuna_de_dados",
+      "topic": "saude-mental",
+      "population": "Crianças e adolescentes latino-americanos que apostam",
+      "constructs": [
+        "apostas",
+        "motivações",
+        "significados",
+        "normalização",
+        "percepção de risco"
+      ],
+      "why_it_matters": "A maior parte da evidência qualitativa vem de outros contextos, e políticas de prevenção baseadas só na ideia de patologia podem não dialogar com os sentidos dos jovens da região.",
+      "what_would_answer": "Estudos qualitativos primários, com entrevistas ou grupos focais, com crianças e adolescentes em vários países latino-americanos, analisando motivações e leitura crítica da indústria de apostas.",
+      "translation": "Discutem-se suas implicações para as políticas públicas e aponta-se a escassez de estudos latino-americanos.",
+      "confidence": 0.65
+    },
+    {
+      "index": 52,
+      "quote": "Furthermore, the inter-relationships between ACEs and socioeconomic position (SEP) have been understudied in LMICs.",
+      "title": "Como experiências adversas na infância se relacionam à posição socioeconômica em países de renda baixa e média?",
+      "kind": "fenomeno_pouco_estudado",
+      "topic": "saude-publica",
+      "population": "Crianças, adolescentes e jovens em países de baixa e média renda",
+      "constructs": [
+        "experiências adversas na infância",
+        "posição socioeconômica",
+        "depressão",
+        "ansiedade"
+      ],
+      "why_it_matters": "Sem entender como adversidades e posição socioeconômica se relacionam, programas de prevenção em contextos com poucos recursos podem escolher mal os alvos e subestimar desigualdades.",
+      "what_would_answer": "Estudos de coorte longitudinais em vários países de baixa e média renda, testando posição socioeconômica como confundidor, modificador ou mediador entre adversidades e saúde mental.",
+      "translation": "Além disso, as inter-relações entre experiências adversas na infância e posição socioeconômica têm sido pouco estudadas em países de baixa e média renda.",
+      "confidence": 0.8
+    }
+  ]
+}

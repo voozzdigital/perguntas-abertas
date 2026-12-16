@@ -1,0 +1,47 @@
+{
+  "id": "q-2026-0031",
+  "title": "A gamificação melhora a compreensão leitora no 3º ano do ensino básico equatoriano?",
+  "quote": "el diseño no permite afirmar que \"supera\", \"elimina\" o \"corrobora\" efectos debido a la ausencia de grupo control e instrumentos equivalentes, por lo que se necesitan estudios más amplios y controlados",
+  "quote_pt": "o desenho não permite afirmar que \"supera\", \"elimina\" ou \"corrobora\" efeitos devido à ausência de grupo controle e de instrumentos equivalentes, razão pela qual são necessários estudos mais amplos e controlados",
+  "language": "es",
+  "kind": "lacuna_metodologica",
+  "topic": "psicologia-educacional",
+  "population": "Estudantes do 3.º ano de EGB (ensino básico) em escola do Equador",
+  "constructs": [
+    "gamificação",
+    "compreensão leitora"
+  ],
+  "why_it_matters": "Sem grupo controle nem instrumentos equivalentes, não se sabe se a melhora observada se deve à proposta GamiLee. Isso impede escolas de decidir se vale adotá-la.",
+  "what_would_answer": "Um ensaio controlado, com grupo de comparação, amostra maior, instrumentos equivalentes no pré e no pós-teste e acompanhamento mais longo que quatro semanas.",
+  "source": {
+    "doi": "10.70747/cr.v5i4.1486",
+    "title": "Gamificación y el Fortalecimiento de la Comprensión Lectora en Estudiantes de 3.er E.G.B. de la U.E. Manuela Cañizares 2026-2027",
+    "authors": [
+      "Catalina Lisbeth Loor Dueñas",
+      "Darwin Darío Nivela Córdova",
+      "Georgina Guadalupe Rodríguez León",
+      "Tania Del Roció Mora Castro",
+      "Génesis Fernanda Tapia Peña"
+    ],
+    "year": 2026,
+    "venue": "Ciencia y Reflexión",
+    "publisher": null,
+    "url": "https://doi.org/10.70747/cr.v5i4.1486",
+    "type": "article",
+    "country": "EC",
+    "countries": [
+      "EC"
+    ],
+    "license": "cc-by-nc-nd",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-16",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.7,
+    "extracted_at": "2026-12-16"
+  }
+}

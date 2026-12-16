@@ -1,0 +1,52 @@
+{
+  "id": "q-2026-0035",
+  "title": "Como padronizar a medida da ideação suicida para comparar a prevalência entre adolescentes?",
+  "quote": "Standardized assessment methods and further research across diverse populations are needed to improve the comparability of prevalence estimates.",
+  "quote_pt": "São necessários métodos de avaliação padronizados e mais pesquisas em populações diversas para melhorar a comparabilidade das estimativas de prevalência.",
+  "language": "en",
+  "kind": "lacuna_metodologica",
+  "topic": "saude-publica",
+  "population": "Adolescentes de 10 a 19 anos em diversas populações",
+  "constructs": [
+    "ideação suicida",
+    "método de avaliação",
+    "prevalência"
+  ],
+  "why_it_matters": "O método de avaliação alterou as estimativas (questionários deram prevalências maiores que escalas). Sem padronização, é difícil comparar dados e planejar prevenção.",
+  "what_would_answer": "Estudos que apliquem diferentes instrumentos à mesma amostra e estudos de prevalência com método padronizado em populações diversas.",
+  "source": {
+    "doi": "10.1007/s00787-026-03265-3",
+    "title": "Prevalence of suicidal ideation among adolescents: a systematic review, and meta-analysis",
+    "authors": [
+      "Bárbara Letícia Barbosa do Nascimento",
+      "Maria José Quina Galdino",
+      "Oclaris Lopes Munhoz",
+      "Leonardo Bigolin Jantsch",
+      "Emiliana Cristina Melo",
+      "Maynara Fernanda Carvalho Barreto",
+      "Mariane Cândido da Silva",
+      "Gabriel Caruso Novaes Tudella",
+      "Alessandro Rolim Scholze"
+    ],
+    "year": 2026,
+    "venue": "European Child & Adolescent Psychiatry",
+    "publisher": "Springer Science+Business Media",
+    "url": "https://doi.org/10.1007/s00787-026-03265-3",
+    "type": "review",
+    "country": "BR",
+    "countries": [
+      "BR"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-16",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.55,
+    "extracted_at": "2026-12-16"
+  }
+}

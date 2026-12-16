@@ -1,0 +1,47 @@
+{
+  "id": "q-2026-0059",
+  "title": "Quantas pessoas trans e travestis ingressam no serviço público pelas cotas no Brasil?",
+  "quote": "Identifica-se, ainda, a insuficiência de dados específicos para avaliar o ingresso pelas reservas de vagas no serviço público.",
+  "quote_pt": null,
+  "language": "pt",
+  "kind": "lacuna_de_dados",
+  "topic": "psicologia-social",
+  "population": "Pessoas trans e travestis no Brasil",
+  "constructs": [
+    "ações afirmativas",
+    "inclusão laboral",
+    "reserva de vagas",
+    "acesso ao serviço público"
+  ],
+  "why_it_matters": "Sem dados específicos, não é possível saber se as cotas alcançam essa população nem corrigir a política. Isso enfraquece a avaliação da inclusão laboral.",
+  "what_would_answer": "Levantamento administrativo e censos de órgãos públicos com registro de identidade de gênero entre ingressantes por cota, permitindo análise de acesso e permanência.",
+  "source": {
+    "doi": "10.54901/rcj.v14n2-457",
+    "title": "NÃO RECOMENDADOS AO MERCADO DE TRABALHO: DISSIDÊNCIA, ESTIGMA, EDUCAÇÃO E COTAS TRANS E TRAVESTIS",
+    "authors": [
+      "Gabriella de Morais",
+      "Franklin Leonardo Ferreira Flauzino",
+      "Thays Ferreira Ventura"
+    ],
+    "year": 2026,
+    "venue": "Journal of Law and Sustainable Development",
+    "publisher": null,
+    "url": "https://doi.org/10.54901/rcj.v14n2-457",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR"
+    ],
+    "license": null,
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-16",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.7,
+    "extracted_at": "2026-12-16"
+  }
+}

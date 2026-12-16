@@ -1,0 +1,49 @@
+{
+  "id": "q-2026-0048",
+  "title": "Quais fatores se associam à reincidência por violência sexual em prisões colombianas?",
+  "quote": "Aunque en el país se han endurecido las penas, existe poca evidencia sobre las condiciones que influyen en que una persona vuelva a cometer estos delitos.",
+  "quote_pt": "Embora no país as penas tenham sido endurecidas, há pouca evidência sobre as condições que influenciam o fato de uma pessoa voltar a cometer esses delitos.",
+  "language": "es",
+  "kind": "lacuna_de_dados",
+  "topic": "psicologia-social",
+  "population": "Pessoas condenadas por delitos sexuais na Colômbia",
+  "constructs": [
+    "reincidência sexual",
+    "fatores penitenciários",
+    "fatores sociodemográficos",
+    "avaliação de risco"
+  ],
+  "why_it_matters": "Endurecer penas sem saber o que sustenta a reincidência pode não reduzi-la. Faltam bases para avaliação de risco e programas de ressocialização.",
+  "what_would_answer": "Estudos com amostras maiores e seguimento após a soltura, que identifiquem preditores de reincidência e testem instrumentos de avaliação de risco no contexto colombiano.",
+  "source": {
+    "doi": "10.25057/2500672x.2172",
+    "title": "Factores sociodemográficos, penitenciarios y delictivos asociados a la reincidencia por violencia sexual",
+    "authors": [
+      "Clara María Mira",
+      "Andrea Cartagena Preciado",
+      "Daniela Sánchez Acosta",
+      "Amalia García Herrán",
+      "María José Hernández Rojas"
+    ],
+    "year": 2026,
+    "venue": "Nuevo Derecho",
+    "publisher": "Institución Universitaria de Envigado",
+    "url": "https://doi.org/10.25057/2500672x.2172",
+    "type": "article",
+    "country": "CO",
+    "countries": [
+      "CO"
+    ],
+    "license": "cc-by-nc-sa",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-16",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.6,
+    "extracted_at": "2026-12-16"
+  }
+}

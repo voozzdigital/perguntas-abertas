@@ -1,0 +1,47 @@
+{
+  "id": "q-2026-0053",
+  "title": "Como o humor de políticos nas redes sociais se relaciona com as emoções expressas pelos cidadãos?",
+  "quote": "Emotions are central to political communication on social media, yet little is known about how the humor that politicians post relates to the emotions that citizens express in response.",
+  "quote_pt": "As emoções são centrais para a comunicação política nas redes sociais, mas pouco se sabe sobre como o humor publicado por políticos se relaciona com as emoções que os cidadãos expressam em resposta.",
+  "language": "en",
+  "kind": "fenomeno_pouco_estudado",
+  "topic": "psicologia-social",
+  "population": "Políticos chilenos e usuários que respondem a eles nas redes sociais",
+  "constructs": [
+    "humor político",
+    "emoções",
+    "afinidade partidária",
+    "comunicação política"
+  ],
+  "why_it_matters": "Entender como o humor de políticos molda emoções como raiva e alegria ajuda a explicar a polarização afetiva online. Isso informa o debate sobre comunicação política em redes sociais.",
+  "what_would_answer": "Análise em larga escala de publicações e respostas, distinguindo tipos de humor e afinidade política dos usuários, em diferentes países e plataformas.",
+  "source": {
+    "doi": "10.1515/humor-2026-0113",
+    "title": "Partisan punchlines: how politicians’ social media humor affects the emotions expressed by in-group and out-group users",
+    "authors": [
+      "Andrés Mendiburo‐Seguel",
+      "Patricio Daniel Navia"
+    ],
+    "year": 2026,
+    "venue": "Humor - International Journal of Humor Research",
+    "publisher": "De Gruyter Mouton",
+    "url": "https://doi.org/10.1515/humor-2026-0113",
+    "type": "article",
+    "country": "CL",
+    "countries": [
+      "CL",
+      "US"
+    ],
+    "license": null,
+    "open_access": false,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-16",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.85,
+    "extracted_at": "2026-12-16"
+  }
+}

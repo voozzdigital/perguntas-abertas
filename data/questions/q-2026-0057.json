@@ -1,0 +1,45 @@
+{
+  "id": "q-2026-0057",
+  "title": "Como é a ansiedade competitiva em jogadores de padel no Panamá?",
+  "quote": "Furthermore, this study provides empirical evidence on a growing and scarcely explored topic in the Republic of Panama.",
+  "quote_pt": "Além disso, este estudo fornece evidência empírica sobre um tema em crescimento e pouco explorado na República do Panamá.",
+  "language": "es",
+  "kind": "fenomeno_pouco_estudado",
+  "topic": "psicologia-clinica",
+  "population": "Jogadores de padel do Panamá, Colón e Chiriquí (Panamá)",
+  "constructs": [
+    "ansiedade competitiva",
+    "ansiedade cognitiva",
+    "ansiedade somática",
+    "autoconfiança"
+  ],
+  "why_it_matters": "Sem dados locais sobre um esporte em crescimento, a preparação psicológica dos atletas panamenhos segue sem base empírica. Isso limita o desenho de intervenções adequadas a esse contexto.",
+  "what_would_answer": "Estudos replicados, com amostras maiores e acompanhamento longitudinal em atletas de padel do Panamá e de outros países da região, usando instrumentos validados como o CSAI-2R.",
+  "source": {
+    "doi": null,
+    "title": "Inglés",
+    "authors": [
+      "Alexander Aguilar De Gracia"
+    ],
+    "year": 2026,
+    "venue": "Scientific Repository of Open Access of Portugal (RCAAP)",
+    "publisher": null,
+    "url": "https://revistas.rcaap.pt/motricidade/article/view/47065",
+    "type": "article",
+    "country": "PA",
+    "countries": [
+      "PA"
+    ],
+    "license": "cc-by-nc",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-16",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.6,
+    "extracted_at": "2026-12-16"
+  }
+}

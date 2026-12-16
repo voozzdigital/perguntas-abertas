@@ -1,0 +1,49 @@
+{
+  "id": "q-2026-0049",
+  "title": "Quais estratégias de enfrentamento se associam a estresse, depressão e resiliência na universidade?",
+  "quote": "Coping behaviours may be relevant, but their independent associations with stress, depressive symptoms and resilience within academic communities remain unclear.",
+  "quote_pt": "Os comportamentos de enfrentamento podem ser relevantes, mas suas associações independentes com estresse, sintomas depressivos e resiliência em comunidades acadêmicas continuam pouco claras.",
+  "language": "en",
+  "kind": "lacuna_de_dados",
+  "topic": "saude-mental",
+  "population": "Estudantes, pós-graduandos, técnicos e docentes universitários",
+  "constructs": [
+    "estratégias de coping",
+    "estresse percebido",
+    "sintomas depressivos",
+    "resiliência"
+  ],
+  "why_it_matters": "Sem saber quais estratégias têm associação independente com o bem-estar, programas de apoio psicológico na universidade ficam sem foco. Isso vale para os diferentes papéis acadêmicos.",
+  "what_would_answer": "Estudos com amostras maiores e delineamento longitudinal, que estimem a associação de cada domínio de coping com os desfechos, controlando papel acadêmico e variáveis demográficas.",
+  "source": {
+    "doi": "10.1177/00332941261516804",
+    "title": "Coping Strategies are Associated With Stress, Depressive Symptoms and Resilience in a University Community",
+    "authors": [
+      "Filipy Borghi",
+      "Evelyn Machado Cardoso",
+      "Priscila Cristina da Silva",
+      "Dora Maria Grassi"
+    ],
+    "year": 2026,
+    "venue": "Psychological Reports",
+    "publisher": "SAGE Publishing",
+    "url": "https://doi.org/10.1177/00332941261516804",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR",
+      "GB"
+    ],
+    "license": null,
+    "open_access": false,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-16",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.7,
+    "extracted_at": "2026-12-16"
+  }
+}

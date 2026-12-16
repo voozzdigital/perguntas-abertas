@@ -1,0 +1,47 @@
+{
+  "id": "q-2026-0041",
+  "title": "O \"luto de si\" pode ser definido e medido empiricamente em mulheres idosas brasileiras?",
+  "quote": "Quanto ao conceito de \"luto de si\", nenhum estudo o utiliza ou mede diretamente, de modo que sua interpretação é limitada e teórica, apoiada em Freud, Erikson, Mucida e Beauvoir.",
+  "quote_pt": null,
+  "language": "pt",
+  "kind": "fenomeno_pouco_estudado",
+  "topic": "saude-mental",
+  "population": "Mulheres idosas brasileiras",
+  "constructs": [
+    "luto de si",
+    "perdas simbólicas",
+    "identidade",
+    "invisibilidade social",
+    "ageísmo"
+  ],
+  "why_it_matters": "Sem estudos que o meçam, o \"luto de si\" segue como interpretação teórica e não orienta o cuidado psicológico. Fica difícil distinguir esse processo de sofrimento patológico.",
+  "what_would_answer": "Estudos empíricos que operacionalizem o \"luto de si\", com instrumento validado ou pesquisa qualitativa sistemática, e o relacionem a identidade, autoestima e sintomas em mulheres idosas.",
+  "source": {
+    "doi": "10.36557/2674-9432.2026v5n10p157-181",
+    "title": "O “LUTO DE SI” NO ENVELHECIMENTO: INVISIBILIDADE SOCIAL, PERDAS SIMBÓLICAS E IDENTIDADE DA MULHER IDOSA — UMA REVISÃO INTEGRATIVA DA LITERATURA",
+    "authors": [
+      "Gustavo Soares de Olviera",
+      "Brenda Katriny Sousa de Oliveira"
+    ],
+    "year": 2026,
+    "venue": "Periódicos Brasil Pesquisa Científica",
+    "publisher": null,
+    "url": "https://doi.org/10.36557/2674-9432.2026v5n10p157-181",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-16",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.7,
+    "extracted_at": "2026-12-16"
+  }
+}

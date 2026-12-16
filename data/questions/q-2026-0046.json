@@ -1,0 +1,46 @@
+{
+  "id": "q-2026-0046",
+  "title": "Como identificar altas habilidades/superdotação em estudantes da Educação do Campo?",
+  "quote": "A identificação de estudantes com AH/SD constitui uma problemática relevante no contexto educacional brasileiro, especialmente diante da escassez de estudos que considerem as especificidades dos estudantes da Educação do Campo.",
+  "quote_pt": null,
+  "language": "pt",
+  "kind": "populacao_nao_estudada",
+  "topic": "psicologia-educacional",
+  "population": "Crianças de escolas do campo no Brasil",
+  "constructs": [
+    "altas habilidades/superdotação",
+    "identificação",
+    "inteligência naturalista",
+    "enriquecimento educacional"
+  ],
+  "why_it_matters": "Sem estudos sobre o contexto rural, os critérios de identificação podem deixar passar estudantes com AH/SD. Eles ficam sem acesso ao atendimento educacional especializado.",
+  "what_would_answer": "Estudos de identificação e validação de instrumentos e procedimentos com amostras de escolas do campo, incluindo programas de enriquecimento avaliados em comparação com a avaliação tradicional.",
+  "source": {
+    "doi": "10.4025/notandum.vi64.86767",
+    "title": "INTELIGÊNCIA NATURALISTA E ALTAS HABILIDADES/SUPERDOTAÇÃO: ENRIQUECIMENTO EDUCACIONAL EM UMA ESCOLA DO CAMPO",
+    "authors": [
+      "Bárbara Amaral Martins",
+      "Francisca Dias Duarte Sabljak"
+    ],
+    "year": 2026,
+    "venue": "Notandum",
+    "publisher": "Universidade Estadual de Maringá",
+    "url": "https://doi.org/10.4025/notandum.vi64.86767",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR"
+    ],
+    "license": "cc-by-nc-nd",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-16",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.8,
+    "extracted_at": "2026-12-16"
+  }
+}
