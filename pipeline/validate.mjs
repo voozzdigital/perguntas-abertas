@@ -248,7 +248,9 @@ async function main() {
   for (const item of rejected) {
     console.error(`  #${item.index} ${item.title ?? ''} — ${item.reason}`);
   }
-  if (rejected.length > 0) process.exitCode = 1;
+  // Com --allow-rejections (usado pelo ciclo automático), as perguntas rejeitadas
+  // ficam de fora e aparecem no resumo do PR; o lote segue para revisão humana.
+  if (rejected.length > 0 && !process.argv.includes('--allow-rejections')) process.exitCode = 1;
 }
 
 const isDirectRun = process.argv[1] && pathToFileURL(process.argv[1]).href === import.meta.url;

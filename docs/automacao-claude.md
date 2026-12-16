@@ -102,7 +102,10 @@ pergunta cujo abstract você não leu.
   reexamina o período (a deduplicação por DOI + frase evita repetição).
 - **Falha na API do OpenAlex**: rode `node pipeline/fetch.mjs --run <data>` de
   novo. A paginação usa `--from/--to`.
-- **Falha na extração**: o validador rejeita o lote inteiro sem publicar nada. A
-  correção é sempre no arquivo de respostas, nunca no validador.
+- **Perguntas rejeitadas pelo validador**: no ciclo automático, elas ficam de
+  fora e aparecem no resumo do PR (seção de rejeitadas); o lote segue para
+  revisão. Se valer a pena recuperar uma, a correção é no arquivo de respostas,
+  nunca no validador. Rodando `validate.mjs` à mão, sem `--allow-rejections`,
+  qualquer rejeição continua encerrando com erro.
 - **`max_tokens` na extração**: reduza `EXTRACT_BATCH` (artigos por chamada) ou
   aumente `EXTRACT_MAX_TOKENS`.
