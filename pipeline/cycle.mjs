@@ -68,7 +68,8 @@ if (found.length === 0) {
 
 if (process.env.ANTHROPIC_API_KEY || process.env.DEEPSEEK_API_KEY) {
   run('pipeline/extract.mjs', ['--input', shortlist, '--api', '--out', answers]);
-  run('pipeline/validate.mjs', ['--answers', answers]);
+  // Rejeições não derrubam o lote: ficam listadas no resumo do pull request.
+  run('pipeline/validate.mjs', ['--answers', answers, '--allow-rejections']);
   run('pipeline/commit.mjs', ['--run', runDate]);
   console.log('\nLote pronto. Revise o diff antes de abrir o pull request.');
 } else {
