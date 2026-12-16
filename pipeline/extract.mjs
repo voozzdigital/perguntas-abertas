@@ -21,7 +21,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const PAPERS_PER_REQUEST = Number(process.env.EXTRACT_BATCH ?? 8);
+const PAPERS_PER_REQUEST = Number(process.env.EXTRACT_BATCH || 8);
 
 /**
  * Provedor da extração. Sem `EXTRACT_PROVIDER`, usa o Claude se houver
@@ -39,12 +39,12 @@ export function resolveProvider(env = process.env) {
 const PROVIDERS = {
   anthropic: {
     keyName: 'ANTHROPIC_API_KEY',
-    url: process.env.ANTHROPIC_BASE_URL ?? 'https://api.anthropic.com',
+    url: process.env.ANTHROPIC_BASE_URL || 'https://api.anthropic.com',
     model: 'claude-sonnet-5-5',
   },
   deepseek: {
     keyName: 'DEEPSEEK_API_KEY',
-    url: process.env.DEEPSEEK_BASE_URL ?? 'https://api.deepseek.com',
+    url: process.env.DEEPSEEK_BASE_URL || 'https://api.deepseek.com',
     model: 'deepseek-chat',
   },
 };
@@ -193,12 +193,12 @@ async function callClaude(messages, apiKey) {
     method: 'POST',
     headers: {
       'x-api-key': apiKey,
-      'anthropic-version': process.env.ANTHROPIC_VERSION ?? '2026-10-21',
+      'anthropic-version': process.env.ANTHROPIC_VERSION || '2026-10-21',
       'content-type': 'application/json',
     },
     body: JSON.stringify({
       model: MODEL,
-      max_tokens: Number(process.env.EXTRACT_MAX_TOKENS ?? 8000),
+      max_tokens: Number(process.env.EXTRACT_MAX_TOKENS || 8000),
       system: system.content,
       messages: rest,
       output_config: { format: { type: 'json_schema', schema: RESPONSE_SCHEMA } },
