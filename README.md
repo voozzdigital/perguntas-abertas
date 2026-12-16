@@ -142,12 +142,6 @@ O domínio já está configurado nos quatro lugares que precisam dele: `site` em
 `contato@perguntasabertas.com.br` ([`src/pages/sobre.astro`](src/pages/sobre.astro)).
 Ao trocar o domínio, mude os quatro de uma vez.
 
-No Vercel, adicione `perguntasabertas.com.br` como domínio do projeto e crie os
-registros DNS que ele indicar (normalmente `A` no apex e `CNAME` em `www`).
-
-O plano Hobby do Vercel é gratuito para uso pessoal e não comercial. Se o
-projeto passar a ter financiamento ou cobrança, use Cloudflare Pages ou GitHub
-Pages — ambos servem o mesmo `dist/` sem essa restrição.
 
 ## Custo
 
