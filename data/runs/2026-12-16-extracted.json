@@ -43,23 +43,6 @@
       "confidence": 0.8
     },
     {
-      "index": 44,
-      "quote": "Individual-level factors predominated, whereas school-related processes remained comparatively understudied.",
-      "title": "Que processos escolares influenciam o crescimento pós-traumático de jovens?",
-      "kind": "fenomeno_pouco_estudado",
-      "topic": "saude-mental",
-      "population": "Crianças e adolescentes expostos a desastres, pandemias e conflitos armados",
-      "constructs": [
-        "crescimento pós-traumático",
-        "estresse pós-traumático",
-        "processos escolares"
-      ],
-      "why_it_matters": "Sem saber como a escola influencia a recuperação, intervenções pós-desastre se concentram em fatores individuais. Isso deixa de lado um contexto de grande alcance.",
-      "what_would_answer": "Estudos longitudinais que meçam clima escolar, apoio de professores e pares, e sua relação com crescimento pós-traumático e sintomas de estresse.",
-      "translation": "Os fatores de nível individual predominaram, enquanto os processos relacionados à escola permaneceram comparativamente pouco estudados.",
-      "confidence": 0.75
-    },
-    {
       "index": 6,
       "quote": "Standardized assessment methods and further research across diverse populations are needed to improve the comparability of prevalence estimates.",
       "title": "Como padronizar a medida da ideação suicida para comparar a prevalência entre adolescentes?",
@@ -92,6 +75,59 @@
       "what_would_answer": "Estudos longitudinais com medidas objetivas de sono, como actigrafia, relacionadas a diferentes tipos de avaliação e às médias gerais.",
       "translation": null,
       "confidence": 0.75
+    },
+    {
+      "index": 11,
+      "quote": "Further research is therefore needed to assess this outcome using objective measures of academic achievement.",
+      "title": "A gamificação melhora o desempenho acadêmico medido objetivamente no ensino superior?",
+      "kind": "lacuna_metodologica",
+      "topic": "psicologia-educacional",
+      "population": "Estudantes de ensino superior em San Ignacio, Paraguai",
+      "constructs": [
+        "gamificação",
+        "desempenho acadêmico",
+        "engajamento",
+        "motivação"
+      ],
+      "why_it_matters": "O efeito da gamificação sobre o desempenho hoje se apoia apenas em percepções autorrelatadas. Sem medidas objetivas, instituições não sabem se vale investir nela para melhorar a aprendizagem.",
+      "what_would_answer": "Estudo quase-experimental ou longitudinal que compare notas ou provas padronizadas entre turmas com e sem gamificação, em contextos reais de sala de aula.",
+      "translation": "Portanto, são necessárias mais pesquisas para avaliar esse resultado usando medidas objetivas de desempenho acadêmico.",
+      "confidence": 0.8
+    },
+    {
+      "index": 15,
+      "quote": "Como limitações, o estudo aponta sua natureza estritamente documental e teórica, evidenciando a escassez de pesquisas empíricas longitudinais que cruzem a DD com o ensino de inteiros no ambiente das salas de aula regulares.",
+      "title": "Materiais manipuláveis ajudam alunos com discalculia a aprender números inteiros ao longo do tempo?",
+      "kind": "lacuna_de_dados",
+      "topic": "psicologia-educacional",
+      "population": "Estudantes com discalculia do desenvolvimento em salas de aula regulares",
+      "constructs": [
+        "discalculia do desenvolvimento",
+        "números inteiros",
+        "materiais manipuláveis",
+        "memória de trabalho"
+      ],
+      "why_it_matters": "As contribuições dos materiais concretos vêm só de revisão teórica, sem evidência empírica em sala regular. Professores carecem de base para decidir como apoiar esses alunos.",
+      "what_would_answer": "Estudos empíricos longitudinais em turmas regulares que acompanhem a aprendizagem de números inteiros de alunos com discalculia com e sem materiais manipuláveis.",
+      "translation": null,
+      "confidence": 0.8
+    },
+    {
+      "index": 17,
+      "quote": "o componente curricular Projeto de Vida foi implantado sem consenso conceitual",
+      "title": "Qual conceito de projeto de vida sustenta o componente curricular no ensino médio brasileiro?",
+      "kind": "falta_de_consenso",
+      "topic": "psicologia-educacional",
+      "population": "Estudantes do ensino médio de escolas públicas e privadas no Brasil",
+      "constructs": [
+        "projeto de vida",
+        "perspectivas de futuro",
+        "atuação da psicologia escolar"
+      ],
+      "why_it_matters": "Sem definição conceitual compartilhada, escolas e psicólogos escolares trabalham o projeto de vida de modos muito diferentes. Isso dificulta comparar práticas e avaliar seus efeitos.",
+      "what_would_answer": "Estudo de consenso (como Delphi) ou análise comparativa de currículos e práticas que proponha uma definição operacional de projeto de vida para o ensino médio.",
+      "translation": null,
+      "confidence": 0.5
     },
     {
       "index": 18,
@@ -276,6 +312,24 @@
       "confidence": 0.7
     },
     {
+      "index": 37,
+      "quote": "bem como à ausência de consenso sobre quais elementos dos jogos são mais adequados e efetivos para cada contexto educacional.",
+      "title": "Quais elementos de gamificação são mais efetivos em cada contexto do ensino superior?",
+      "kind": "falta_de_consenso",
+      "topic": "psicologia-educacional",
+      "population": "Estudantes e docentes do ensino superior",
+      "constructs": [
+        "gamificação",
+        "elementos de jogos",
+        "engajamento",
+        "aprendizagem"
+      ],
+      "why_it_matters": "Sem consenso sobre quais elementos de jogos funcionam em cada contexto, docentes planejam atividades sem orientação baseada em evidências. Isso gera gasto de tempo e recursos em intervenções de efeito incerto.",
+      "what_would_answer": "Estudos comparativos ou ensaios controlados que testem elementos de jogos específicos em diferentes cursos e contextos, com desfechos padronizados, e revisões sistemáticas que permitam comparação.",
+      "translation": null,
+      "confidence": 0.8
+    },
+    {
       "index": 39,
       "quote": "The K-SF-42 is a multidimensional measure of this construct, but no validated Spanish version exists.",
       "title": "A K-SF-42 de estratégias de história de vida é válida em espanhol?",
@@ -345,6 +399,23 @@
       "what_would_answer": "Desenvolvimento e validação de instrumentos curtos, com calibração psicométrica, validade de critério e testagem em diferentes contextos e populações.",
       "translation": "Poucas medidas avaliam os indicadores específicos do transtorno disruptivo da desregulação do humor (DMDD).",
       "confidence": 0.6
+    },
+    {
+      "index": 44,
+      "quote": "Individual-level factors predominated, whereas school-related processes remained comparatively understudied.",
+      "title": "Que processos escolares influenciam o crescimento pós-traumático de jovens?",
+      "kind": "fenomeno_pouco_estudado",
+      "topic": "saude-mental",
+      "population": "Crianças e adolescentes expostos a desastres, pandemias e conflitos armados",
+      "constructs": [
+        "crescimento pós-traumático",
+        "estresse pós-traumático",
+        "processos escolares"
+      ],
+      "why_it_matters": "Sem saber como a escola influencia a recuperação, intervenções pós-desastre se concentram em fatores individuais. Isso deixa de lado um contexto de grande alcance.",
+      "what_would_answer": "Estudos longitudinais que meçam clima escolar, apoio de professores e pares, e sua relação com crescimento pós-traumático e sintomas de estresse.",
+      "translation": "Os fatores de nível individual predominaram, enquanto os processos relacionados à escola permaneceram comparativamente pouco estudados.",
+      "confidence": 0.75
     },
     {
       "index": 45,

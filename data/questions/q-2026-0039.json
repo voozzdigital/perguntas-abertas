@@ -1,0 +1,46 @@
+{
+  "id": "q-2026-0039",
+  "title": "Materiais manipuláveis ajudam alunos com discalculia a aprender números inteiros ao longo do tempo?",
+  "quote": "Como limitações, o estudo aponta sua natureza estritamente documental e teórica, evidenciando a escassez de pesquisas empíricas longitudinais que cruzem a DD com o ensino de inteiros no ambiente das salas de aula regulares.",
+  "quote_pt": null,
+  "language": "pt",
+  "kind": "lacuna_de_dados",
+  "topic": "psicologia-educacional",
+  "population": "Estudantes com discalculia do desenvolvimento em salas de aula regulares",
+  "constructs": [
+    "discalculia do desenvolvimento",
+    "números inteiros",
+    "materiais manipuláveis",
+    "memória de trabalho"
+  ],
+  "why_it_matters": "As contribuições dos materiais concretos vêm só de revisão teórica, sem evidência empírica em sala regular. Professores carecem de base para decidir como apoiar esses alunos.",
+  "what_would_answer": "Estudos empíricos longitudinais em turmas regulares que acompanhem a aprendizagem de números inteiros de alunos com discalculia com e sem materiais manipuláveis.",
+  "source": {
+    "doi": "10.70773/revistatopicos/796108522",
+    "title": "O ENSINO DE NÚMEROS INTEIROS PARA ALUNOS COM DISCALCULIA DO DESENVOLVIMENTO: POSSÍVEIS CONTRIBUIÇÕES DO USO DE MATERIAIS MANIPULÁVEIS",
+    "authors": [
+      "Rosângela Bernardo Lima e Silva",
+      "Paulo Henrique Lopes Pessoa"
+    ],
+    "year": 2026,
+    "venue": "Revista Tópicos",
+    "publisher": null,
+    "url": "https://doi.org/10.70773/revistatopicos/796108522",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-16",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.8,
+    "extracted_at": "2026-12-16"
+  }
+}
