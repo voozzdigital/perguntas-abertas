@@ -1,0 +1,46 @@
+{
+  "id": "q-2026-0040",
+  "title": "Qual conceito de projeto de vida sustenta o componente curricular no ensino médio brasileiro?",
+  "quote": "o componente curricular Projeto de Vida foi implantado sem consenso conceitual",
+  "quote_pt": null,
+  "language": "pt",
+  "kind": "falta_de_consenso",
+  "topic": "psicologia-educacional",
+  "population": "Estudantes do ensino médio de escolas públicas e privadas no Brasil",
+  "constructs": [
+    "projeto de vida",
+    "perspectivas de futuro",
+    "atuação da psicologia escolar"
+  ],
+  "why_it_matters": "Sem definição conceitual compartilhada, escolas e psicólogos escolares trabalham o projeto de vida de modos muito diferentes. Isso dificulta comparar práticas e avaliar seus efeitos.",
+  "what_would_answer": "Estudo de consenso (como Delphi) ou análise comparativa de currículos e práticas que proponha uma definição operacional de projeto de vida para o ensino médio.",
+  "source": {
+    "doi": "10.61164/dw11n943",
+    "title": "Desigualdade e perspectivas de futuro: contribuições da psicologia escolar na construção do projeto de vida dos estudantes do ensino médio",
+    "authors": [
+      "Samara Amaral Santos",
+      "Ednardo de Souza Nascimento",
+      "Ana Carolina Santos Miranda"
+    ],
+    "year": 2026,
+    "venue": "REVISTA MULTIDISCIPLINAR INTEGRADA - REMI",
+    "publisher": null,
+    "url": "https://doi.org/10.61164/dw11n943",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-16",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.5,
+    "extracted_at": "2026-12-16"
+  }
+}

@@ -52,7 +52,7 @@ lines.push(
   '### Revisão antes do merge',
   '',
   '- [ ] Os títulos são perguntas específicas, não fórmulas genéricas',
-  '- [ ] Nada de educação, enfermagem ou saúde pública fora do escopo de psicologia',
+  '- [ ] Nada que deixe de envolver a psicologia (educação e saúde entram quando tocam um processo ou construto psicológico)',
   '- [ ] As citações foram conferidas contra o abstract',
   '- [ ] As traduções estão corretas e não inventam conteúdo',
   '- [ ] `npm run check` e `npm run build` passam',

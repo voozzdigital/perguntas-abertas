@@ -1,0 +1,45 @@
+{
+  "id": "q-2026-0037",
+  "title": "A gamificação melhora o desempenho acadêmico medido objetivamente no ensino superior?",
+  "quote": "Further research is therefore needed to assess this outcome using objective measures of academic achievement.",
+  "quote_pt": "Portanto, são necessárias mais pesquisas para avaliar esse resultado usando medidas objetivas de desempenho acadêmico.",
+  "language": "en",
+  "kind": "lacuna_metodologica",
+  "topic": "psicologia-educacional",
+  "population": "Estudantes de ensino superior em San Ignacio, Paraguai",
+  "constructs": [
+    "gamificação",
+    "desempenho acadêmico",
+    "engajamento",
+    "motivação"
+  ],
+  "why_it_matters": "O efeito da gamificação sobre o desempenho hoje se apoia apenas em percepções autorrelatadas. Sem medidas objetivas, instituições não sabem se vale investir nela para melhorar a aprendizagem.",
+  "what_would_answer": "Estudo quase-experimental ou longitudinal que compare notas ou provas padronizadas entre turmas com e sem gamificação, em contextos reais de sala de aula.",
+  "source": {
+    "doi": "10.62319/simonrodriguez.v.6i13.277",
+    "title": "Implementación de gamificación en aulas de educación superior: participación y motivación en San Ignacio, Paraguay",
+    "authors": [
+      "Fátima María Soledad Arrúa Meza"
+    ],
+    "year": 2026,
+    "venue": "Revista Simón Rodríguez",
+    "publisher": "Universidad Latinoamericana",
+    "url": "https://doi.org/10.62319/simonrodriguez.v.6i13.277",
+    "type": "article",
+    "country": "PY",
+    "countries": [
+      "PY"
+    ],
+    "license": "cc-by-nc-sa",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2026-12-16",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.8,
+    "extracted_at": "2026-12-16"
+  }
+}

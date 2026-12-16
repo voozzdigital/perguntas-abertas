@@ -74,9 +74,10 @@ Regras:
 3. O título deve ser uma pergunta curta em português (até 90 caracteres), específica: diga o construto e a população ou o contexto.
 4. "por_que_importa" deve ter no máximo duas frases e explicar a consequência prática da lacuna.
 5. "o_que_responderia" deve dizer que tipo de estudo ou resultado fecharia a lacuna.
-6. Se a citação não estiver em português, escreva "traducao" em português. Se estiver, use null.
-7. Se a frase for genérica, vaga, fora da psicologia ou não declarar lacuna, não a inclua.
-8. No máximo duas perguntas por artigo.
+6. Se a citação não estiver em português, escreva "translation" em português, fiel à frase. Se estiver, use null.
+7. Se a frase for genérica, vaga ou não declarar lacuna, não a inclua.
+8. Escopo: a lacuna precisa envolver, de alguma forma, a psicologia. Artigos de educação, saúde, direito ou tecnologia entram quando a lacuna toca um processo ou construto psicológico (aprendizagem, cognição, motivação, engajamento, desenvolvimento, emoções, comportamento, saúde mental, transtornos do neurodesenvolvimento, avaliação psicológica, atuação do psicólogo). Descarte só o que não envolve psicologia de nenhuma forma: pedagogia ou didática sem dimensão psicológica, currículo, gestão escolar, técnica de ensino de enfermagem ou de outra profissão, engenharia, dados jurídico-administrativos.
+9. No máximo duas perguntas por artigo.
 
 Responda apenas com JSON, no formato:
 {"questions":[{"index":12,"quote":"...","title":"...","kind":"...","topic":"...","population":"...","constructs":["..."],"why_it_matters":"...","what_would_answer":"...","translation":null,"confidence":0.8}]}

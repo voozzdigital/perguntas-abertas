@@ -56,8 +56,12 @@ Repositório: https://github.com/voozzdigital/perguntas-abertas
      rode validate.mjs e commit.mjs. Revise o resultado e crie o PR (passo 5).
 
 3. Revise como editor, não como revisor de código:
-   - descarte perguntas de educação, enfermagem ou saúde pública que não sejam
-     psicologia;
+   - descarte só perguntas que não envolvem psicologia de nenhuma forma
+     (pedagogia ou didática sem dimensão psicológica, currículo, ensino de
+     enfermagem, engenharia, dados jurídico-administrativos). Educação, saúde
+     e outras áreas ficam quando a lacuna toca um processo ou construto
+     psicológico (aprendizagem, motivação, desenvolvimento, saúde mental,
+     transtornos do neurodesenvolvimento, atuação do psicólogo);
    - reescreva títulos vagos ("mais estudos são necessários") ou longos;
    - confirme que a citação declara uma lacuna, e não um resultado;
    - confira as traduções: elas não podem acrescentar conteúdo;
