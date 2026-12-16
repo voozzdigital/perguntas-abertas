@@ -57,7 +57,7 @@ O teste usa o Chrome do sistema (ajuste `CHROME_PATH` se necessário).
 Um lote novo é publicado a cada quinze dias.
 
 ```sh
-# ciclo completo; com DEEPSEEK_API_KEY a extração é automática
+# ciclo completo; com ANTHROPIC_API_KEY a extração é automática (Claude)
 npm run cycle -- --run 2026-12-15
 
 # ou passo a passo
@@ -74,11 +74,22 @@ O cursor de coleta (`data/state.json`) só avança no `commit.mjs`, depois que o
 lote foi validado. Se a extração falhar, o período é relido no ciclo seguinte em
 vez de ser perdido.
 
-Sem `DEEPSEEK_API_KEY`, o passo de extração gera um **pacote de leitura** em
+A extração usa o Claude (`claude-sonnet-5-5` por padrão) com saída
+estruturada: a API devolve sempre JSON no esquema esperado, com tipo e tema
+dentro da taxonomia. Variáveis:
+
+| Variável | Para quê |
+|---|---|
+| `ANTHROPIC_API_KEY` | chave da API do Claude (secret) |
+| `EXTRACT_MODEL` | outro modelo, ex.: `claude-haiku-5-5` (mais barato) ou `claude-opus-5-5` |
+| `EXTRACT_PROVIDER` | `deepseek` para voltar ao DeepSeek (`DEEPSEEK_API_KEY`) |
+| `EXTRACT_BATCH`, `EXTRACT_MAX_TOKENS` | artigos por chamada e teto de saída |
+
+Sem chave de API, o passo de extração gera um **pacote de leitura** em
 Markdown (`data/runs/<data>-pack.md`). Um agente ou uma pessoa lê o pacote,
 escreve `data/runs/<data>-extracted.json` e o mesmo validador confere o
-resultado. É esse caminho que a automação do DSH usa — veja
-[`docs/automacao-dsh.md`](docs/automacao-dsh.md).
+resultado. É esse caminho que a tarefa agendada de revisão usa — veja
+[`docs/automacao-claude.md`](docs/automacao-claude.md).
 
 ### O que o validador garante
 
@@ -145,8 +156,8 @@ Pages — ambos servem o mesmo `dist/` sem essa restrição.
 | GitHub (repositório público) | US$ 0 |
 | GitHub Actions | US$ 0 (minutos ilimitados em repositório público) |
 | Vercel Hobby | US$ 0 |
-| Extração por lote | ~US$ 0,05–0,15 |
-| 26 lotes por ano | ~US$ 2–4 |
+| Extração por lote (Claude Sonnet 5.5) | ~US$ 0,30–1,00 |
+| 26 lotes por ano | ~US$ 8–26 |
 | Domínio (opcional) | ~US$ 10–15/ano |
 
 ## Automação
@@ -154,13 +165,13 @@ Pages — ambos servem o mesmo `dist/` sem essa restrição.
 - **Relógio:** [`.github/workflows/quinzenal.yml`](.github/workflows/quinzenal.yml)
   roda nos dias 1 e 15, executa o ciclo e abre um pull request. Nada é publicado
   sem revisão e merge.
-- **Operador:** uma tarefa agendada no DSH roda nos dias 2 e 16, revisa o PR do
-  dia anterior, corrige títulos e traduções, roda as verificações e faz o merge.
-  Se não houver PR, ela executa o ciclo e abre um. O roteiro está em
-  [`docs/automacao-dsh.md`](docs/automacao-dsh.md).
+- **Operador:** uma tarefa agendada do Claude roda nos dias 2 e 16, revisa o PR
+  do dia anterior, corrige títulos e traduções, roda as verificações e faz o
+  merge. Se não houver PR, ela executa o ciclo e abre um. O roteiro está em
+  [`docs/automacao-claude.md`](docs/automacao-claude.md).
 
-O job do GitHub roda mesmo com o computador desligado; o DSH entra no dia
-seguinte, onde a decisão editorial acontece.
+O job do GitHub roda mesmo com o computador desligado; a tarefa do Claude entra
+no dia seguinte, onde a decisão editorial acontece.
 
 ## Limites
 

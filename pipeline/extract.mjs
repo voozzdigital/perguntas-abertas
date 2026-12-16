@@ -6,8 +6,10 @@
  *   --pack  grava um pacote de leitura (Markdown) para um agente ou uma pessoa
  *           preencher. É o modo usado quando a extração roda dentro de um agente
  *           já existente, sem chamar uma API à parte.
- *   --api   chama a API do DeepSeek com `DEEPSEEK_API_KEY` e grava o JSON no
- *           mesmo formato que o modo --pack espera.
+ *   --api   chama a API de um modelo e grava o JSON no mesmo formato que o
+ *           modo --pack espera. O provedor padrão é o Claude (Anthropic), com
+ *           `ANTHROPIC_API_KEY`; o DeepSeek continua disponível com
+ *           `EXTRACT_PROVIDER=deepseek` e `DEEPSEEK_API_KEY`.
  *
  * Uso:
  *   node pipeline/extract.mjs --pack data/runs/2026-12-01-pack.md
@@ -19,9 +21,36 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const API_URL = process.env.DEEPSEEK_BASE_URL ?? 'https://api.deepseek.com';
-const MODEL = process.env.EXTRACT_MODEL ?? 'deepseek-chat';
 const PAPERS_PER_REQUEST = Number(process.env.EXTRACT_BATCH ?? 8);
+
+/**
+ * Provedor da extração. Sem `EXTRACT_PROVIDER`, usa o Claude se houver
+ * `ANTHROPIC_API_KEY` e cai para o DeepSeek se só houver `DEEPSEEK_API_KEY`.
+ */
+export function resolveProvider(env = process.env) {
+  const explicit = env.EXTRACT_PROVIDER?.trim().toLowerCase();
+  if (explicit === 'anthropic' || explicit === 'claude') return 'anthropic';
+  if (explicit === 'deepseek') return 'deepseek';
+  if (env.ANTHROPIC_API_KEY) return 'anthropic';
+  if (env.DEEPSEEK_API_KEY) return 'deepseek';
+  return null;
+}
+
+const PROVIDERS = {
+  anthropic: {
+    keyName: 'ANTHROPIC_API_KEY',
+    url: process.env.ANTHROPIC_BASE_URL ?? 'https://api.anthropic.com',
+    model: 'claude-sonnet-5-5',
+  },
+  deepseek: {
+    keyName: 'DEEPSEEK_API_KEY',
+    url: process.env.DEEPSEEK_BASE_URL ?? 'https://api.deepseek.com',
+    model: 'deepseek-chat',
+  },
+};
+
+const PROVIDER = resolveProvider() ?? 'anthropic';
+const MODEL = process.env.EXTRACT_MODEL || PROVIDERS[PROVIDER].model;
 
 const KINDS = [
   'evidencia_conflitante', 'populacao_nao_estudada', 'fenomeno_pouco_estudado',
@@ -115,14 +144,104 @@ function buildMessages(groups, shortlist) {
 }
 
 /**
- * Chama a API de chat e devolve o JSON analisado.
+ * Esquema da resposta. No Claude ele é imposto pela própria API (saída
+ * estruturada), então o JSON sempre chega bem formado e com tipos e temas da
+ * taxonomia. A conferência da citação continua no validador.
+ */
+const RESPONSE_SCHEMA = {
+  type: 'object',
+  properties: {
+    questions: {
+      type: 'array',
+      items: {
+        type: 'object',
+        properties: {
+          index: { type: 'integer' },
+          quote: { type: 'string' },
+          title: { type: 'string' },
+          kind: { type: 'string', enum: KINDS },
+          topic: { type: 'string', enum: TOPICS },
+          population: { type: 'string' },
+          constructs: { type: 'array', items: { type: 'string' } },
+          why_it_matters: { type: 'string' },
+          what_would_answer: { type: 'string' },
+          translation: { type: ['string', 'null'] },
+          confidence: { type: 'number' },
+        },
+        required: [
+          'index', 'quote', 'title', 'kind', 'topic', 'population', 'constructs',
+          'why_it_matters', 'what_would_answer', 'translation', 'confidence',
+        ],
+        additionalProperties: false,
+      },
+    },
+  },
+  required: ['questions'],
+  additionalProperties: false,
+};
+
+/**
+ * Chama a Messages API do Claude com saída estruturada.
+ *
+ * @param {Array<{role: string, content: string}>} messages Mensagens (a primeira é o sistema).
+ * @param {string} apiKey Chave da API.
+ * @returns {Promise<{parsed: any, usage: {prompt_tokens: number, completion_tokens: number}}>}
+ */
+async function callClaude(messages, apiKey) {
+  const [system, ...rest] = messages;
+  const response = await fetch(`${PROVIDERS.anthropic.url}/v1/messages`, {
+    method: 'POST',
+    headers: {
+      'x-api-key': apiKey,
+      'anthropic-version': process.env.ANTHROPIC_VERSION ?? '2026-10-21',
+      'content-type': 'application/json',
+    },
+    body: JSON.stringify({
+      model: MODEL,
+      max_tokens: Number(process.env.EXTRACT_MAX_TOKENS ?? 8000),
+      system: system.content,
+      messages: rest,
+      output_config: { format: { type: 'json_schema', schema: RESPONSE_SCHEMA } },
+    }),
+    signal: AbortSignal.timeout(300_000),
+  });
+
+  if (!response.ok) {
+    throw new Error(`API do Claude respondeu ${response.status}: ${await response.text()}`);
+  }
+
+  const data = await response.json();
+  if (data.stop_reason === 'max_tokens') {
+    throw new Error('Resposta cortada por max_tokens: reduza EXTRACT_BATCH ou aumente EXTRACT_MAX_TOKENS.');
+  }
+  if (data.stop_reason === 'refusal') {
+    throw new Error('O modelo recusou o lote; nada foi gravado.');
+  }
+
+  const text = (data.content ?? []).find((block) => block.type === 'text')?.text ?? '{}';
+  return {
+    parsed: JSON.parse(text),
+    usage: {
+      prompt_tokens: data.usage?.input_tokens ?? 0,
+      completion_tokens: data.usage?.output_tokens ?? 0,
+    },
+  };
+}
+
+/** Chama a API do provedor escolhido e devolve o JSON analisado. */
+async function callModel(messages, apiKey) {
+  return PROVIDER === 'anthropic' ? callClaude(messages, apiKey) : callDeepSeek(messages, apiKey);
+}
+
+/**
+ * Chama a API de chat do DeepSeek (compatível com OpenAI) e devolve o JSON analisado.
  *
  * @param {Array<{role: string, content: string}>} messages Mensagens.
  * @param {string} apiKey Chave da API.
  * @returns {Promise<any>} Resposta analisada.
  */
-async function callModel(messages, apiKey) {
-  const response = await fetch(`${API_URL}/chat/completions`, {
+async function callDeepSeek(messages, apiKey) {
+  const response = await fetch(`${PROVIDERS.deepseek.url}/chat/completions`, {
     method: 'POST',
     headers: {
       Authorization: `Bearer ${apiKey}`,
@@ -182,12 +301,14 @@ async function main() {
   }
 
   if (has(process.argv, 'api')) {
-    const apiKey = process.env.DEEPSEEK_API_KEY;
+    const { keyName } = PROVIDERS[PROVIDER];
+    const apiKey = process.env[keyName];
     if (!apiKey) {
-      console.error('DEEPSEEK_API_KEY não configurada.');
+      console.error(`${keyName} não configurada.`);
       process.exitCode = 1;
       return;
     }
+    console.log(`  provedor: ${PROVIDER} · modelo: ${MODEL}`);
 
     const output = optionValue(process.argv, 'out') ?? join(ROOT, 'data', 'runs', `${shortlist.run}-extracted.json`);
     const questions = [];

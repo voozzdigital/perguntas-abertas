@@ -1,9 +1,10 @@
 /**
  * Ciclo completo de um lote: coletar, triar, extrair e validar.
  *
- * Com `DEEPSEEK_API_KEY` configurada, a extração é automática. Sem a chave, o
- * ciclo para depois de gerar o pacote de leitura e imprime o caminho — é o modo
- * usado quando um agente (por exemplo, uma tarefa agendada do DSH) faz a leitura.
+ * Com `ANTHROPIC_API_KEY` (Claude) ou `DEEPSEEK_API_KEY` configurada, a extração
+ * é automática. Sem chave, o ciclo para depois de gerar o pacote de leitura e
+ * imprime o caminho — é o modo usado quando um agente (por exemplo, uma tarefa
+ * agendada do Claude) faz a leitura.
  *
  * Uso:
  *   node pipeline/cycle.mjs --run 2026-12-01
@@ -65,7 +66,7 @@ if (found.length === 0) {
   process.exit(0);
 }
 
-if (process.env.DEEPSEEK_API_KEY) {
+if (process.env.ANTHROPIC_API_KEY || process.env.DEEPSEEK_API_KEY) {
   run('pipeline/extract.mjs', ['--input', shortlist, '--api', '--out', answers]);
   run('pipeline/validate.mjs', ['--answers', answers]);
   run('pipeline/commit.mjs', ['--run', runDate]);
@@ -79,7 +80,7 @@ if (process.env.DEEPSEEK_API_KEY) {
     run('pipeline/validate.mjs', ['--answers', answers]);
     run('pipeline/commit.mjs', ['--run', runDate]);
   } else {
-    console.log(`\nSem DEEPSEEK_API_KEY: leia ${pack}, escreva ${answers} e rode:`);
+    console.log(`\nSem chave de API: leia ${pack}, escreva ${answers} e rode:`);
     console.log(`  node pipeline/validate.mjs --answers ${answers}`);
   }
 }
