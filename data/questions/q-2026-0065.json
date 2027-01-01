@@ -1,0 +1,52 @@
+{
+  "id": "q-2026-0065",
+  "title": "Desesperança ou burnout acadêmico: qual se associa mais à ideação suicida em estudantes de medicina?",
+  "quote": "Suicidal ideation is common among medical students, but the relative contributions of hopelessness and academic burnout to understanding concurrent suicidal ideation remain unclear.",
+  "quote_pt": "A ideação suicida é comum entre estudantes de medicina, mas as contribuições relativas da desesperança e do burnout acadêmico para compreender a ideação suicida concomitante continuam pouco claras.",
+  "language": "en",
+  "kind": "mecanismo_desconhecido",
+  "topic": "saude-mental",
+  "population": "Estudantes de medicina",
+  "constructs": [
+    "desesperança",
+    "burnout acadêmico",
+    "ideação suicida"
+  ],
+  "why_it_matters": "Saber qual fator traz mais informação orienta a triagem e a prevenção do suicídio em cursos de medicina. Sem isso, programas podem mirar o alvo errado.",
+  "what_would_answer": "Estudos longitudinais e multicêntricos que comparem a contribuição incremental de desesperança e burnout sobre a ideação suicida, com medidas que não se sobreponham ao desfecho.",
+  "source": {
+    "doi": "10.3390/ejihpe16120192",
+    "title": "Identifying Concurrent Suicidal Ideation in Medical Students: The Relative Contributions of Hopelessness and Academic Burnout",
+    "authors": [
+      "Ethel Flores",
+      "Oneyda Zelaya",
+      "Juan Antonio Pavon",
+      "José Cueva",
+      "Lilian Sosa",
+      "Lupe Carolina Espinoza",
+      "Carlos Agudelo Santos",
+      "Isaac Zablah"
+    ],
+    "year": 2026,
+    "venue": "European Journal of Investigation in Health, Psychology and Education",
+    "publisher": "Multidisciplinary Digital Publishing Institute",
+    "url": "https://doi.org/10.3390/ejihpe16120192",
+    "type": "article",
+    "country": "HN",
+    "countries": [
+      "HN",
+      "EC"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.8,
+    "extracted_at": "2027-01-01"
+  }
+}

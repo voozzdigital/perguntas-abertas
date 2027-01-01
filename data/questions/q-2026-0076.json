@@ -1,0 +1,47 @@
+{
+  "id": "q-2026-0076",
+  "title": "Como variam entre países as dimensões internas do florescimento humano?",
+  "quote": "Cross-national research on well-being has relied heavily on global life evaluations, leaving the more internal dimensions of flourishing comparatively unexplored.",
+  "quote_pt": "A pesquisa transnacional sobre bem-estar tem dependido fortemente de avaliações globais de vida, deixando as dimensões mais internas do florescimento comparativamente inexploradas.",
+  "language": "en",
+  "kind": "fenomeno_pouco_estudado",
+  "topic": "psicologia-social",
+  "population": "Adultos de diferentes países",
+  "constructs": [
+    "florescimento",
+    "bem-estar eudaimônico",
+    "avaliação global de vida"
+  ],
+  "why_it_matters": "Se o bem-estar é medido só por avaliações globais de vida, comparações entre países podem deixar de captar sentido, propósito e virtude. Isso limita políticas que pretendem promover florescimento.",
+  "what_would_answer": "Estudos transnacionais multinível que meçam dimensões internas do florescimento e as relacionem a condições nacionais e individuais, como a análise da Global Flourishing Study.",
+  "source": {
+    "doi": "10.3390/socsci0004672313",
+    "title": "External Goods and Internal Flourishing: A Multilevel Analysis of the Development Paradox",
+    "authors": [
+      "Claudia E. Vanney",
+      "Mariano Nahuel Esmail",
+      "Andres Farall",
+      "Débora Chan"
+    ],
+    "year": 2026,
+    "venue": "Social Sciences",
+    "publisher": "Multidisciplinary Digital Publishing Institute",
+    "url": "https://doi.org/10.3390/socsci0004672313",
+    "type": "article",
+    "country": "AR",
+    "countries": [
+      "AR"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.75,
+    "extracted_at": "2027-01-01"
+  }
+}

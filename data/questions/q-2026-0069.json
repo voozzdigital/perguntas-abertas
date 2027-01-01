@@ -1,0 +1,49 @@
+{
+  "id": "q-2026-0069",
+  "title": "Quais são os correlatos eletrofisiológicos do TEPT complexo em mulheres de populações não-WEIRD?",
+  "quote": "Complex post-traumatic stress disorder (cPTSD) combines core PTSD symptoms with disturbances in self-organization (DSO), but its electrophysiological correlates remain understudied, especially in women from non-WEIRD populations.",
+  "quote_pt": "O transtorno de estresse pós-traumático complexo (TEPT-C) combina sintomas centrais do TEPT com perturbações da autorganização (DSO), mas seus correlatos eletrofisiológicos permanecem pouco estudados, especialmente em mulheres de populações não-WEIRD.",
+  "language": "en",
+  "kind": "fenomeno_pouco_estudado",
+  "topic": "neuropsicologia",
+  "population": "Mulheres adultas de populações não-WEIRD (Peru)",
+  "constructs": [
+    "TEPT complexo",
+    "perturbações da autorganização",
+    "potenciais relacionados a eventos (N100, P300)"
+  ],
+  "why_it_matters": "Sem marcadores eletrofisiológicos em mulheres fora de contextos WEIRD, o entendimento do TEPT complexo fica enviesado por amostras restritas. Isso afeta a avaliação e a generalização dos achados.",
+  "what_would_answer": "Estudos confirmatórios com amostras maiores, EEG de maior densidade e controles diagnósticos clínicos em mulheres de contextos não-WEIRD, relacionando sintomas de TEPT e de perturbação da autorganização aos potenciais evocados.",
+  "source": {
+    "doi": "10.64898/2026.12.30.26371761",
+    "title": "Auditory ERP components and symptoms of Complex PTSD in Peruvian women: An exploratory EEG study",
+    "authors": [
+      "Sareli Gibaja",
+      "Daniel Falcon",
+      "Emilia Gyr",
+      "Alanise Dolly",
+      "Francisco Morote",
+      "Renato Paredes"
+    ],
+    "year": 2026,
+    "venue": "medRxiv",
+    "publisher": "openRxiv",
+    "url": "https://doi.org/10.64898/2026.12.30.26371761",
+    "type": "preprint",
+    "country": "PE",
+    "countries": [
+      "PE"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "preprint"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.85,
+    "extracted_at": "2027-01-01"
+  }
+}

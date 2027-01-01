@@ -1,0 +1,48 @@
+{
+  "id": "q-2026-0082",
+  "title": "O CVAT de 90 s é confiável em crianças com TDAH ou outros diagnósticos clínicos?",
+  "quote": "Individual-level interpretation, especially of commission error-based indices, requires caution, and studies in clinical samples are needed.",
+  "quote_pt": "A interpretação em nível individual, especialmente dos índices baseados em erros de comissão, exige cautela, e são necessários estudos em amostras clínicas.",
+  "language": "en",
+  "kind": "populacao_nao_estudada",
+  "topic": "neuropsicologia",
+  "population": "Crianças e adolescentes de 5 a 17 anos com diagnósticos clínicos (por exemplo, TDAH)",
+  "constructs": [
+    "atenção sustentada",
+    "confiabilidade teste-reteste",
+    "erros de comissão",
+    "avaliação neuropsicológica"
+  ],
+  "why_it_matters": "Sem dados em amostras clínicas, o teste não pode ser usado com segurança para interpretar casos individuais, sobretudo com índices de erros de comissão. Isso limita seu uso em triagem e acompanhamento clínico.",
+  "what_would_answer": "Estudo teste-reteste com o CVAT em amostras clínicas pareadas por idade com controles, estimando CCIs por faixa etária e a estabilidade dos índices individuais.",
+  "source": {
+    "doi": "10.31234/3mdcf",
+    "title": "Test–Retest Reliability of an Ultra-Brief Continuous Visual Attention Test in Children and Adolescents",
+    "authors": [
+      "Andreza Maia",
+      "Ana Luíza Caldas Coutinho",
+      "Juliana Alves Garcia Roza",
+      "Sergio Luis Schmidt"
+    ],
+    "year": 2026,
+    "venue": null,
+    "publisher": null,
+    "url": "https://doi.org/10.31234/3mdcf",
+    "type": "preprint",
+    "country": "BR",
+    "countries": [
+      "BR"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "preprint"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.8,
+    "extracted_at": "2027-01-01"
+  }
+}

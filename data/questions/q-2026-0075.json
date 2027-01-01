@@ -1,0 +1,45 @@
+{
+  "id": "q-2026-0075",
+  "title": "Suporte docente e vitimização entre pares atuam juntos sobre o bem-estar de escolares?",
+  "quote": "Apesar disso, evidencia-se uma escassez de estudos que examinem o comportamento concomitante entre o suporte docente e a vitimização entre pares com foco no bem-estar estudantil.",
+  "quote_pt": null,
+  "language": "pt",
+  "kind": "fenomeno_pouco_estudado",
+  "topic": "psicologia-educacional",
+  "population": "Estudantes do ensino fundamental (4º e 5º ano)",
+  "constructs": [
+    "suporte docente",
+    "vitimização entre pares",
+    "bem-estar estudantil"
+  ],
+  "why_it_matters": "Escolas costumam tratar o suporte docente e o bullying em separado. Sem saber como os dois operam juntos, não se sabe se o suporte do professor protege quem sofre vitimização.",
+  "what_would_answer": "Estudos quantitativos, de preferência longitudinais e com amostras maiores e diversas, que testem a interação entre suporte docente e vitimização na predição do bem-estar.",
+  "source": {
+    "doi": "10.7213/1981-416x.26.091.ao05",
+    "title": "A associação do suporte docente e da vitimização entre pares com o bem-estar de estudantes da educação básica",
+    "authors": [
+      "Felipe Aurélio dos Reis",
+      "Josafá Moreira da Cunha"
+    ],
+    "year": 2026,
+    "venue": "Revista Diálogo Educacional",
+    "publisher": "Editora Universitária Champagnat - PUCPRESS",
+    "url": "https://doi.org/10.7213/1981-416x.26.091.ao05",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.8,
+    "extracted_at": "2027-01-01"
+  }
+}

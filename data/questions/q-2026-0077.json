@@ -1,0 +1,50 @@
+{
+  "id": "q-2026-0077",
+  "title": "Como o arranjo de sono mãe-filho muda em crianças maiores e fora de países ocidentais?",
+  "quote": "While most studies focus on infancy and Western countries, little is known about sleeping arrangements in older children and in other cultural regions.",
+  "quote_pt": "Embora a maioria dos estudos se concentre na primeira infância e em países ocidentais, pouco se sabe sobre os arranjos de sono em crianças mais velhas e em outras regiões culturais.",
+  "language": "en",
+  "kind": "populacao_nao_estudada",
+  "topic": "psicologia-do-desenvolvimento",
+  "population": "Crianças de 0 a 10 anos e suas mães, em contextos culturais não ocidentais, como a América Latina",
+  "constructs": [
+    "arranjos de sono mãe-filho",
+    "co-sleeping",
+    "desenvolvimento infantil",
+    "sono materno"
+  ],
+  "why_it_matters": "Orientações sobre sono infantil baseadas em estudos de bebês de países ocidentais podem não servir para crianças maiores ou para outras culturas. Isso atinge o aconselhamento a famílias latino-americanas.",
+  "what_would_answer": "Estudos descritivos e de associação sobre arranjos de sono ao longo da infância em populações latino-americanas e de outras regiões culturais.",
+  "source": {
+    "doi": "10.64898/2026.12.28.26371594",
+    "title": "From maternal proximity to independent sleep: how do mother-child sleeping arrangements and their determinants vary across the first decade of life?",
+    "authors": [
+      "Natalia Schwarzkopf",
+      "Florencia Peña",
+      "Mayda Rivas",
+      "Andrea Devera",
+      "Pablo Torterolo",
+      "Luciana Benedetto"
+    ],
+    "year": 2026,
+    "venue": "medRxiv",
+    "publisher": "openRxiv",
+    "url": "https://doi.org/10.64898/2026.12.28.26371594",
+    "type": "preprint",
+    "country": "UY",
+    "countries": [
+      "UY"
+    ],
+    "license": null,
+    "open_access": true,
+    "source_type": "preprint"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.85,
+    "extracted_at": "2027-01-01"
+  }
+}

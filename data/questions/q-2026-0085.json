@@ -1,0 +1,49 @@
+{
+  "id": "q-2026-0085",
+  "title": "Observadores externos percebem a união de um grupo pelos mesmos fatores de quem a vive?",
+  "quote": "However, it remains unclear how external observers perceive togetherness and whether the factors shaping its experience also influence its perception.",
+  "quote_pt": "No entanto, ainda não está claro como observadores externos percebem a união (togetherness) e se os fatores que moldam sua experiência também influenciam sua percepção.",
+  "language": "en",
+  "kind": "fenomeno_pouco_estudado",
+  "topic": "psicologia-social",
+  "population": "Adultos observadores avaliando interações de grupo (improvisação musical coletiva)",
+  "constructs": [
+    "togetherness percebida",
+    "coordenação temporal",
+    "entitatividade",
+    "ação conjunta"
+  ],
+  "why_it_matters": "Julgamentos rápidos sobre coesão de grupos orientam como as pessoas interpretam vínculos sociais. Sem saber se a percepção externa segue os mesmos fatores da experiência interna, os modelos de ação conjunta ficam incompletos.",
+  "what_would_answer": "Experimentos que comparem, para as mesmas interações, as avaliações de participantes e de observadores externos, manipulando sincronia, conteúdo da ação e responsividade.",
+  "source": {
+    "doi": "10.1016/j.actpsy.2026.108434",
+    "title": "Assessing the respective roles of temporal coordination, action content alignment, and mutual responsivity in perceived togetherness",
+    "authors": [
+      "Clément Canonne",
+      "Arthur Faraco",
+      "Thomas Wolf"
+    ],
+    "year": 2026,
+    "venue": "Acta Psychologica",
+    "publisher": "Elsevier BV",
+    "url": "https://doi.org/10.1016/j.actpsy.2026.108434",
+    "type": "article",
+    "country": "FR",
+    "countries": [
+      "FR",
+      "BR",
+      "AT"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.75,
+    "extracted_at": "2027-01-01"
+  }
+}

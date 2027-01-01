@@ -1,0 +1,49 @@
+{
+  "id": "q-2026-0090",
+  "title": "Como a cultura nacional influencia percepções de inovação em brasileiros e suíços?",
+  "quote": "Although innovation is substantially explored in the literature, it is not investigated with the same frequency from a cross-cultural perspective, an approach that considers the possible influence of national cultures on individual values, attitudes, and behaviors.",
+  "quote_pt": "Embora a inovação seja amplamente explorada na literatura, ela não é investigada com a mesma frequência de uma perspectiva transcultural, abordagem que considera a possível influência das culturas nacionais sobre valores, atitudes e comportamentos individuais.",
+  "language": "en",
+  "kind": "fenomeno_pouco_estudado",
+  "topic": "psicologia-social",
+  "population": "Adultos do Brasil e da Suíça (dados do World Values Survey)",
+  "constructs": [
+    "percepção de inovação",
+    "valores",
+    "atitudes",
+    "dimensões culturais de Hofstede",
+    "criatividade"
+  ],
+  "why_it_matters": "Sem comparações transculturais, não se sabe se as atitudes em relação à inovação variam conforme valores culturais nacionais. Isso limita políticas de criatividade, ciência e tecnologia sensíveis à cultura.",
+  "what_would_answer": "Estudos comparativos com amostras de vários países e medidas equivalentes de percepção de inovação e valores culturais, testando o papel das dimensões culturais como preditoras.",
+  "source": {
+    "doi": "10.23812/ssd8655",
+    "title": "National perceptions of innovation: A cross-cultural comparison between Brazil and Switzerland",
+    "authors": [
+      "Andre Athayde",
+      "Ketley Amaral",
+      "Fausto Makishi",
+      "Lívia Almada"
+    ],
+    "year": 2026,
+    "venue": "Sustainable Social Development",
+    "publisher": null,
+    "url": "https://doi.org/10.23812/ssd8655",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.6,
+    "extracted_at": "2027-01-01"
+  }
+}

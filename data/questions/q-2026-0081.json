@@ -1,0 +1,56 @@
+{
+  "id": "q-2026-0081",
+  "title": "Os perfis de sono de estudantes de odontologia mexicanos se replicam em outras amostras?",
+  "quote": "Further studies involving independent replication and external validation are needed before these profiles can be regarded as generalizable or clinically meaningful classifications.",
+  "quote_pt": "Estudos adicionais com replicação independente e validação externa são necessários antes que esses perfis possam ser considerados classificações generalizáveis ou clinicamente significativas.",
+  "language": "en",
+  "kind": "lacuna_metodologica",
+  "topic": "saude-publica",
+  "population": "Estudantes universitários de odontologia no México",
+  "constructs": [
+    "qualidade do sono",
+    "perfis de sono",
+    "Índice de Qualidade do Sono de Pittsburgh",
+    "análise de clusters"
+  ],
+  "why_it_matters": "Os perfis foram exploratórios e a separação entre os clusters foi limitada. Sem replicação, não se sabe se são classificações estáveis que sirvam para triagem ou intervenção sobre o sono.",
+  "what_would_answer": "Estudos de replicação independente e validação externa dos perfis em amostras novas de universitários, com avaliação de sua utilidade clínica.",
+  "source": {
+    "doi": "10.3390/youth6040177",
+    "title": "Exploratory Sleep Profiles Among Dental Students from Six Mexican Universities: A Multicenter Cluster Analysis of Pittsburgh Sleep Quality Index Components",
+    "authors": [
+      "Pedro Rosales García",
+      "Nuria Patiño Marín",
+      "Óscar Lozano González",
+      "Joshua Hernández Benavidez",
+      "José Gilberto Roque Roque Márquez",
+      "Patricia Torres Reyes",
+      "Carlo Eduardo Medina‐Solís",
+      "Víctor Jesús Delgado Pérez Delgado Pérez",
+      "Juan Alejandro Casanova-Sarmiento",
+      "Alejandro José Casanova Rosado",
+      "Norma Leticia Robles-Bermeo",
+      "Marco Felipe Salas Orozco"
+    ],
+    "year": 2026,
+    "venue": "Youth",
+    "publisher": "Multidisciplinary Digital Publishing Institute",
+    "url": "https://doi.org/10.3390/youth6040177",
+    "type": "article",
+    "country": "MX",
+    "countries": [
+      "MX"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.45,
+    "extracted_at": "2027-01-01"
+  }
+}

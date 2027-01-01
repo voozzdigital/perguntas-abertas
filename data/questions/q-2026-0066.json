@@ -1,0 +1,46 @@
+{
+  "id": "q-2026-0066",
+  "title": "A dramatização melhora a aprendizagem de residentes de MFC no cuidado à população trans?",
+  "quote": "Sua incorporação aos espaços formativos pode contribuir para o desenvolvimento de competências clínicas, comunicacionais e éticas, embora estudos futuros de implementação e avaliação sejam necessários para examinar sua aplicabilidade e seus efeitos sobre a aprendizagem.",
+  "quote_pt": null,
+  "language": "pt",
+  "kind": "lacuna_de_intervencao",
+  "topic": "psicologia-educacional",
+  "population": "Residentes em Medicina de Família e Comunidade",
+  "constructs": [
+    "aprendizagem",
+    "competências comunicacionais",
+    "preconceito implícito",
+    "empatia"
+  ],
+  "why_it_matters": "A proposta ainda não foi testada, então não se sabe se a dramatização muda competências e atitudes diante da população trans e travesti. Isso importa para reduzir barreiras de acesso à saúde.",
+  "what_would_answer": "Estudos de implementação e avaliação, com medidas antes e depois ou grupo comparativo, sobre competências de comunicação, atitudes e aprendizagem dos residentes.",
+  "source": {
+    "doi": "10.5712/rbmfc21(48)5270",
+    "title": "Proposta de utilização da dramatização como ferramenta pedagógica para residentes em Medicina de Família e Comunidade no cuidado à população trans e travesti",
+    "authors": [
+      "Gustavo Fontes Magalhães",
+      "Bruno Pereira Stelet"
+    ],
+    "year": 2026,
+    "venue": "Revista Brasileira de Medicina de Família e Comunidade",
+    "publisher": null,
+    "url": "https://doi.org/10.5712/rbmfc21(48)5270",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.55,
+    "extracted_at": "2027-01-01"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "q-2026-0092",
+  "title": "O ranking de intervenções em rede reflete a influência do nó ou só a prevalência basal?",
+  "quote": "Whether that ranking reflects a node’s influence or only how far a fixed perturbation moves the node is unknown.",
+  "quote_pt": "Se esse ranking reflete a influência de um nó ou apenas o quanto uma perturbação fixa move o nó é desconhecido.",
+  "language": "en",
+  "kind": "lacuna_metodologica",
+  "topic": "saude-mental",
+  "population": "Profissionais de saúde (médicos e enfermeiros) em análises de redes de burnout e saúde mental",
+  "constructs": [
+    "intervenções simuladas em rede",
+    "alavancagem (leverage)",
+    "burnout",
+    "sintomas depressivos",
+    "alvos de tratamento"
+  ],
+  "why_it_matters": "Se o ranking refletir sobretudo a prevalência basal e não a posição na rede, alvos de intervenção podem ser mal escolhidos. Isso afeta o planejamento de intervenções contra burnout e sofrimento mental em profissionais de saúde.",
+  "what_would_answer": "Estudos metodológicos que decomponham o rendimento projetado em prevalência e alavancagem, com replicação em outras amostras e validação contra resultados de intervenções reais.",
+  "source": {
+    "doi": "10.1016/j.jadr.2026.101264",
+    "title": "What simulated network interventions actually rank: a methodological decomposition of leverage and reach, illustrated in 4951 healthcare workers",
+    "authors": [
+      "Javier Alejandro Flores-Cohaila",
+      "Brayan Miranda-Chávez",
+      "Cesar Copaja‐Corzo"
+    ],
+    "year": 2026,
+    "venue": "Journal of Affective Disorders Reports",
+    "publisher": "Elsevier BV",
+    "url": "https://doi.org/10.1016/j.jadr.2026.101264",
+    "type": "article",
+    "country": "PE",
+    "countries": [
+      "PE"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.8,
+    "extracted_at": "2027-01-01"
+  }
+}

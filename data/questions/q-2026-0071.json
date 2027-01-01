@@ -1,0 +1,53 @@
+{
+  "id": "q-2026-0071",
+  "title": "Por quais mecanismos a expectativa de ensinar melhora a aprendizagem motora em adultos?",
+  "quote": "While direct motivational effects remain unclear, perceived competence and deeper information processing are plausible, though unestablished, pathways.",
+  "quote_pt": "Embora os efeitos motivacionais diretos permaneçam incertos, a competência percebida e o processamento mais profundo da informação são caminhos plausíveis, porém não comprovados.",
+  "language": "en",
+  "kind": "mecanismo_desconhecido",
+  "topic": "psicologia-educacional",
+  "population": "Adultos saudáveis novatos em aprendizagem de habilidades motoras",
+  "constructs": [
+    "expectativa de ensinar",
+    "aprendizagem motora",
+    "motivação intrínseca",
+    "competência percebida",
+    "processamento de informação"
+  ],
+  "why_it_matters": "Sem saber se o efeito passa por motivação, competência percebida ou processamento cognitivo, não é possível desenhar estratégias de ensino que o aproveitem. Isso limita a aplicação em treino e reabilitação.",
+  "what_would_answer": "Estudos experimentais com análise de mediação que meçam competência percebida, motivação e processamento cognitivo, inclusive com medidas neurais e oculomotoras.",
+  "source": {
+    "doi": "10.1080/00222895.2026.2781234",
+    "title": "Expecting to Teach and Motor Learning: An Integrative Review of the First Decade of Research",
+    "authors": [
+      "Marco Túlio Silva Batista",
+      "Nathálya Gardênia de Holanda Marinho Nogueira",
+      "Sara Edith Souza de Assis Leão",
+      "Ana Caroline Morais Ferreira",
+      "Tamires Cortat Ribeiro",
+      "Lucas Eduardo Antunes Bicalho",
+      "Rafaela Dolabella Bicalho Vilella",
+      "Guilherme Menezes Lage"
+    ],
+    "year": 2026,
+    "venue": "Journal of Motor Behavior",
+    "publisher": "Taylor & Francis",
+    "url": "https://doi.org/10.1080/00222895.2026.2781234",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR"
+    ],
+    "license": null,
+    "open_access": false,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.75,
+    "extracted_at": "2027-01-01"
+  }
+}

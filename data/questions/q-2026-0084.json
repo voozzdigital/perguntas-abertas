@@ -1,0 +1,62 @@
+{
+  "id": "q-2026-0084",
+  "title": "O uso prolongado de melatonina na insônia crônica é seguro para o coração em adultos?",
+  "quote": "As avaliações cardiovasculares apresentaram resultados divergentes e não estabeleceram segurança ou risco após exposições por vários anos.",
+  "quote_pt": null,
+  "language": "pt",
+  "kind": "evidencia_conflitante",
+  "topic": "saude-mental",
+  "population": "Adultos com insônia crônica em uso prolongado de melatonina",
+  "constructs": [
+    "insônia crônica",
+    "melatonina",
+    "segurança cardiovascular",
+    "uso prolongado"
+  ],
+  "why_it_matters": "Na prática, muitos pacientes usam melatonina por anos, e a falta de dados de segurança dificulta a decisão clínica entre alternativas para a insônia. Os resultados divergentes impedem afirmar que haja risco ou segurança.",
+  "what_would_answer": "Ensaio clínico randomizado ou coorte prospectiva de vários anos com desfechos cardiovasculares definidos e controle de formulação, dose e idade.",
+  "source": {
+    "doi": "10.56238/revgeov17n12-258",
+    "title": "MELATONINA NO TRATAMENTO DA INSÔNIA CRÔNICA: EFICÁCIA TERAPÊUTICA E SEGURANÇA CARDIOVASCULAR NO USO PROLONGADO: UMA REVISÃO INTEGRATIVA",
+    "authors": [
+      "João Pedro Martins Napi Correa",
+      "Fidel Ambrocio Muruchi",
+      "Walquiria Simony da Costa Queiroz",
+      "Maria Eduarda Yumi Tamekuni",
+      "Rafael de Carvalho Leitão Megale",
+      "Laura Cristina Cirino Borges",
+      "Matheus Henrick Pereira de Almeida",
+      "Iza Pereira Bezerra",
+      "João Paulo Lopes Milhomem",
+      "Paulo Roberto Silva dos Santos",
+      "Lucas Manrique Rodrigues",
+      "Louise Bergo Campaner",
+      "Karmo Valentino Figueiredo Alves",
+      "Wilson Sandoval Junior",
+      "Marcos Paulo do Carmo Assunção"
+    ],
+    "year": 2026,
+    "venue": "Revista de Geopolítica",
+    "publisher": null,
+    "url": "https://doi.org/10.56238/revgeov17n12-258",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR",
+      "CU",
+      "PE",
+      "PY"
+    ],
+    "license": null,
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.5,
+    "extracted_at": "2027-01-01"
+  }
+}

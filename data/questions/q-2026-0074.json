@@ -1,0 +1,59 @@
+{
+  "id": "q-2026-0074",
+  "title": "As dimensões funcional, cognitiva, metabólica e molecular do envelhecimento covariam em centenários?",
+  "quote": "It remains unclear whether functional, cognitive, metabolic, and molecular dimensions of aging co-vary in centenarians.",
+  "quote_pt": "Ainda não está claro se as dimensões funcional, cognitiva, metabólica e molecular do envelhecimento covariam em centenários.",
+  "language": "en",
+  "kind": "lacuna_de_dados",
+  "topic": "saude-publica",
+  "population": "Centenários (idosos com 100 anos ou mais)",
+  "constructs": [
+    "envelhecimento saudável",
+    "funcionalidade física",
+    "cognição",
+    "envelhecimento molecular",
+    "estado metabólico-nutricional"
+  ],
+  "why_it_matters": "Sem saber se essas dimensões variam em conjunto, medidas funcionais isoladas podem deixar de captar o envelhecimento biológico em idades extremas. Isso limita a caracterização do envelhecimento bem-sucedido e a escolha de indicadores de saúde.",
+  "what_would_answer": "Estudos de coorte com centenários que meçam as quatro dimensões com instrumentos padronizados e testem sua estrutura e covariação, com validação externa em outras amostras.",
+  "source": {
+    "doi": "10.64898/2026.12.28.26371551",
+    "title": "The Centenarians Healthy Longevity Index: A Multidimensional Framework for Phenotypic Characterization of Successful Aging",
+    "authors": [
+      "Viviana Aya",
+      "Natali Mercado Solorzano",
+      "Maria Jose Diaz Gutierrez",
+      "Isaura P. Torres",
+      "Miguel Osorio-Solorzano",
+      "Simon Gil-Castano",
+      "Óscar Mauricio Gómez",
+      "Sandra Milena Castelblanco Toro",
+      "Andres Cadena Bonfanti",
+      "Juan Esteban Gallo",
+      "Daniel Pardo",
+      "Mónica P. Cala",
+      "Juan‐Manuel Anaya"
+    ],
+    "year": 2026,
+    "venue": "medRxiv",
+    "publisher": "openRxiv",
+    "url": "https://doi.org/10.64898/2026.12.28.26371551",
+    "type": "preprint",
+    "country": "CO",
+    "countries": [
+      "CO",
+      "US"
+    ],
+    "license": "cc-by-nc",
+    "open_access": true,
+    "source_type": "preprint"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.7,
+    "extracted_at": "2027-01-01"
+  }
+}

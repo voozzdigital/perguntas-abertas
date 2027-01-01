@@ -1,0 +1,49 @@
+{
+  "id": "q-2026-0086",
+  "title": "Crianças mapuche são mais suscetíveis à qualidade do ambiente doméstico que crianças chilenas?",
+  "quote": "Although visual inspection of the crossover pattern suggests differential susceptibility, critical tests provided inconclusive evidence for this interpretation.",
+  "quote_pt": "Embora a inspeção visual do padrão de cruzamento sugira suscetibilidade diferencial, os testes críticos forneceram evidência inconclusiva para essa interpretação.",
+  "language": "en",
+  "kind": "evidencia_conflitante",
+  "topic": "psicologia-do-desenvolvimento",
+  "population": "Crianças pré-escolares mapuche e chilenas não indígenas de baixo nível socioeconômico",
+  "constructs": [
+    "suscetibilidade diferencial",
+    "qualidade do ambiente doméstico",
+    "vocabulário receptivo",
+    "etnia"
+  ],
+  "why_it_matters": "Se a suscetibilidade diferencial for confirmada, programas de parentalidade e aprendizagem em casa culturalmente orientados teriam respaldo para priorizar crianças indígenas. Com testes inconclusivos, a hipótese segue sem apoio firme.",
+  "what_would_answer": "Estudo longitudinal com amostra maior, que permita testes críticos do cruzamento com poder adequado, além de replicação em outros grupos indígenas latino-americanos.",
+  "source": {
+    "doi": "10.1080/10409289.2026.2783771",
+    "title": "Ethnic Differences in Susceptibility to Home Environment Quality: Associations with Receptive Vocabulary in Mapuche and Chilean Preschoolers",
+    "authors": [
+      "Regina T. Lohndorf",
+      "María I. Lara Millapan",
+      "Rodneys Mauricio Jiménez-Morales",
+      "Eric Concha"
+    ],
+    "year": 2026,
+    "venue": "Early Education and Development",
+    "publisher": "Taylor & Francis",
+    "url": "https://doi.org/10.1080/10409289.2026.2783771",
+    "type": "article",
+    "country": "CL",
+    "countries": [
+      "CL",
+      "AR"
+    ],
+    "license": null,
+    "open_access": false,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.7,
+    "extracted_at": "2027-01-01"
+  }
+}

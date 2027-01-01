@@ -1,0 +1,45 @@
+{
+  "id": "q-2026-0070",
+  "title": "Como a pesquisa latino-americana sobre burnout incorporou a perspectiva da organização do trabalho?",
+  "quote": "the World Health Organization defines burnout as an occupational phenomenon, which places its causes in the organization of work; however, it is unknown how Latin American research has incorporated this perspective.",
+  "quote_pt": "Introdução: a Organização Mundial da Saúde define o burnout como um fenômeno ocupacional, o que situa suas causas na organização do trabalho; no entanto, não se sabe como a pesquisa latino-americana incorporou essa perspectiva.",
+  "language": "en",
+  "kind": "lacuna_de_dados",
+  "topic": "psicologia-organizacional",
+  "population": "Produção científica latino-americana sobre burnout",
+  "constructs": [
+    "burnout",
+    "organização do trabalho",
+    "fatores organizacionais"
+  ],
+  "why_it_matters": "Se a pesquisa regional trata o burnout só como exaustão individual, as intervenções ignoram as condições de trabalho que o produzem. Mapear isso orienta políticas e programas de prevenção.",
+  "what_would_answer": "Análise bibliométrica e de conteúdo da produção latino-americana, verificando o uso de modelos organizacionais e o desenho de intervenções sobre as condições de trabalho.",
+  "source": {
+    "doi": "10.5281/zenodo.25773434",
+    "title": "From individual exhaustion to work organization: a bibliometric map of Latin American burnout research (2015-2026)",
+    "authors": [
+      "Christian Fidel Solorzano Vargas",
+      "Ivonne Priscilla León Espinoza"
+    ],
+    "year": 2026,
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "publisher": "European Organization for Nuclear Research",
+    "url": "https://doi.org/10.5281/zenodo.25773434",
+    "type": "article",
+    "country": "EC",
+    "countries": [
+      "EC"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.8,
+    "extracted_at": "2027-01-01"
+  }
+}

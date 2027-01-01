@@ -1,0 +1,33 @@
+{
+  "run": "2027-01-01",
+  "validated_at": "2027-01-01T18:46:32.021Z",
+  "accepted": 31,
+  "rejected": 5,
+  "questions": [
+    {
+      "index": 7,
+      "title": "A atenção se diferencia em componentes ao longo da adolescência? Evidência longitudinal e confirmatória",
+      "reason": "citação em outro idioma sem tradução"
+    },
+    {
+      "index": 23,
+      "title": "Quais fatores explicam o silêncio negativo de universitários na América Latina?",
+      "reason": "citação em outro idioma sem tradução"
+    },
+    {
+      "index": 29,
+      "title": "Como estudantes com aptidão superdotada avaliam sua motivação, criatividade e convivência escolar?",
+      "reason": "citação em outro idioma sem tradução"
+    },
+    {
+      "index": 30,
+      "title": "O suporte à autonomia melhora a aprendizagem motora em crianças com desenvolvimento atípico?",
+      "reason": "citação em outro idioma sem tradução"
+    },
+    {
+      "index": 32,
+      "title": "O ULTRAX-BR é eficaz, com generalização e retenção, em crianças brasileiras com transtorno de fala?",
+      "reason": "citação em outro idioma sem tradução"
+    }
+  ]
+}
