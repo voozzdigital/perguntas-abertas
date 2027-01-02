@@ -1,0 +1,45 @@
+{
+  "id": "q-2026-0079",
+  "title": "A Clínica dos Três Olhares é aplicável ao atendimento psicológico de pessoas surdas?",
+  "quote": "Acknowledging the lack of literature that directly bridges these two fields, this work explicitly embraces its speculative and deductive nature, drawing upon two foundations: (a) the systematization of the Clinic of the Three Gazes based on its original sources; and (b) phenomenological-existential literature regarding the experience of deafness, alongside contemporary guidelines for psychological care for deaf individuals.",
+  "quote_pt": "Reconhecendo a falta de literatura que articule diretamente esses dois campos, este trabalho assume explicitamente seu caráter especulativo e dedutivo, apoiando-se em dois fundamentos: (a) a sistematização da Clínica dos Três Olhares com base em suas fontes originais; e (b) a literatura fenomenológico-existencial sobre a experiência da surdez, ao lado de diretrizes contemporâneas para o atendimento psicológico a pessoas surdas.",
+  "language": "en",
+  "kind": "fenomeno_pouco_estudado",
+  "topic": "psicologia-clinica",
+  "population": "Pessoas surdas ou com deficiência auditiva em atendimento psicológico clínico",
+  "constructs": [
+    "Clínica dos Três Olhares",
+    "experiência da surdez",
+    "escuta clínica",
+    "atendimento psicológico"
+  ],
+  "why_it_matters": "Faltam referenciais clínicos que dialoguem com a experiência visual e existencial de pessoas surdas. Isso deixa psicólogos com pouca orientação teórica para atendê-las.",
+  "what_would_answer": "Estudos empíricos qualitativos ou de intervenção que apliquem a Clínica dos Três Olhares com pessoas surdas e avaliem sua pertinência clínica.",
+  "source": {
+    "doi": null,
+    "title": "A Clínica dos Três Olhares e pessoas com deficiência auditiva: : campo clínico ainda por desbravar",
+    "authors": [
+      "Ewerton Helder Bentes de Castro"
+    ],
+    "year": 2026,
+    "venue": "Amazônica - Revista de Psicopedagogia, Psicologia escolar e Educação",
+    "publisher": "Universidade Federal do Amazonas",
+    "url": "https://www.periodicos.ufam.edu.br/index.php/amazonica/article/view/22127",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR"
+    ],
+    "license": null,
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.75,
+    "extracted_at": "2027-01-01"
+  }
+}

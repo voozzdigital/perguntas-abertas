@@ -1,0 +1,48 @@
+{
+  "id": "q-2026-0089",
+  "title": "Como criar corpora em espanhol rotulados com os Cinco Grandes da personalidade?",
+  "quote": "Sin embargo, la falta de conjuntos de datos etiquetados en español representa un desafío importante para los investigadores que trabajan en este ámbito.",
+  "quote_pt": "No entanto, a falta de conjuntos de dados rotulados em espanhol representa um desafio importante para os pesquisadores que trabalham nesse âmbito.",
+  "language": "es",
+  "kind": "lacuna_de_dados",
+  "topic": "psicometria",
+  "population": "Falantes de espanhol (incluindo o espanhol mexicano) em textos de redes sociais",
+  "constructs": [
+    "personalidade",
+    "Big Five",
+    "análise linguística (LIWC)"
+  ],
+  "why_it_matters": "Sem conjuntos de dados rotulados em espanhol, a classificação e a predição de traços de personalidade a partir de texto ficam limitadas nesse idioma. Isso dificulta a pesquisa em psicolinguística computacional e computação afetiva em contextos hispanofalantes.",
+  "what_would_answer": "Construção e validação de um corpus em espanhol com rótulos dos Cinco Grandes, idealmente comparado a questionários de personalidade respondidos pelos mesmos autores dos textos.",
+  "source": {
+    "doi": "10.61467/2007.1558.2027.v18i2.1407",
+    "title": "Development of a Spanish-Language Corpus for Personality Analysis Using LIWC and the Big Five Model",
+    "authors": [
+      "Alicia Martínez",
+      "Uziel Mejía Hernández",
+      "Rocio Noriega Guzman",
+      "Hugo Estrada",
+      "Yasmín Hernández"
+    ],
+    "year": 2026,
+    "venue": "International Journal of Combinatorial Optimization Problems and Informatics",
+    "publisher": "Editorial Académica Dragón Azteca",
+    "url": "https://doi.org/10.61467/2007.1558.2027.v18i2.1407",
+    "type": "article",
+    "country": "MX",
+    "countries": [
+      "MX"
+    ],
+    "license": "cc-by-nc-nd",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.72,
+    "extracted_at": "2027-01-01"
+  }
+}

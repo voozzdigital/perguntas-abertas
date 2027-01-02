@@ -1,0 +1,47 @@
+{
+  "id": "q-2026-0083",
+  "title": "Fatores sazonais e sociais explicam mais tentativas de suicídio no verão no Sul do Brasil?",
+  "quote": "The increase in summer cases points to the need for further research, suggesting that seasonal, geographical and social factors, such as sun exposure and unmet personal expectations, can influence suicidal behavior.",
+  "quote_pt": "O aumento de casos no verão aponta para a necessidade de novas pesquisas, sugerindo que fatores sazonais, geográficos e sociais, como a exposição ao sol e expectativas pessoais não atendidas, podem influenciar o comportamento suicida.",
+  "language": "en",
+  "kind": "mecanismo_desconhecido",
+  "topic": "saude-publica",
+  "population": "Pessoas atendidas por tentativa de suicídio em hospital geral no Vale do Rio Pardo (RS)",
+  "constructs": [
+    "comportamento suicida",
+    "sazonalidade",
+    "exposição solar",
+    "expectativas pessoais não atendidas"
+  ],
+  "why_it_matters": "Se a sazonalidade influenciar o comportamento suicida, as ações de prevenção poderiam reforçar a vigilância e o cuidado nos meses de maior risco. Sem conhecer o mecanismo, o pico de verão segue sem explicação.",
+  "what_would_answer": "Estudo analítico multicêntrico com séries temporais de vários anos, que relacione os casos a variáveis climáticas e sociais e teste mediadores como exposição solar e expectativas frustradas.",
+  "source": {
+    "doi": "10.16891/2317-434x.v14.e2.a2026.id2626",
+    "title": "TENTATIVAS DE SUICÍDIO ATENDIDAS EM UM HOSPITAL DE REFERÊNCIA NO VALE DO RIO PARDO, RIO GRANDE DO SUL",
+    "authors": [
+      "Jaime Lasevitz",
+      "Andréia Rosane de Moura Valim",
+      "Edna Linhares Garcia"
+    ],
+    "year": 2026,
+    "venue": "Revista Interfaces: Saúde, Humanas e Tecnologia",
+    "publisher": null,
+    "url": "https://doi.org/10.16891/2317-434x.v14.e2.a2026.id2626",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR"
+    ],
+    "license": null,
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.7,
+    "extracted_at": "2027-01-01"
+  }
+}

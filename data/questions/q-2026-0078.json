@@ -1,0 +1,48 @@
+{
+  "id": "q-2026-0078",
+  "title": "Um aplicativo em Língua de Sinais Mexicana melhora a aritmética de estudantes surdos?",
+  "quote": "The preliminary results suggest that mobile learning mediated by LSM can strengthen arithmetic performance; studies with a control group and a larger sample are required.",
+  "quote_pt": "Os resultados preliminares sugerem que a aprendizagem móvel mediada pela LSM pode fortalecer o desempenho aritmético; são necessários estudos com grupo controle e amostra maior.",
+  "language": "en",
+  "kind": "proximo_passo",
+  "topic": "psicologia-educacional",
+  "population": "Estudantes com deficiência auditiva em ensino de matemática",
+  "constructs": [
+    "aprendizagem de multiplicação",
+    "mobile learning",
+    "desempenho aritmético",
+    "língua de sinais"
+  ],
+  "why_it_matters": "O ganho observado veio de um grupo único de dez estudantes, sem controle. Sem grupo comparativo, não se sabe se o aplicativo causa a melhora na aprendizagem de alunos surdos.",
+  "what_would_answer": "Um ensaio com grupo controle e amostra maior, comparando o aplicativo em língua de sinais com o ensino usual.",
+  "source": {
+    "doi": "10.71112/b8mqp209",
+    "title": "Prototipo Móvil Inclusivo en Lengua de Señas Mexicana para Enseñar la Multiplicación a Estudiantes con discapacidad auditiva",
+    "authors": [
+      "Beatriz Sánchez Herrera",
+      "Ramón del Carmen Ramírez Acosta",
+      "Rubí del Carmen Gómez Ramón",
+      "José Ángel Pérez Rejón"
+    ],
+    "year": 2026,
+    "venue": "Revista Multidisciplinar Epistemología de las Ciencias",
+    "publisher": null,
+    "url": "https://doi.org/10.71112/b8mqp209",
+    "type": "article",
+    "country": "MX",
+    "countries": [
+      "MX"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.5,
+    "extracted_at": "2027-01-01"
+  }
+}

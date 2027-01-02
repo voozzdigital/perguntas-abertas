@@ -1,0 +1,582 @@
+{
+  "run": "2027-01-01",
+  "model": "claude-sonnet-5-5",
+  "review": "manual",
+  "usage": {
+    "prompt_tokens": 51862,
+    "completion_tokens": 18836
+  },
+  "questions": [
+    {
+      "index": 2,
+      "quote": "Blended interventions combining digital tools with brief human support may help overcome barriers to care but remain understudied in this population.",
+      "title": "App com breve apoio humano ajuda universitários em risco de suicídio a buscar ajuda?",
+      "kind": "lacuna_de_intervencao",
+      "topic": "saude-mental",
+      "population": "Universitários com risco de suicídio",
+      "constructs": [
+        "busca de ajuda",
+        "ideação suicida",
+        "intervenção digital combinada com apoio humano"
+      ],
+      "why_it_matters": "Muitos universitários em risco de suicídio não procuram ajuda profissional. Sem evidência sobre intervenções mistas, serviços universitários não sabem se vale investir nelas.",
+      "what_would_answer": "Um ensaio clínico randomizado com poder estatístico adequado e condição controle (cuidado usual ou nenhuma intervenção), centrado nos componentes da intervenção e medindo busca de ajuda e desfechos relacionados ao suicídio.",
+      "translation": "Intervenções combinadas que unem ferramentas digitais a um breve apoio humano podem ajudar a superar barreiras ao cuidado, mas ainda são pouco estudadas nessa população.",
+      "confidence": 0.82
+    },
+    {
+      "index": 3,
+      "quote": "The literature recommends multidimensional, multi-source identification and the joint provision of support and challenge, but reports few intervention studies designed for this group.",
+      "title": "Que intervenções funcionam para estudantes autistas com altas habilidades/superdotação?",
+      "kind": "lacuna_de_intervencao",
+      "topic": "psicologia-educacional",
+      "population": "Estudantes autistas com altas habilidades/superdotação (dupla excepcionalidade)",
+      "constructs": [
+        "dupla excepcionalidade",
+        "autismo",
+        "altas habilidades",
+        "apoio educacional"
+      ],
+      "why_it_matters": "Sem estudos de intervenção, as escolas precisam combinar apoio e desafio sem saber o que de fato funciona. O risco é que o grupo seja atendido apenas pela deficiência ou apenas pelo talento.",
+      "what_would_answer": "Estudos de intervenção, com desenho quase-experimental ou de caso único, que testem planos individualizados integrando apoio às necessidades do autismo e enriquecimento das habilidades.",
+      "translation": "A literatura recomenda identificação multidimensional e de múltiplas fontes e a oferta conjunta de apoio e desafio, mas relata poucos estudos de intervenção desenhados para esse grupo.",
+      "confidence": 0.8
+    },
+    {
+      "index": 4,
+      "quote": "Further research should assess clinically meaningful outcomes over longer follow-up periods, evaluate safety and referral mechanisms, and examine accessibility across diverse populations before broader integration into perinatal care.",
+      "title": "Chatbots reduzem a depressão perinatal a longo prazo, com segurança e acesso equitativo?",
+      "kind": "proximo_passo",
+      "topic": "saude-mental",
+      "population": "Gestantes e puérperas com depressão perinatal",
+      "constructs": [
+        "depressão perinatal",
+        "chatbots",
+        "segurança",
+        "encaminhamento",
+        "acessibilidade"
+      ],
+      "why_it_matters": "A evidência atual trata sobretudo de viabilidade e uso, e não de benefício clínico. Adotar chatbots no cuidado perinatal sem dados de segurança e equidade pode expor mulheres em risco.",
+      "what_would_answer": "Ensaios clínicos com seguimento longo, desfechos clínicos relevantes, registro de detecção de risco e encaminhamento, e amostras diversas quanto a acesso digital e contexto socioeconômico.",
+      "translation": "Pesquisas futuras devem avaliar desfechos clinicamente significativos com seguimento mais longo, avaliar mecanismos de segurança e encaminhamento e examinar a acessibilidade em populações diversas antes de uma integração mais ampla ao cuidado perinatal.",
+      "confidence": 0.78
+    },
+    {
+      "index": 5,
+      "quote": "Suicidal ideation is common among medical students, but the relative contributions of hopelessness and academic burnout to understanding concurrent suicidal ideation remain unclear.",
+      "title": "Desesperança ou burnout: qual se associa mais à ideação suicida em estudantes de medicina?",
+      "kind": "mecanismo_desconhecido",
+      "topic": "saude-mental",
+      "population": "Estudantes de medicina",
+      "constructs": [
+        "desesperança",
+        "burnout acadêmico",
+        "ideação suicida"
+      ],
+      "why_it_matters": "Saber qual fator traz mais informação orienta a triagem e a prevenção do suicídio em cursos de medicina. Sem isso, programas podem mirar o alvo errado.",
+      "what_would_answer": "Estudos longitudinais e multicêntricos que comparem a contribuição incremental de desesperança e burnout sobre a ideação suicida, com medidas que não se sobreponham ao desfecho.",
+      "translation": "A ideação suicida é comum entre estudantes de medicina, mas as contribuições relativas da desesperança e do burnout acadêmico para compreender a ideação suicida concomitante continuam pouco claras.",
+      "confidence": 0.8
+    },
+    {
+      "index": 7,
+      "quote": "The observed patterns are consistent with the possibility of increasing differentiation among attentional components during adolescence, although longitudinal and confirmatory studies are needed to establish developmental trajectories and validate these factor structures.",
+      "title": "A atenção se diferencia em componentes ao longo da adolescência? Evidência longitudinal e confirmatória",
+      "kind": "lacuna_metodologica",
+      "topic": "neuropsicologia",
+      "population": "Crianças e adolescentes de 5 a 17 anos",
+      "constructs": [
+        "atenção sustentada",
+        "inibição de resposta",
+        "estrutura fatorial",
+        "desenvolvimento cognitivo"
+      ],
+      "why_it_matters": "Sem evidência longitudinal e confirmatória, não se sabe se a estrutura da atenção muda com a idade. Isso limita a interpretação do teste breve em diferentes faixas etárias.",
+      "what_would_answer": "Estudos longitudinais que acompanhem os mesmos participantes, somados a análises fatoriais confirmatórias e de invariância entre faixas etárias e sexos.",
+      "translation": null,
+      "confidence": 0.72
+    },
+    {
+      "index": 11,
+      "quote": "Conclui-se que a abordagem luriana oferece fundamento consistente para articular avaliação e intervenção, embora a literatura seja marcada pelo predomínio de estudos de caso e teóricos e pela escassez de ensaios clínicos randomizados, estudos longitudinais e pesquisas com populações brasileiras.",
+      "title": "A estimulação de leitura e escrita baseada em Luria funciona em crianças brasileiras?",
+      "kind": "lacuna_metodologica",
+      "topic": "neuropsicologia",
+      "population": "Crianças brasileiras com dificuldades de leitura e escrita",
+      "constructs": [
+        "avaliação neuropsicológica luriana",
+        "leitura e escrita",
+        "estimulação neuropsicológica"
+      ],
+      "why_it_matters": "Sem ensaios controlados e estudos longitudinais com populações brasileiras, não se sabe se a intervenção luriana melhora a leitura e a escrita escolar. Isso limita a decisão clínica baseada em evidências.",
+      "what_would_answer": "Ensaios clínicos randomizados e estudos longitudinais com crianças brasileiras, medindo leitura e escrita escolar formal antes e depois de intervenções orientadas pela avaliação luriana.",
+      "translation": null,
+      "confidence": 0.85
+    },
+    {
+      "index": 12,
+      "quote": "Complex post-traumatic stress disorder (cPTSD) combines core PTSD symptoms with disturbances in self-organization (DSO), but its electrophysiological correlates remain understudied, especially in women from non-WEIRD populations.",
+      "title": "Quais os correlatos eletrofisiológicos do TEPT complexo em mulheres de países não WEIRD?",
+      "kind": "fenomeno_pouco_estudado",
+      "topic": "neuropsicologia",
+      "population": "Mulheres adultas de populações não-WEIRD (Peru)",
+      "constructs": [
+        "TEPT complexo",
+        "perturbações da autorganização",
+        "potenciais relacionados a eventos (N100, P300)"
+      ],
+      "why_it_matters": "Sem marcadores eletrofisiológicos em mulheres fora de contextos WEIRD, o entendimento do TEPT complexo fica enviesado por amostras restritas. Isso afeta a avaliação e a generalização dos achados.",
+      "what_would_answer": "Estudos confirmatórios com amostras maiores, EEG de maior densidade e controles diagnósticos clínicos em mulheres de contextos não-WEIRD, relacionando sintomas de TEPT e de perturbação da autorganização aos potenciais evocados.",
+      "translation": "O transtorno de estresse pós-traumático complexo (TEPT-C) combina sintomas centrais do TEPT com perturbações da autorganização (DSO), mas seus correlatos eletrofisiológicos permanecem pouco estudados, especialmente em mulheres de populações não-WEIRD.",
+      "confidence": 0.85
+    },
+    {
+      "index": 13,
+      "quote": "Introduction: the World Health Organization defines burnout as an occupational phenomenon, which places its causes in the organization of work; however, it is unknown how Latin American research has incorporated this perspective.",
+      "title": "Como a pesquisa latino-americana sobre burnout incorporou a organização do trabalho?",
+      "kind": "lacuna_de_dados",
+      "topic": "psicologia-organizacional",
+      "population": "Produção científica latino-americana sobre burnout",
+      "constructs": [
+        "burnout",
+        "organização do trabalho",
+        "fatores organizacionais"
+      ],
+      "why_it_matters": "Se a pesquisa regional trata o burnout só como exaustão individual, as intervenções ignoram as condições de trabalho que o produzem. Mapear isso orienta políticas e programas de prevenção.",
+      "what_would_answer": "Análise bibliométrica e de conteúdo da produção latino-americana, verificando o uso de modelos organizacionais e o desenho de intervenções sobre as condições de trabalho.",
+      "translation": "A Organização Mundial da Saúde define o burnout como um fenômeno ocupacional, o que situa suas causas na organização do trabalho; no entanto, não se sabe como a pesquisa latino-americana incorporou essa perspectiva.",
+      "confidence": 0.8
+    },
+    {
+      "index": 14,
+      "quote": "While direct motivational effects remain unclear, perceived competence and deeper information processing are plausible, though unestablished, pathways.",
+      "title": "Por quais mecanismos a expectativa de ensinar melhora a aprendizagem motora em adultos?",
+      "kind": "mecanismo_desconhecido",
+      "topic": "psicologia-educacional",
+      "population": "Adultos saudáveis novatos em aprendizagem de habilidades motoras",
+      "constructs": [
+        "expectativa de ensinar",
+        "aprendizagem motora",
+        "motivação intrínseca",
+        "competência percebida",
+        "processamento de informação"
+      ],
+      "why_it_matters": "Sem saber se o efeito passa por motivação, competência percebida ou processamento cognitivo, não é possível desenhar estratégias de ensino que o aproveitem. Isso limita a aplicação em treino e reabilitação.",
+      "what_would_answer": "Estudos experimentais com análise de mediação que meçam competência percebida, motivação e processamento cognitivo, inclusive com medidas neurais e oculomotoras.",
+      "translation": "Embora os efeitos motivacionais diretos permaneçam incertos, a competência percebida e o processamento mais profundo da informação são caminhos plausíveis, porém não comprovados.",
+      "confidence": 0.75
+    },
+    {
+      "index": 16,
+      "quote": "Although evidence points to the importance of the relationship between self-efficacy and satisfaction and commitment in romantic relationships, there are few validated instruments in the Brazilian context.",
+      "title": "Como medir a autoeficácia em relacionamentos amorosos com validade no contexto brasileiro?",
+      "kind": "instrumento_nao_validado",
+      "topic": "psicometria",
+      "population": "Adultos brasileiros em relacionamentos amorosos",
+      "constructs": [
+        "autoeficácia em relacionamentos amorosos",
+        "satisfação conjugal",
+        "comprometimento"
+      ],
+      "why_it_matters": "A escassez de instrumentos validados dificulta estudar como a autoeficácia se relaciona à satisfação e ao compromisso no Brasil. Limita também a avaliação na clínica e na pesquisa.",
+      "what_would_answer": "Estudos psicométricos de adaptação e validação com amostras brasileiras diversas, incluindo análise fatorial confirmatória, invariância e validade com critérios externos.",
+      "translation": "Embora as evidências apontem a importância da relação entre autoeficácia e satisfação e comprometimento em relacionamentos amorosos, há poucos instrumentos validados no contexto brasileiro.",
+      "confidence": 0.8
+    },
+    {
+      "index": 36,
+      "quote": "In obsessive-compulsive disorder (OCD), target-to-network FC-patterns related to rTMS effect remain understudied.",
+      "title": "Quais padrões de conectividade alvo-rede predizem resposta à rTMS no TOC?",
+      "kind": "fenomeno_pouco_estudado",
+      "topic": "neuropsicologia",
+      "population": "Adultos com transtorno obsessivo-compulsivo tratados com rTMS combinada com exposição e prevenção de resposta",
+      "constructs": [
+        "conectividade funcional em repouso",
+        "resposta à estimulação magnética transcraniana",
+        "sintomas obsessivo-compulsivos"
+      ],
+      "why_it_matters": "Sem saber quais padrões de conectividade se associam ao efeito da rTMS no TOC, não é possível personalizar o alvo de estimulação nem prever quem responde ao tratamento.",
+      "what_would_answer": "Estudos com amostras maiores e replicação independente, com ensaios clínicos randomizados que meçam a conectividade entre o alvo individual e redes normativas antes do tratamento e relacionem esse dado à melhora dos sintomas.",
+      "translation": "No transtorno obsessivo-compulsivo (TOC), os padrões de conectividade funcional entre o alvo e a rede relacionados ao efeito da rTMS permanecem pouco estudados.",
+      "confidence": 0.85
+    },
+    {
+      "index": 23,
+      "quote": "Cabe señalar que la evidencia se concentró en Asia, principalmente en aulas de inglés como lengua extranjera, y que no se hallaron estudios latinoamericanos.",
+      "title": "Quais fatores explicam o silêncio negativo de universitários na América Latina?",
+      "kind": "populacao_nao_estudada",
+      "topic": "psicologia-educacional",
+      "population": "Estudantes universitários latino-americanos",
+      "constructs": [
+        "silêncio negativo em sala de aula",
+        "participação oral",
+        "ansiedade",
+        "motivação"
+      ],
+      "why_it_matters": "A evidência vem quase só de aulas de inglês como língua estrangeira na Ásia, então não se sabe se os fatores valem para o contexto cultural e educacional latino-americano. Isso limita intervenções para promover a participação estudantil na região.",
+      "what_would_answer": "Estudos empíricos em universidades latino-americanas, com instrumentos validados, que identifiquem os fatores psicológicos, educativos e sociais associados ao silêncio negativo e os comparem com os achados asiáticos.",
+      "translation": null,
+      "confidence": 0.85
+    },
+    {
+      "index": 27,
+      "quote": "It remains unclear whether functional, cognitive, metabolic, and molecular dimensions of aging co-vary in centenarians.",
+      "title": "As dimensões funcional, cognitiva, metabólica e molecular covariam em centenários?",
+      "kind": "lacuna_de_dados",
+      "topic": "saude-publica",
+      "population": "Centenários (idosos com 100 anos ou mais)",
+      "constructs": [
+        "envelhecimento saudável",
+        "funcionalidade física",
+        "cognição",
+        "envelhecimento molecular",
+        "estado metabólico-nutricional"
+      ],
+      "why_it_matters": "Sem saber se essas dimensões variam em conjunto, medidas funcionais isoladas podem deixar de captar o envelhecimento biológico em idades extremas. Isso limita a caracterização do envelhecimento bem-sucedido e a escolha de indicadores de saúde.",
+      "what_would_answer": "Estudos de coorte com centenários que meçam as quatro dimensões com instrumentos padronizados e testem sua estrutura e covariação, com validação externa em outras amostras.",
+      "translation": "Ainda não está claro se as dimensões funcional, cognitiva, metabólica e molecular do envelhecimento covariam em centenários.",
+      "confidence": 0.7
+    },
+    {
+      "index": 29,
+      "quote": "Finalmente, se reconoce que la ausencia de información obtenida directamente del alumnado fue una limitante, por lo que, en futuras investigaciones se recomienda incorporar enfoques mixtos e incluir diversos grados académicos.",
+      "title": "Como estudantes com aptidão superdotada avaliam sua motivação, criatividade e convivência escolar?",
+      "kind": "lacuna_metodologica",
+      "topic": "psicologia-educacional",
+      "population": "Estudantes com aptidão sobresaliente (altas habilidades/superdotação) de diversos níveis escolares",
+      "constructs": [
+        "motivação escolar",
+        "criatividade",
+        "inteligência",
+        "convivência escolar"
+      ],
+      "why_it_matters": "O conhecimento sobre as habilidades desses estudantes vem apenas de mães e professores, sem a perspectiva dos próprios alunos. Isso pode distorcer o perfil que orienta a atenção educacional diferenciada.",
+      "what_would_answer": "Estudos de métodos mistos que combinem entrevistas e medidas com os próprios estudantes, em diferentes séries, e comparem seus relatos com os de mães e professores.",
+      "translation": null,
+      "confidence": 0.55
+    },
+    {
+      "index": 30,
+      "quote": "Further research involving atypical children is needed, as well as studies examining additional forms of autonomy support in childhood populations.",
+      "title": "O suporte à autonomia melhora a aprendizagem motora em crianças com desenvolvimento atípico?",
+      "kind": "populacao_nao_estudada",
+      "topic": "psicologia-do-desenvolvimento",
+      "population": "Crianças com desenvolvimento atípico (paralisia cerebral, TDAH, risco de TDC)",
+      "constructs": [
+        "suporte à autonomia",
+        "aprendizagem motora",
+        "autoeficácia",
+        "afeto positivo"
+      ],
+      "why_it_matters": "Poucos estudos incluem crianças atípicas (apenas quatro na revisão), e poucas formas de suporte à autonomia foram testadas. Isso limita a base para intervenções motoras com essas crianças.",
+      "what_would_answer": "Ensaios experimentais com crianças de diferentes condições do neurodesenvolvimento, comparando várias formas de suporte à autonomia e testando mediadores como autoeficácia e afeto positivo.",
+      "translation": null,
+      "confidence": 0.7
+    },
+    {
+      "index": 32,
+      "quote": "Future studies should evaluate its clinical effectiveness in larger controlled samples and investigate generalisation and retention effects.",
+      "title": "O ULTRAX-BR é eficaz, com generalização e retenção, em crianças brasileiras com transtorno de fala?",
+      "kind": "lacuna_de_intervencao",
+      "topic": "psicologia-clinica",
+      "population": "Crianças falantes de português brasileiro com transtornos dos sons da fala",
+      "constructs": [
+        "transtorno dos sons da fala",
+        "biofeedback de ultrassom",
+        "eficácia clínica",
+        "generalização",
+        "retenção"
+      ],
+      "why_it_matters": "O protocolo adaptado foi testado apenas em seis crianças, sem grupo controle. Sem evidência de eficácia, generalização e retenção, não se sabe se vale adotá-lo na clínica brasileira.",
+      "what_would_answer": "Ensaio clínico controlado com amostra maior, com avaliações de seguimento para medir generalização e manutenção dos ganhos.",
+      "translation": null,
+      "confidence": 0.55
+    },
+    {
+      "index": 37,
+      "quote": "Apesar disso, evidencia-se uma escassez de estudos que examinem o comportamento concomitante entre o suporte docente e a vitimização entre pares com foco no bem-estar estudantil.",
+      "title": "Suporte docente e vitimização entre pares atuam juntos sobre o bem-estar de escolares?",
+      "kind": "fenomeno_pouco_estudado",
+      "topic": "psicologia-educacional",
+      "population": "Estudantes do ensino fundamental (4º e 5º ano)",
+      "constructs": [
+        "suporte docente",
+        "vitimização entre pares",
+        "bem-estar estudantil"
+      ],
+      "why_it_matters": "Escolas costumam tratar o suporte docente e o bullying em separado. Sem saber como os dois operam juntos, não se sabe se o suporte do professor protege quem sofre vitimização.",
+      "what_would_answer": "Estudos quantitativos, de preferência longitudinais e com amostras maiores e diversas, que testem a interação entre suporte docente e vitimização na predição do bem-estar.",
+      "translation": null,
+      "confidence": 0.8
+    },
+    {
+      "index": 38,
+      "quote": "Cross-national research on well-being has relied heavily on global life evaluations, leaving the more internal dimensions of flourishing comparatively unexplored.",
+      "title": "Como variam entre países as dimensões internas do florescimento humano?",
+      "kind": "fenomeno_pouco_estudado",
+      "topic": "psicologia-social",
+      "population": "Adultos de diferentes países",
+      "constructs": [
+        "florescimento",
+        "bem-estar eudaimônico",
+        "avaliação global de vida"
+      ],
+      "why_it_matters": "Se o bem-estar é medido só por avaliações globais de vida, comparações entre países podem deixar de captar sentido, propósito e virtude. Isso limita políticas que pretendem promover florescimento.",
+      "what_would_answer": "Estudos transnacionais multinível que meçam dimensões internas do florescimento e as relacionem a condições nacionais e individuais, como a análise da Global Flourishing Study.",
+      "translation": "A pesquisa transnacional sobre bem-estar tem dependido fortemente de avaliações globais de vida, deixando as dimensões mais internas do florescimento comparativamente inexploradas.",
+      "confidence": 0.75
+    },
+    {
+      "index": 39,
+      "quote": "While most studies focus on infancy and Western countries, little is known about sleeping arrangements in older children and in other cultural regions.",
+      "title": "Como o arranjo de sono mãe-filho muda em crianças maiores e fora de países ocidentais?",
+      "kind": "populacao_nao_estudada",
+      "topic": "psicologia-do-desenvolvimento",
+      "population": "Crianças de 0 a 10 anos e suas mães, em contextos culturais não ocidentais, como a América Latina",
+      "constructs": [
+        "arranjos de sono mãe-filho",
+        "co-sleeping",
+        "desenvolvimento infantil",
+        "sono materno"
+      ],
+      "why_it_matters": "Orientações sobre sono infantil baseadas em estudos de bebês de países ocidentais podem não servir para crianças maiores ou para outras culturas. Isso atinge o aconselhamento a famílias latino-americanas.",
+      "what_would_answer": "Estudos descritivos e de associação sobre arranjos de sono ao longo da infância em populações latino-americanas e de outras regiões culturais.",
+      "translation": "Embora a maioria dos estudos se concentre na primeira infância e em países ocidentais, pouco se sabe sobre os arranjos de sono em crianças mais velhas e em outras regiões culturais.",
+      "confidence": 0.85
+    },
+    {
+      "index": 40,
+      "quote": "The preliminary results suggest that mobile learning mediated by LSM can strengthen arithmetic performance; studies with a control group and a larger sample are required.",
+      "title": "Um aplicativo em Língua de Sinais Mexicana melhora a aritmética de estudantes surdos?",
+      "kind": "proximo_passo",
+      "topic": "psicologia-educacional",
+      "population": "Estudantes com deficiência auditiva em ensino de matemática",
+      "constructs": [
+        "aprendizagem de multiplicação",
+        "mobile learning",
+        "desempenho aritmético",
+        "língua de sinais"
+      ],
+      "why_it_matters": "O ganho observado veio de um grupo único de dez estudantes, sem controle. Sem grupo comparativo, não se sabe se o aplicativo causa a melhora na aprendizagem de alunos surdos.",
+      "what_would_answer": "Um ensaio com grupo controle e amostra maior, comparando o aplicativo em língua de sinais com o ensino usual.",
+      "translation": "Os resultados preliminares sugerem que a aprendizagem móvel mediada pela LSM pode fortalecer o desempenho aritmético; são necessários estudos com grupo controle e amostra maior.",
+      "confidence": 0.5
+    },
+    {
+      "index": 43,
+      "quote": "Acknowledging the lack of literature that directly bridges these two fields, this work explicitly embraces its speculative and deductive nature, drawing upon two foundations: (a) the systematization of the Clinic of the Three Gazes based on its original sources; and (b) phenomenological-existential literature regarding the experience of deafness, alongside contemporary guidelines for psychological care for deaf individuals.",
+      "title": "A Clínica dos Três Olhares é aplicável ao atendimento psicológico de pessoas surdas?",
+      "kind": "fenomeno_pouco_estudado",
+      "topic": "psicologia-clinica",
+      "population": "Pessoas surdas ou com deficiência auditiva em atendimento psicológico clínico",
+      "constructs": [
+        "Clínica dos Três Olhares",
+        "experiência da surdez",
+        "escuta clínica",
+        "atendimento psicológico"
+      ],
+      "why_it_matters": "Faltam referenciais clínicos que dialoguem com a experiência visual e existencial de pessoas surdas. Isso deixa psicólogos com pouca orientação teórica para atendê-las.",
+      "what_would_answer": "Estudos empíricos qualitativos ou de intervenção que apliquem a Clínica dos Três Olhares com pessoas surdas e avaliem sua pertinência clínica.",
+      "translation": "Reconhecendo a falta de literatura que articule diretamente esses dois campos, este trabalho assume explicitamente seu caráter especulativo e dedutivo, apoiando-se em dois fundamentos: (a) a sistematização da Clínica dos Três Olhares com base em suas fontes originais; e (b) a literatura fenomenológico-existencial sobre a experiência da surdez, ao lado de diretrizes contemporâneas para o atendimento psicológico a pessoas surdas.",
+      "confidence": 0.75
+    },
+    {
+      "index": 44,
+      "quote": "However, little is known about how trauma relates to symptomatology and functioning in individuals at clinical high risk (CHR) for psychosis, or whether relationships vary by geographical location or sex.",
+      "title": "Como o trauma infantil se relaciona a sintomas e funcionamento no alto risco para psicose?",
+      "kind": "fenomeno_pouco_estudado",
+      "topic": "saude-mental",
+      "population": "Indivíduos em alto risco clínico para psicose, de diferentes países e de ambos os sexos",
+      "constructs": [
+        "trauma na infância",
+        "abuso e negligência",
+        "sintomas psicóticos",
+        "funcionamento social e de papéis"
+      ],
+      "why_it_matters": "Se abuso e negligência têm vias distintas até os sintomas, a prevenção e o tratamento precoce da psicose podem ser mais bem direcionados. Diferenças por região e sexo indicariam se esses achados valem para todos os grupos.",
+      "what_would_answer": "Estudos multicêntricos com amostras de alto risco que diferenciem subtipos de trauma e testem variações por localização geográfica e sexo.",
+      "translation": "No entanto, pouco se sabe sobre como o trauma se relaciona com a sintomatologia e o funcionamento em indivíduos em alto risco clínico (CHR) para psicose, ou se as relações variam conforme a localização geográfica ou o sexo.",
+      "confidence": 0.85
+    },
+    {
+      "index": 46,
+      "quote": "Further studies involving independent replication and external validation are needed before these profiles can be regarded as generalizable or clinically meaningful classifications.",
+      "title": "Os perfis de sono de estudantes de odontologia mexicanos se replicam em outras amostras?",
+      "kind": "lacuna_metodologica",
+      "topic": "saude-publica",
+      "population": "Estudantes universitários de odontologia no México",
+      "constructs": [
+        "qualidade do sono",
+        "perfis de sono",
+        "Índice de Qualidade do Sono de Pittsburgh",
+        "análise de clusters"
+      ],
+      "why_it_matters": "Os perfis foram exploratórios e a separação entre os clusters foi limitada. Sem replicação, não se sabe se são classificações estáveis que sirvam para triagem ou intervenção sobre o sono.",
+      "what_would_answer": "Estudos de replicação independente e validação externa dos perfis em amostras novas de universitários, com avaliação de sua utilidade clínica.",
+      "translation": "Estudos adicionais com replicação independente e validação externa são necessários antes que esses perfis possam ser considerados classificações generalizáveis ou clinicamente significativas.",
+      "confidence": 0.45
+    },
+    {
+      "index": 47,
+      "quote": "Individual-level interpretation, especially of commission error-based indices, requires caution, and studies in clinical samples are needed.",
+      "title": "O CVAT de 90 s é confiável em crianças com TDAH ou outros diagnósticos clínicos?",
+      "kind": "populacao_nao_estudada",
+      "topic": "neuropsicologia",
+      "population": "Crianças e adolescentes de 5 a 17 anos com diagnósticos clínicos (por exemplo, TDAH)",
+      "constructs": [
+        "atenção sustentada",
+        "confiabilidade teste-reteste",
+        "erros de comissão",
+        "avaliação neuropsicológica"
+      ],
+      "why_it_matters": "Sem dados em amostras clínicas, o teste não pode ser usado com segurança para interpretar casos individuais, sobretudo com índices de erros de comissão. Isso limita seu uso em triagem e acompanhamento clínico.",
+      "what_would_answer": "Estudo teste-reteste com o CVAT em amostras clínicas pareadas por idade com controles, estimando CCIs por faixa etária e a estabilidade dos índices individuais.",
+      "translation": "A interpretação em nível individual, especialmente dos índices baseados em erros de comissão, exige cautela, e são necessários estudos em amostras clínicas.",
+      "confidence": 0.8
+    },
+    {
+      "index": 48,
+      "quote": "The increase in summer cases points to the need for further research, suggesting that seasonal, geographical and social factors, such as sun exposure and unmet personal expectations, can influence suicidal behavior.",
+      "title": "Fatores sazonais e sociais explicam mais tentativas de suicídio no verão no Sul do Brasil?",
+      "kind": "mecanismo_desconhecido",
+      "topic": "saude-publica",
+      "population": "Pessoas atendidas por tentativa de suicídio em hospital geral no Vale do Rio Pardo (RS)",
+      "constructs": [
+        "comportamento suicida",
+        "sazonalidade",
+        "exposição solar",
+        "expectativas pessoais não atendidas"
+      ],
+      "why_it_matters": "Se a sazonalidade influenciar o comportamento suicida, as ações de prevenção poderiam reforçar a vigilância e o cuidado nos meses de maior risco. Sem conhecer o mecanismo, o pico de verão segue sem explicação.",
+      "what_would_answer": "Estudo analítico multicêntrico com séries temporais de vários anos, que relacione os casos a variáveis climáticas e sociais e teste mediadores como exposição solar e expectativas frustradas.",
+      "translation": "O aumento de casos no verão aponta para a necessidade de novas pesquisas, sugerindo que fatores sazonais, geográficos e sociais, como a exposição ao sol e expectativas pessoais não atendidas, podem influenciar o comportamento suicida.",
+      "confidence": 0.7
+    },
+    {
+      "index": 52,
+      "quote": "However, it remains unclear how external observers perceive togetherness and whether the factors shaping its experience also influence its perception.",
+      "title": "Observadores externos percebem a união de um grupo pelos mesmos fatores de quem a vive?",
+      "kind": "fenomeno_pouco_estudado",
+      "topic": "psicologia-social",
+      "population": "Adultos observadores avaliando interações de grupo (improvisação musical coletiva)",
+      "constructs": [
+        "togetherness percebida",
+        "coordenação temporal",
+        "entitatividade",
+        "ação conjunta"
+      ],
+      "why_it_matters": "Julgamentos rápidos sobre coesão de grupos orientam como as pessoas interpretam vínculos sociais. Sem saber se a percepção externa segue os mesmos fatores da experiência interna, os modelos de ação conjunta ficam incompletos.",
+      "what_would_answer": "Experimentos que comparem, para as mesmas interações, as avaliações de participantes e de observadores externos, manipulando sincronia, conteúdo da ação e responsividade.",
+      "translation": "No entanto, ainda não está claro como observadores externos percebem a união (togetherness) e se os fatores que moldam sua experiência também influenciam sua percepção.",
+      "confidence": 0.75
+    },
+    {
+      "index": 53,
+      "quote": "Although visual inspection of the crossover pattern suggests differential susceptibility, critical tests provided inconclusive evidence for this interpretation.",
+      "title": "Crianças mapuche são mais suscetíveis ao ambiente doméstico que as não indígenas?",
+      "kind": "evidencia_conflitante",
+      "topic": "psicologia-do-desenvolvimento",
+      "population": "Crianças pré-escolares mapuche e chilenas não indígenas de baixo nível socioeconômico",
+      "constructs": [
+        "suscetibilidade diferencial",
+        "qualidade do ambiente doméstico",
+        "vocabulário receptivo",
+        "etnia"
+      ],
+      "why_it_matters": "Se a suscetibilidade diferencial for confirmada, programas de parentalidade e aprendizagem em casa culturalmente orientados teriam respaldo para priorizar crianças indígenas. Com testes inconclusivos, a hipótese segue sem apoio firme.",
+      "what_would_answer": "Estudo longitudinal com amostra maior, que permita testes críticos do cruzamento com poder adequado, além de replicação em outros grupos indígenas latino-americanos.",
+      "translation": "Embora a inspeção visual do padrão de cruzamento sugira suscetibilidade diferencial, os testes críticos forneceram evidência inconclusiva para essa interpretação.",
+      "confidence": 0.7
+    },
+    {
+      "index": 54,
+      "quote": "However, the mechanisms through which they interact to influence academic self-efficacy remain understudied in Latin American universities.",
+      "title": "Como funções executivas e motivação moldam a autoeficácia acadêmica na América Latina?",
+      "kind": "mecanismo_desconhecido",
+      "topic": "psicologia-educacional",
+      "population": "Estudantes universitários de universidades latino-americanas",
+      "constructs": [
+        "funções executivas",
+        "motivação autônoma",
+        "autoeficácia acadêmica"
+      ],
+      "why_it_matters": "Entender como as funções executivas e a motivação atuam juntas na autoeficácia permite desenhar intervenções de apoio no ensino superior adequadas à região. Hoje faltam dados locais.",
+      "what_would_answer": "Estudos com modelagem de mediação, de preferência longitudinais, em universitários de vários países latino-americanos, testando funções executivas, motivação autônoma e autoeficácia ao longo do tempo.",
+      "translation": "No entanto, os mecanismos pelos quais interagem para influenciar a autoeficácia acadêmica permanecem pouco estudados em universidades latino-americanas.",
+      "confidence": 0.75
+    },
+    {
+      "index": 55,
+      "quote": "INTRODUCTION: Few studies have examined grit from a cross-cultural perspective, particularly with cultural influences on this construct.",
+      "title": "Como a cultura influencia a garra (grit) e sua mensuração entre países?",
+      "kind": "fenomeno_pouco_estudado",
+      "topic": "psicometria",
+      "population": "Adultos de diferentes países e contextos culturais",
+      "constructs": [
+        "grit (garra)",
+        "invariância de medida",
+        "influências culturais",
+        "individualismo-coletivismo"
+      ],
+      "why_it_matters": "Sem comparações transculturais, não se sabe se as diferenças de garra entre países refletem o construto ou a medida. Isso limita o uso dos escores em pesquisa e avaliação internacional.",
+      "what_would_answer": "Estudos multinacionais de invariância de medida com escalas de grit, incluindo medidas de valores culturais para testar como explicam as diferenças entre países.",
+      "translation": "Poucos estudos examinaram a garra (grit) de uma perspectiva transcultural, sobretudo no que se refere às influências culturais sobre esse construto.",
+      "confidence": 0.7
+    },
+    {
+      "index": 56,
+      "quote": "Sin embargo, la falta de conjuntos de datos etiquetados en español representa un desafío importante para los investigadores que trabajan en este ámbito.",
+      "title": "Como criar corpora em espanhol rotulados com os Cinco Grandes da personalidade?",
+      "kind": "lacuna_de_dados",
+      "topic": "psicometria",
+      "population": "Falantes de espanhol (incluindo o espanhol mexicano) em textos de redes sociais",
+      "constructs": [
+        "personalidade",
+        "Big Five",
+        "análise linguística (LIWC)"
+      ],
+      "why_it_matters": "Sem conjuntos de dados rotulados em espanhol, a classificação e a predição de traços de personalidade a partir de texto ficam limitadas nesse idioma. Isso dificulta a pesquisa em psicolinguística computacional e computação afetiva em contextos hispanofalantes.",
+      "what_would_answer": "Construção e validação de um corpus em espanhol com rótulos dos Cinco Grandes, idealmente comparado a questionários de personalidade respondidos pelos mesmos autores dos textos.",
+      "translation": "No entanto, a falta de conjuntos de dados rotulados em espanhol representa um desafio importante para os pesquisadores que trabalham nesse âmbito.",
+      "confidence": 0.72
+    },
+    {
+      "index": 57,
+      "quote": "Although innovation is substantially explored in the literature, it is not investigated with the same frequency from a cross-cultural perspective, an approach that considers the possible influence of national cultures on individual values, attitudes, and behaviors.",
+      "title": "Como a cultura nacional influencia percepções de inovação em brasileiros e suíços?",
+      "kind": "fenomeno_pouco_estudado",
+      "topic": "psicologia-social",
+      "population": "Adultos do Brasil e da Suíça (dados do World Values Survey)",
+      "constructs": [
+        "percepção de inovação",
+        "valores",
+        "atitudes",
+        "dimensões culturais de Hofstede",
+        "criatividade"
+      ],
+      "why_it_matters": "Sem comparações transculturais, não se sabe se as atitudes em relação à inovação variam conforme valores culturais nacionais. Isso limita políticas de criatividade, ciência e tecnologia sensíveis à cultura.",
+      "what_would_answer": "Estudos comparativos com amostras de vários países e medidas equivalentes de percepção de inovação e valores culturais, testando o papel das dimensões culturais como preditoras.",
+      "translation": "Embora a inovação seja amplamente explorada na literatura, ela não é investigada com a mesma frequência de uma perspectiva transcultural, abordagem que considera a possível influência das culturas nacionais sobre valores, atitudes e comportamentos individuais.",
+      "confidence": 0.6
+    },
+    {
+      "index": 61,
+      "quote": "Whether that ranking reflects a node’s influence or only how far a fixed perturbation moves the node is unknown.",
+      "title": "O ranking de intervenções em rede reflete a influência do nó ou só a prevalência basal?",
+      "kind": "lacuna_metodologica",
+      "topic": "saude-mental",
+      "population": "Profissionais de saúde (médicos e enfermeiros) em análises de redes de burnout e saúde mental",
+      "constructs": [
+        "intervenções simuladas em rede",
+        "alavancagem (leverage)",
+        "burnout",
+        "sintomas depressivos",
+        "alvos de tratamento"
+      ],
+      "why_it_matters": "Se o ranking refletir sobretudo a prevalência basal e não a posição na rede, alvos de intervenção podem ser mal escolhidos. Isso afeta o planejamento de intervenções contra burnout e sofrimento mental em profissionais de saúde.",
+      "what_would_answer": "Estudos metodológicos que decomponham o rendimento projetado em prevalência e alavancagem, com replicação em outras amostras e validação contra resultados de intervenções reais.",
+      "translation": "Se esse ranking reflete a influência de um nó ou apenas o quanto uma perturbação fixa move o nó é desconhecido.",
+      "confidence": 0.8
+    }
+  ]
+}

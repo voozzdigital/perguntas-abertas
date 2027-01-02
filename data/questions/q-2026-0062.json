@@ -1,0 +1,48 @@
+{
+  "id": "q-2026-0062",
+  "title": "App com breve apoio humano ajuda universitários em risco de suicídio a buscar ajuda?",
+  "quote": "Blended interventions combining digital tools with brief human support may help overcome barriers to care but remain understudied in this population.",
+  "quote_pt": "Intervenções combinadas que unem ferramentas digitais a um breve apoio humano podem ajudar a superar barreiras ao cuidado, mas ainda são pouco estudadas nessa população.",
+  "language": "en",
+  "kind": "lacuna_de_intervencao",
+  "topic": "saude-mental",
+  "population": "Universitários com risco de suicídio",
+  "constructs": [
+    "busca de ajuda",
+    "ideação suicida",
+    "intervenção digital combinada com apoio humano"
+  ],
+  "why_it_matters": "Muitos universitários em risco de suicídio não procuram ajuda profissional. Sem evidência sobre intervenções mistas, serviços universitários não sabem se vale investir nelas.",
+  "what_would_answer": "Um ensaio clínico randomizado com poder estatístico adequado e condição controle (cuidado usual ou nenhuma intervenção), centrado nos componentes da intervenção e medindo busca de ajuda e desfechos relacionados ao suicídio.",
+  "source": {
+    "doi": "10.2196/87852",
+    "title": "Promoting Help-Seeking in University Students at Risk of Suicide Using a Blended Mobile App Intervention: Pilot Randomized Controlled Trial and Qualitative Evaluation",
+    "authors": [
+      "Álvaro Jiménez-Molina",
+      "Marcelo A. Crockett",
+      "Scarlett Mac‐Ginty",
+      "Vania Martínez"
+    ],
+    "year": 2026,
+    "venue": "JMIR Mental Health",
+    "publisher": "JMIR Publications",
+    "url": "https://doi.org/10.2196/87852",
+    "type": "article",
+    "country": "CL",
+    "countries": [
+      "CL",
+      "GB"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.82,
+    "extracted_at": "2027-01-01"
+  }
+}

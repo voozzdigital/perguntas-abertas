@@ -1,0 +1,48 @@
+{
+  "id": "q-2026-0087",
+  "title": "Como funções executivas e motivação moldam a autoeficácia acadêmica na América Latina?",
+  "quote": "However, the mechanisms through which they interact to influence academic self-efficacy remain understudied in Latin American universities.",
+  "quote_pt": "No entanto, os mecanismos pelos quais interagem para influenciar a autoeficácia acadêmica permanecem pouco estudados em universidades latino-americanas.",
+  "language": "en",
+  "kind": "mecanismo_desconhecido",
+  "topic": "psicologia-educacional",
+  "population": "Estudantes universitários de universidades latino-americanas",
+  "constructs": [
+    "funções executivas",
+    "motivação autônoma",
+    "autoeficácia acadêmica"
+  ],
+  "why_it_matters": "Entender como as funções executivas e a motivação atuam juntas na autoeficácia permite desenhar intervenções de apoio no ensino superior adequadas à região. Hoje faltam dados locais.",
+  "what_would_answer": "Estudos com modelagem de mediação, de preferência longitudinais, em universitários de vários países latino-americanos, testando funções executivas, motivação autônoma e autoeficácia ao longo do tempo.",
+  "source": {
+    "doi": "10.17759/pse.2026310612",
+    "title": "Direct and indirect effects of executive functions on academic self-efficacy in Chilean university students",
+    "authors": [
+      "Milenko Del Valle",
+      "Jorge Vergara‐Morales",
+      "I. Gahona Herrera",
+      "C. Ramos Galarza"
+    ],
+    "year": 2026,
+    "venue": "Psychological Science and Education",
+    "publisher": "Moscow State University of Psychology and Education",
+    "url": "https://doi.org/10.17759/pse.2026310612",
+    "type": "article",
+    "country": "CL",
+    "countries": [
+      "CL",
+      "EC"
+    ],
+    "license": "cc-by-nc",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.75,
+    "extracted_at": "2027-01-01"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "q-2026-0072",
+  "title": "Como medir a autoeficácia em relacionamentos amorosos com validade no contexto brasileiro?",
+  "quote": "Although evidence points to the importance of the relationship between self-efficacy and satisfaction and commitment in romantic relationships, there are few validated instruments in the Brazilian context.",
+  "quote_pt": "Embora as evidências apontem a importância da relação entre autoeficácia e satisfação e comprometimento em relacionamentos amorosos, há poucos instrumentos validados no contexto brasileiro.",
+  "language": "en",
+  "kind": "instrumento_nao_validado",
+  "topic": "psicometria",
+  "population": "Adultos brasileiros em relacionamentos amorosos",
+  "constructs": [
+    "autoeficácia em relacionamentos amorosos",
+    "satisfação conjugal",
+    "comprometimento"
+  ],
+  "why_it_matters": "A escassez de instrumentos validados dificulta estudar como a autoeficácia se relaciona à satisfação e ao compromisso no Brasil. Limita também a avaliação na clínica e na pesquisa.",
+  "what_would_answer": "Estudos psicométricos de adaptação e validação com amostras brasileiras diversas, incluindo análise fatorial confirmatória, invariância e validade com critérios externos.",
+  "source": {
+    "doi": "10.15448/1980-8623.2026.1.47263",
+    "title": "Self-efficiency in romantic relationships: validity evidence of the Brazilian version",
+    "authors": [
+      "Clarissa Teixeira Cardoso de Carvalho",
+      "José Augusto Evangelho Hernández"
+    ],
+    "year": 2026,
+    "venue": "Psico",
+    "publisher": "Editora da Pontifícia Universidade Católica do Rio Grande do Sul (EDIPUCRS)",
+    "url": "https://doi.org/10.15448/1980-8623.2026.1.47263",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR"
+    ],
+    "license": "cc-by-nc-nd",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.8,
+    "extracted_at": "2027-01-01"
+  }
+}

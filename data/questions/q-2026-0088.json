@@ -1,0 +1,68 @@
+{
+  "id": "q-2026-0088",
+  "title": "Como a cultura influencia a garra (grit) e sua mensuração entre países?",
+  "quote": "Few studies have examined grit from a cross-cultural perspective, particularly with cultural influences on this construct.",
+  "quote_pt": "Poucos estudos examinaram a garra (grit) de uma perspectiva transcultural, sobretudo no que se refere às influências culturais sobre esse construto.",
+  "language": "en",
+  "kind": "fenomeno_pouco_estudado",
+  "topic": "psicometria",
+  "population": "Adultos de diferentes países e contextos culturais",
+  "constructs": [
+    "grit (garra)",
+    "invariância de medida",
+    "influências culturais",
+    "individualismo-coletivismo"
+  ],
+  "why_it_matters": "Sem comparações transculturais, não se sabe se as diferenças de garra entre países refletem o construto ou a medida. Isso limita o uso dos escores em pesquisa e avaliação internacional.",
+  "what_would_answer": "Estudos multinacionais de invariância de medida com escalas de grit, incluindo medidas de valores culturais para testar como explicam as diferenças entre países.",
+  "source": {
+    "doi": "10.1111/jopy.70115",
+    "title": "Cross‐Cultural Measurement of Grit in Seven Countries",
+    "authors": [
+      "Álvaro Postigo",
+      "Covadonga González‐Nuevo",
+      "Neslihan Turnalar-Çetinkaya",
+      "Silvia Correia Monteiro",
+      "Leandro S. Almeida",
+      "Sahar Obeïd",
+      "Feten Fekih‐Romdhane",
+      "Souheil R. Hallit",
+      "Javier Barría-González",
+      "Chloe Ryding",
+      "David Johnston",
+      "Daria Joanna Kuss",
+      "Haidong Liu",
+      "Zhijun Yu",
+      "Baojuan Ye",
+      "Jaime García-Fernández"
+    ],
+    "year": 2026,
+    "venue": "Journal of Personality",
+    "publisher": "Wiley",
+    "url": "https://doi.org/10.1111/jopy.70115",
+    "type": "article",
+    "country": "ES",
+    "countries": [
+      "ES",
+      "TR",
+      "PT",
+      "LB",
+      "TN",
+      "JO",
+      "CL",
+      "GB",
+      "CN"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.7,
+    "extracted_at": "2027-01-01"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "q-2026-0073",
+  "title": "Quais padrões de conectividade alvo-rede predizem resposta à rTMS no TOC?",
+  "quote": "In obsessive-compulsive disorder (OCD), target-to-network FC-patterns related to rTMS effect remain understudied.",
+  "quote_pt": "No transtorno obsessivo-compulsivo (TOC), os padrões de conectividade funcional entre o alvo e a rede relacionados ao efeito da rTMS permanecem pouco estudados.",
+  "language": "en",
+  "kind": "fenomeno_pouco_estudado",
+  "topic": "neuropsicologia",
+  "population": "Adultos com transtorno obsessivo-compulsivo tratados com rTMS combinada com exposição e prevenção de resposta",
+  "constructs": [
+    "conectividade funcional em repouso",
+    "resposta à estimulação magnética transcraniana",
+    "sintomas obsessivo-compulsivos"
+  ],
+  "why_it_matters": "Sem saber quais padrões de conectividade se associam ao efeito da rTMS no TOC, não é possível personalizar o alvo de estimulação nem prever quem responde ao tratamento.",
+  "what_would_answer": "Estudos com amostras maiores e replicação independente, com ensaios clínicos randomizados que meçam a conectividade entre o alvo individual e redes normativas antes do tratamento e relacionem esse dado à melhora dos sintomas.",
+  "source": {
+    "doi": "10.1016/j.nicl.2026.104105",
+    "title": "Connectivity between transcranial magnetic stimulation targets and normative functional brain networks as a potential marker of treatment response in obsessive-compulsive disorder",
+    "authors": [
+      "A. Coen Coomans",
+      "Vincent D'Andolfi",
+      "Sophie Fitzsimmons",
+      "Niels T. de Joode",
+      "Ysbrand D. van der Werf",
+      "Eric R. van Exel",
+      "Y.C. Janardhan Reddy",
+      "Roseli Gedanke Shavitt",
+      "Christine Löchner",
+      "Dan Joseph Stein",
+      "H. Blair Simpson",
+      "Odile A. van den Heuvel",
+      "Chris Vriend"
+    ],
+    "year": 2026,
+    "venue": "NeuroImage: Clinical",
+    "publisher": "Elsevier BV",
+    "url": "https://doi.org/10.1016/j.nicl.2026.104105",
+    "type": "article",
+    "country": "NL",
+    "countries": [
+      "NL",
+      "IN",
+      "BR",
+      "ZA",
+      "US"
+    ],
+    "license": "cc-by-nc-nd",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.85,
+    "extracted_at": "2027-01-01"
+  }
+}

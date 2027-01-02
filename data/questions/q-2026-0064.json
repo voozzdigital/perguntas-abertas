@@ -1,0 +1,58 @@
+{
+  "id": "q-2026-0064",
+  "title": "Chatbots reduzem a depressão perinatal a longo prazo, com segurança e acesso equitativo?",
+  "quote": "Further research should assess clinically meaningful outcomes over longer follow-up periods, evaluate safety and referral mechanisms, and examine accessibility across diverse populations before broader integration into perinatal care.",
+  "quote_pt": "Pesquisas futuras devem avaliar desfechos clinicamente significativos com seguimento mais longo, avaliar mecanismos de segurança e encaminhamento e examinar a acessibilidade em populações diversas antes de uma integração mais ampla ao cuidado perinatal.",
+  "language": "en",
+  "kind": "proximo_passo",
+  "topic": "saude-mental",
+  "population": "Gestantes e puérperas com depressão perinatal",
+  "constructs": [
+    "depressão perinatal",
+    "chatbots",
+    "segurança",
+    "encaminhamento",
+    "acessibilidade"
+  ],
+  "why_it_matters": "A evidência atual trata sobretudo de viabilidade e uso, e não de benefício clínico. Adotar chatbots no cuidado perinatal sem dados de segurança e equidade pode expor mulheres em risco.",
+  "what_would_answer": "Ensaios clínicos com seguimento longo, desfechos clínicos relevantes, registro de detecção de risco e encaminhamento, e amostras diversas quanto a acesso digital e contexto socioeconômico.",
+  "source": {
+    "doi": "10.2196/100402",
+    "title": "Chatbots for Perinatal Depression and a Conceptual Framework for Clinical Implementation: Scoping Review",
+    "authors": [
+      "Maria Eduarda Leite Pinto Ghirotti",
+      "Wínola Dafny Douglas De Oliveira",
+      "Emerson Lucas Silva Camargo",
+      "Viviane Perbeline Gonçalves",
+      "Layze Braz de Oliveira",
+      "Vinicius de Lima Lovadini",
+      "Hérica Emília Félix de Carvalho",
+      "Liliane Moretti Carneiro",
+      "Aires Garcia dos Santos",
+      "Inês Fronteira",
+      "Mara Cristina Ribeiro Furlan",
+      "Álvaro Francisco Lopes de Sousa"
+    ],
+    "year": 2026,
+    "venue": "JMIR Nursing",
+    "publisher": "JMIR Publications",
+    "url": "https://doi.org/10.2196/100402",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR",
+      "PT"
+    ],
+    "license": "cc-by",
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.78,
+    "extracted_at": "2027-01-01"
+  }
+}

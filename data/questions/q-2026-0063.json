@@ -1,0 +1,53 @@
+{
+  "id": "q-2026-0063",
+  "title": "Que intervenções funcionam para estudantes autistas com altas habilidades/superdotação?",
+  "quote": "The literature recommends multidimensional, multi-source identification and the joint provision of support and challenge, but reports few intervention studies designed for this group.",
+  "quote_pt": "A literatura recomenda identificação multidimensional e de múltiplas fontes e a oferta conjunta de apoio e desafio, mas relata poucos estudos de intervenção desenhados para esse grupo.",
+  "language": "en",
+  "kind": "lacuna_de_intervencao",
+  "topic": "psicologia-educacional",
+  "population": "Estudantes autistas com altas habilidades/superdotação (dupla excepcionalidade)",
+  "constructs": [
+    "dupla excepcionalidade",
+    "autismo",
+    "altas habilidades",
+    "apoio educacional"
+  ],
+  "why_it_matters": "Sem estudos de intervenção, as escolas precisam combinar apoio e desafio sem saber o que de fato funciona. O risco é que o grupo seja atendido apenas pela deficiência ou apenas pelo talento.",
+  "what_would_answer": "Estudos de intervenção, com desenho quase-experimental ou de caso único, que testem planos individualizados integrando apoio às necessidades do autismo e enriquecimento das habilidades.",
+  "source": {
+    "doi": "10.47772/ijriss.2026.101200790",
+    "title": "From Recognition to Integrated Support: Autism and Twice-Exceptionality in Brazilian Inclusive Education Policy, 1996–2026",
+    "authors": [
+      "Bruno Souza dos Santos",
+      "Luciovan Padilha de Aquino",
+      "Joelda Ferreira De Moraes",
+      "Josemara de Maria Saraiva Ponte de Abreu Costa",
+      "João Figueiredo Góes",
+      "Lúcia Helena Dias Ferreira da Costa",
+      "Carla de Novaes Veiga de Araujo",
+      "Jaciara de Santana"
+    ],
+    "year": 2026,
+    "venue": "International Journal of Research and Innovation in Social Science",
+    "publisher": "RSIS International",
+    "url": "https://doi.org/10.47772/ijriss.2026.101200790",
+    "type": "article",
+    "country": "BR",
+    "countries": [
+      "BR",
+      "US"
+    ],
+    "license": null,
+    "open_access": true,
+    "source_type": "periodico"
+  },
+  "status": "aberta",
+  "provenance": {
+    "run": "2027-01-01",
+    "model": "claude-sonnet-5-5",
+    "review": "manual",
+    "confidence": 0.8,
+    "extracted_at": "2027-01-01"
+  }
+}
