@@ -10,7 +10,7 @@
     {
       "index": 2,
       "quote": "Blended interventions combining digital tools with brief human support may help overcome barriers to care but remain understudied in this population.",
-      "title": "Intervenções mistas por app e apoio humano ajudam universitários em risco de suicídio a buscar ajuda?",
+      "title": "App com breve apoio humano ajuda universitários em risco de suicídio a buscar ajuda?",
       "kind": "lacuna_de_intervencao",
       "topic": "saude-mental",
       "population": "Universitários com risco de suicídio",
@@ -20,7 +20,7 @@
         "intervenção digital combinada com apoio humano"
       ],
       "why_it_matters": "Muitos universitários em risco de suicídio não procuram ajuda profissional. Sem evidência sobre intervenções mistas, serviços universitários não sabem se vale investir nelas.",
-      "what_would_answer": "Ensaios clínicos randomizados com amostra maior e seguimento longo, comparando intervenções mistas com cuidado usual quanto à busca de ajuda e à ideação suicida.",
+      "what_would_answer": "Um ensaio clínico randomizado com poder estatístico adequado e condição controle (cuidado usual ou nenhuma intervenção), centrado nos componentes da intervenção e medindo busca de ajuda e desfechos relacionados ao suicídio.",
       "translation": "Intervenções combinadas que unem ferramentas digitais a um breve apoio humano podem ajudar a superar barreiras ao cuidado, mas ainda são pouco estudadas nessa população.",
       "confidence": 0.82
     },
@@ -64,7 +64,7 @@
     {
       "index": 5,
       "quote": "Suicidal ideation is common among medical students, but the relative contributions of hopelessness and academic burnout to understanding concurrent suicidal ideation remain unclear.",
-      "title": "Desesperança ou burnout acadêmico: qual se associa mais à ideação suicida em estudantes de medicina?",
+      "title": "Desesperança ou burnout: qual se associa mais à ideação suicida em estudantes de medicina?",
       "kind": "mecanismo_desconhecido",
       "topic": "saude-mental",
       "population": "Estudantes de medicina",
@@ -97,42 +97,6 @@
       "confidence": 0.72
     },
     {
-      "index": 8,
-      "quote": "Sua incorporação aos espaços formativos pode contribuir para o desenvolvimento de competências clínicas, comunicacionais e éticas, embora estudos futuros de implementação e avaliação sejam necessários para examinar sua aplicabilidade e seus efeitos sobre a aprendizagem.",
-      "title": "A dramatização melhora a aprendizagem de residentes de MFC no cuidado à população trans?",
-      "kind": "lacuna_de_intervencao",
-      "topic": "psicologia-educacional",
-      "population": "Residentes em Medicina de Família e Comunidade",
-      "constructs": [
-        "aprendizagem",
-        "competências comunicacionais",
-        "preconceito implícito",
-        "empatia"
-      ],
-      "why_it_matters": "A proposta ainda não foi testada, então não se sabe se a dramatização muda competências e atitudes diante da população trans e travesti. Isso importa para reduzir barreiras de acesso à saúde.",
-      "what_would_answer": "Estudos de implementação e avaliação, com medidas antes e depois ou grupo comparativo, sobre competências de comunicação, atitudes e aprendizagem dos residentes.",
-      "translation": null,
-      "confidence": 0.55
-    },
-    {
-      "index": 10,
-      "quote": "Suicide risk screening should extend beyond overt symptoms, since students with fewer psychosocial resources may be at risk yet overlooked by conventional approaches.",
-      "title": "A triagem de risco suicida capta universitários com poucos recursos psicossociais e baixo sofrimento?",
-      "kind": "lacuna_de_intervencao",
-      "topic": "saude-mental",
-      "population": "Estudantes universitários equatorianos",
-      "constructs": [
-        "pensamentos e comportamentos suicidas",
-        "recursos psicossociais",
-        "funcionamento familiar",
-        "triagem de risco"
-      ],
-      "why_it_matters": "Estudantes com poucos recursos e pouco sofrimento aparente podem ficar fora da triagem baseada só em sintomas, apesar de terem prevalência de ideação suicida semelhante à de perfis sintomáticos. Isso deixa sem cuidado um grupo em risco.",
-      "what_would_answer": "Estudo de validação comparando triagens baseadas em sintomas com triagens que incluem recursos psicossociais e funcionamento familiar, com acompanhamento longitudinal dos desfechos suicidas.",
-      "translation": "A triagem de risco suicida deveria ir além dos sintomas evidentes, pois estudantes com menos recursos psicossociais podem estar em risco e passar despercebidos pelas abordagens convencionais.",
-      "confidence": 0.6
-    },
-    {
       "index": 11,
       "quote": "Conclui-se que a abordagem luriana oferece fundamento consistente para articular avaliação e intervenção, embora a literatura seja marcada pelo predomínio de estudos de caso e teóricos e pela escassez de ensaios clínicos randomizados, estudos longitudinais e pesquisas com populações brasileiras.",
       "title": "A estimulação de leitura e escrita baseada em Luria funciona em crianças brasileiras?",
@@ -152,7 +116,7 @@
     {
       "index": 12,
       "quote": "Complex post-traumatic stress disorder (cPTSD) combines core PTSD symptoms with disturbances in self-organization (DSO), but its electrophysiological correlates remain understudied, especially in women from non-WEIRD populations.",
-      "title": "Quais são os correlatos eletrofisiológicos do TEPT complexo em mulheres de populações não-WEIRD?",
+      "title": "Quais os correlatos eletrofisiológicos do TEPT complexo em mulheres de países não WEIRD?",
       "kind": "fenomeno_pouco_estudado",
       "topic": "neuropsicologia",
       "population": "Mulheres adultas de populações não-WEIRD (Peru)",
@@ -169,7 +133,7 @@
     {
       "index": 13,
       "quote": "Introduction: the World Health Organization defines burnout as an occupational phenomenon, which places its causes in the organization of work; however, it is unknown how Latin American research has incorporated this perspective.",
-      "title": "Como a pesquisa latino-americana sobre burnout incorporou a perspectiva da organização do trabalho?",
+      "title": "Como a pesquisa latino-americana sobre burnout incorporou a organização do trabalho?",
       "kind": "lacuna_de_dados",
       "topic": "psicologia-organizacional",
       "population": "Produção científica latino-americana sobre burnout",
@@ -180,7 +144,7 @@
       ],
       "why_it_matters": "Se a pesquisa regional trata o burnout só como exaustão individual, as intervenções ignoram as condições de trabalho que o produzem. Mapear isso orienta políticas e programas de prevenção.",
       "what_would_answer": "Análise bibliométrica e de conteúdo da produção latino-americana, verificando o uso de modelos organizacionais e o desenho de intervenções sobre as condições de trabalho.",
-      "translation": "Introdução: a Organização Mundial da Saúde define o burnout como um fenômeno ocupacional, o que situa suas causas na organização do trabalho; no entanto, não se sabe como a pesquisa latino-americana incorporou essa perspectiva.",
+      "translation": "A Organização Mundial da Saúde define o burnout como um fenômeno ocupacional, o que situa suas causas na organização do trabalho; no entanto, não se sabe como a pesquisa latino-americana incorporou essa perspectiva.",
       "confidence": 0.8
     },
     {
@@ -257,7 +221,7 @@
     {
       "index": 27,
       "quote": "It remains unclear whether functional, cognitive, metabolic, and molecular dimensions of aging co-vary in centenarians.",
-      "title": "As dimensões funcional, cognitiva, metabólica e molecular do envelhecimento covariam em centenários?",
+      "title": "As dimensões funcional, cognitiva, metabólica e molecular covariam em centenários?",
       "kind": "lacuna_de_dados",
       "topic": "saude-publica",
       "population": "Centenários (idosos com 100 anos ou mais)",
@@ -413,13 +377,13 @@
       ],
       "why_it_matters": "Faltam referenciais clínicos que dialoguem com a experiência visual e existencial de pessoas surdas. Isso deixa psicólogos com pouca orientação teórica para atendê-las.",
       "what_would_answer": "Estudos empíricos qualitativos ou de intervenção que apliquem a Clínica dos Três Olhares com pessoas surdas e avaliem sua pertinência clínica.",
-      "translation": "Reconhecendo a falta de literatura que articule diretamente esses dois campos, este trabalho assume explicitamente sua natureza especulativa e dedutiva, apoiando-se em duas bases: (a) a sistematização da Clínica dos Três Olhares a partir de suas fontes originais; e (b) a literatura fenomenológico-existencial sobre a experiência da surdez, junto com diretrizes contemporâneas de atendimento psicológico a pessoas surdas.",
+      "translation": "Reconhecendo a falta de literatura que articule diretamente esses dois campos, este trabalho assume explicitamente seu caráter especulativo e dedutivo, apoiando-se em dois fundamentos: (a) a sistematização da Clínica dos Três Olhares com base em suas fontes originais; e (b) a literatura fenomenológico-existencial sobre a experiência da surdez, ao lado de diretrizes contemporâneas para o atendimento psicológico a pessoas surdas.",
       "confidence": 0.75
     },
     {
       "index": 44,
       "quote": "However, little is known about how trauma relates to symptomatology and functioning in individuals at clinical high risk (CHR) for psychosis, or whether relationships vary by geographical location or sex.",
-      "title": "Como o trauma infantil se relaciona a sintomas e funcionamento em alto risco clínico para psicose?",
+      "title": "Como o trauma infantil se relaciona a sintomas e funcionamento no alto risco para psicose?",
       "kind": "fenomeno_pouco_estudado",
       "topic": "saude-mental",
       "population": "Indivíduos em alto risco clínico para psicose, de diferentes países e de ambos os sexos",
@@ -485,26 +449,8 @@
       ],
       "why_it_matters": "Se a sazonalidade influenciar o comportamento suicida, as ações de prevenção poderiam reforçar a vigilância e o cuidado nos meses de maior risco. Sem conhecer o mecanismo, o pico de verão segue sem explicação.",
       "what_would_answer": "Estudo analítico multicêntrico com séries temporais de vários anos, que relacione os casos a variáveis climáticas e sociais e teste mediadores como exposição solar e expectativas frustradas.",
-      "translation": "O aumento de casos no verão aponta para a necessidade de mais pesquisas, sugerindo que fatores sazonais, geográficos e sociais, como a exposição solar e expectativas pessoais não atendidas, podem influenciar o comportamento suicida.",
+      "translation": "O aumento de casos no verão aponta para a necessidade de novas pesquisas, sugerindo que fatores sazonais, geográficos e sociais, como a exposição ao sol e expectativas pessoais não atendidas, podem influenciar o comportamento suicida.",
       "confidence": 0.7
-    },
-    {
-      "index": 50,
-      "quote": "As avaliações cardiovasculares apresentaram resultados divergentes e não estabeleceram segurança ou risco após exposições por vários anos.",
-      "title": "O uso prolongado de melatonina na insônia crônica é seguro para o coração em adultos?",
-      "kind": "evidencia_conflitante",
-      "topic": "saude-mental",
-      "population": "Adultos com insônia crônica em uso prolongado de melatonina",
-      "constructs": [
-        "insônia crônica",
-        "melatonina",
-        "segurança cardiovascular",
-        "uso prolongado"
-      ],
-      "why_it_matters": "Na prática, muitos pacientes usam melatonina por anos, e a falta de dados de segurança dificulta a decisão clínica entre alternativas para a insônia. Os resultados divergentes impedem afirmar que haja risco ou segurança.",
-      "what_would_answer": "Ensaio clínico randomizado ou coorte prospectiva de vários anos com desfechos cardiovasculares definidos e controle de formulação, dose e idade.",
-      "translation": null,
-      "confidence": 0.5
     },
     {
       "index": 52,
@@ -527,7 +473,7 @@
     {
       "index": 53,
       "quote": "Although visual inspection of the crossover pattern suggests differential susceptibility, critical tests provided inconclusive evidence for this interpretation.",
-      "title": "Crianças mapuche são mais suscetíveis à qualidade do ambiente doméstico que crianças chilenas?",
+      "title": "Crianças mapuche são mais suscetíveis ao ambiente doméstico que as não indígenas?",
       "kind": "evidencia_conflitante",
       "topic": "psicologia-do-desenvolvimento",
       "population": "Crianças pré-escolares mapuche e chilenas não indígenas de baixo nível socioeconômico",
@@ -544,8 +490,8 @@
     },
     {
       "index": 54,
-      "quote": "However, the mechanisms through which they interact to influence academic self-efficacy remain understudied in Latin American universities. Objective.",
-      "title": "Como funções executivas e motivação autônoma se combinam na autoeficácia de universitários latino-americanos?",
+      "quote": "However, the mechanisms through which they interact to influence academic self-efficacy remain understudied in Latin American universities.",
+      "title": "Como funções executivas e motivação moldam a autoeficácia acadêmica na América Latina?",
       "kind": "mecanismo_desconhecido",
       "topic": "psicologia-educacional",
       "population": "Estudantes universitários de universidades latino-americanas",
@@ -574,13 +520,13 @@
       ],
       "why_it_matters": "Sem comparações transculturais, não se sabe se as diferenças de garra entre países refletem o construto ou a medida. Isso limita o uso dos escores em pesquisa e avaliação internacional.",
       "what_would_answer": "Estudos multinacionais de invariância de medida com escalas de grit, incluindo medidas de valores culturais para testar como explicam as diferenças entre países.",
-      "translation": "INTRODUÇÃO: Poucos estudos examinaram a garra (grit) de uma perspectiva transcultural, sobretudo no que se refere às influências culturais sobre esse construto.",
+      "translation": "Poucos estudos examinaram a garra (grit) de uma perspectiva transcultural, sobretudo no que se refere às influências culturais sobre esse construto.",
       "confidence": 0.7
     },
     {
       "index": 56,
       "quote": "Sin embargo, la falta de conjuntos de datos etiquetados en español representa un desafío importante para los investigadores que trabajan en este ámbito.",
-      "title": "Faltam corpora em espanhol rotulados com os Cinco Grandes para análise de personalidade em texto?",
+      "title": "Como criar corpora em espanhol rotulados com os Cinco Grandes da personalidade?",
       "kind": "lacuna_de_dados",
       "topic": "psicometria",
       "population": "Falantes de espanhol (incluindo o espanhol mexicano) em textos de redes sociais",
@@ -611,24 +557,6 @@
       "why_it_matters": "Sem comparações transculturais, não se sabe se as atitudes em relação à inovação variam conforme valores culturais nacionais. Isso limita políticas de criatividade, ciência e tecnologia sensíveis à cultura.",
       "what_would_answer": "Estudos comparativos com amostras de vários países e medidas equivalentes de percepção de inovação e valores culturais, testando o papel das dimensões culturais como preditoras.",
       "translation": "Embora a inovação seja amplamente explorada na literatura, ela não é investigada com a mesma frequência de uma perspectiva transcultural, abordagem que considera a possível influência das culturas nacionais sobre valores, atitudes e comportamentos individuais.",
-      "confidence": 0.6
-    },
-    {
-      "index": 60,
-      "quote": "The lack of data on transmasculine people in healthcare institutions affects the ability to obtain information regarding our physical realities, particularly concerning access to gender-affirming technologies and healthcare services in general.",
-      "title": "Quais dados de saúde existem sobre pessoas transmasculinas no Brasil e seu acesso ao cuidado?",
-      "kind": "lacuna_de_dados",
-      "topic": "saude-publica",
-      "population": "Pessoas transmasculinas no Brasil",
-      "constructs": [
-        "acesso à saúde",
-        "cuidados de afirmação de gênero",
-        "transfobia institucional",
-        "saúde de pessoas trans"
-      ],
-      "why_it_matters": "A falta de dados em instituições de saúde impede conhecer as condições de saúde e as barreiras de acesso de pessoas transmasculinas. Sem esses dados, fica difícil planejar serviços e políticas adequadas.",
-      "what_would_answer": "Inquéritos e registros institucionais que identifiquem a identidade de gênero, com amostras nacionais de pessoas transmasculinas e medidas de acesso, barreiras e saúde física e mental.",
-      "translation": "A falta de dados sobre pessoas transmasculinas em instituições de saúde afeta a capacidade de obter informações sobre nossas realidades físicas, particularmente quanto ao acesso a tecnologias de afirmação de gênero e a serviços de saúde em geral.",
       "confidence": 0.6
     },
     {
