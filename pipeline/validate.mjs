@@ -84,24 +84,39 @@ function isVerbatim(quote, abstract) {
   return normalize(abstract).includes(normalize(quote));
 }
 
+/** Marcadores exclusivos de cada idioma (palavras comuns a mais de um ficam de fora). */
+const LANGUAGE_MARKERS = {
+  pt: /(?<!\p{L})(?:\p{L}*ç(?:ão|ões)|não|são|uma|dos|das|pelo|pela|ao|à|um|nenhum|nenhuma|foi|foram|sem|também|ainda|estudos|pesquisas)(?!\p{L})/gu,
+  es: /(?<!\p{L})(?:\p{L}*ción|\p{L}*ciones|la|las|los|del|una|es|son|más|está|están|fue|fueron|sin|también|todavía|estudios)(?!\p{L})|ñ/gu,
+  en: /(?<!\p{L})(?:the|of|and|is|are|was|were|be|been|has|have|with|this|that|these|which|remain|remains|remained|whereas|while|although|however|whether|how|further|studies|research|needed|unclear|unknown|understudied|little|few)(?!\p{L})/gu,
+};
+
 /**
  * Detecta o idioma da citação para decidir se a tradução é obrigatória.
  *
- * A comparação usa marcadores exclusivos: "ção/ões/não/são" contra
- * "ción/ñ/la/las/los/del/una/es/son/más". Palavras comuns aos dois idiomas
- * ("para", "como", "entre") ficam de fora de propósito.
+ * Conta marcadores exclusivos de português, espanhol e inglês e fica com o
+ * idioma que tiver mais. O idioma do artigo só decide quando não há marcadores
+ * ou há empate: o metadado do artigo descreve o artigo, não a frase (um artigo
+ * catalogado como pt pode ter o abstract em inglês).
+ *
+ * Os limites de palavra usam \p{L} porque \b, mesmo com a flag u, não trata
+ * letras acentuadas como letras ("à", "más", "ñ").
  *
  * @param {string} text Texto da citação.
- * @param {string} fallback Idioma do artigo, usado quando não há marcadores.
+ * @param {string} fallback Idioma do artigo, usado quando não há marcadores ou há empate.
  * @returns {'pt' | 'es' | 'en' | string} Idioma detectado.
  */
-function detectLanguage(text, fallback) {
+export function detectLanguage(text, fallback) {
   const lowered = text.toLowerCase();
-  const ptHits = (lowered.match(/\b[\p{L}]*ç(ã|õ)es?\b|\bnão\b|\bsão\b|\buma\b|\bdos\b|\bdas\b|\bpelo\b|\bpela\b|\bao\b|\bà\b/gu) ?? []).length;
-  const esHits = (lowered.match(/\b[\p{L}]*ción\b|\bñ|\bla\b|\blas\b|\blos\b|\bdel\b|\buna\b|\bes\b|\bson\b|\bmás\b|\bestá\b|\bestán\b/gu) ?? []).length;
+  const hits = Object.entries(LANGUAGE_MARKERS).map(([language, pattern]) => [
+    language,
+    (lowered.match(pattern) ?? []).length,
+  ]);
+  const best = Math.max(...hits.map(([, count]) => count));
+  const leaders = hits.filter(([, count]) => count === best).map(([language]) => language);
 
-  if (ptHits > esHits) return 'pt';
-  if (esHits > ptHits) return 'es';
+  if (best > 0 && leaders.length === 1) return leaders[0];
+  if (fallback && leaders.includes(fallback)) return fallback;
   return fallback ?? 'en';
 }
 

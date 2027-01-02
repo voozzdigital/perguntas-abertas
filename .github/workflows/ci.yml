@@ -25,6 +25,9 @@ jobs:
       - name: Validar o acervo
         run: npm run check
 
+      - name: Conferir a detecção de idioma
+        run: node tests/language.mjs
+
       - name: Construir o site
         run: npm run build
 
